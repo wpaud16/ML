@@ -372,6 +372,25 @@
    "winners": null
   }
  },
+ "https://event.yes24.com/template": {
+  "deadline": "2026-12-31",
+  "first": "2026-11-29",
+  "item": {
+   "announce": "2027-01-05",
+   "checked": true,
+   "condition": "YES24 회원 로그인",
+   "deadline": "2026-12-31",
+   "entry": "login",
+   "how": "한국사 퀴즈 풀고 가보고 싶은 유적지 댓글 작성",
+   "kind": "유통·쇼핑",
+   "org": "YES24",
+   "prize": "YES포인트 1천원 700명",
+   "start": "2026-11-24",
+   "title": "『흔한남매 방방곡곡 한국사 2』 퀴즈 & 댓글 이벤트",
+   "url": "https://event.yes24.com/template?eventNo=278334",
+   "winners": 700
+  }
+ },
  "https://form.naver.com/response/5RJbFtDBf7Z": {
   "deadline": null,
   "first": "2026-11-25",
@@ -704,6 +723,26 @@
    "winners": 50
   }
  },
+ "https://kepcoquiz.kr": {
+  "deadline": "2026-11-30",
+  "first": "2026-11-29",
+  "item": {
+   "announce": "2026-12-07",
+   "checked": true,
+   "condition": "번호당 1회",
+   "deadline": "2026-11-30",
+   "entry": "form",
+   "how": "퀴즈 3문제 풀이 후 응모폼에 휴대폰번호 입력",
+   "kind": "공공기관",
+   "org": "한국전력공사",
+   "prize": "투썸 아메리카노 기프티콘 100명",
+   "start": "2026-11-01",
+   "title": "전력퀴즈",
+   "url": "https://kepcoquiz.kr/",
+   "winners": 100
+  },
+  "soon_sent": "2026-11-29"
+ },
  "https://kops.or.kr/portal/board/kopsNotice/boardDetail.do": {
   "deadline": "2026-11-27",
   "first": "2026-11-27",
@@ -918,6 +957,25 @@
    "winners": 1200
   }
  },
+ "https://mediahub.seoul.go.kr/missions/2000324": {
+  "deadline": "2026-12-06",
+  "first": "2026-11-29",
+  "item": {
+   "announce": "2026-12-07",
+   "checked": true,
+   "condition": "유튜브 계정",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "보들이TV 유튜브 구독·이벤트 영상 댓글 후 인증샷 2장을 네이버폼에 업로드",
+   "kind": "공공기관",
+   "org": "서울시보건환경연구원",
+   "prize": "편의점 상품권 5천원권 (인원 미기재)",
+   "start": "2026-11-24",
+   "title": "보들이TV 구독하고 댓글 남기고 선물 GET",
+   "url": "https://mediahub.seoul.go.kr/missions/2000324",
+   "winners": null
+  }
+ },
  "https://minsim.io/sponsored-quizzes/cmw1hf6h100315u018q4un0zm": {
   "deadline": "2026-11-28",
   "first": "2026-11-25",
@@ -995,7 +1053,8 @@
    "title": "모두의 광장 개편 기념 이벤트",
    "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=643fda170e704cc697601a0d0bac3e93",
    "winners": 304
-  }
+  },
+  "soon_sent": "2026-11-29"
  },
  "https://naver.me/xoG9HPGN": {
   "deadline": null,
@@ -1153,6 +1212,25 @@
   },
   "soon_sent": "2026-11-22"
  },
+ "https://story.s-oil.com/2026/11/12/%EC%B0%BD%EB%A6%BD-50%EC%A3%BC%EB%85%84-%EA%B8%B0%EB%85%90-%EA%B3%A0%EA%B0%9D-%EA%B0%90%EC%82%AC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%8B%9C%ED%96%89": {
+  "deadline": "2026-12-31",
+  "first": "2026-11-29",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "S-OIL 보너스카드 회원 (추가 경품은 주유 10만원 이상 필요, 퀴즈 쿠폰은 불필요)",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "MY S-OIL 앱 또는 s-oilbonus.com에서 퀴즈 참여",
+   "kind": "기업",
+   "org": "S-OIL",
+   "prize": "모바일 주유쿠폰 5천원 매일 선착순 4,000명 (퀴즈 부문)",
+   "start": "2026-11-12",
+   "title": "S-OIL 창립 50주년 고객 감사 퀴즈 이벤트",
+   "url": "https://story.s-oil.com/2026/11/12/%EC%B0%BD%EB%A6%BD-50%EC%A3%BC%EB%85%84-%EA%B8%B0%EB%85%90-%EA%B3%A0%EA%B0%9D-%EA%B0%90%EC%82%AC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%8B%9C%ED%96%89/",
+   "winners": 200000
+  }
+ },
  "https://talk.daegu.go.kr": {
   "deadline": "2026-12-03",
   "first": "2026-11-28",
@@ -1250,6 +1328,26 @@
    "winners": 5
   }
  },
+ "https://visitjeju.net/kr/themtour/view": {
+  "deadline": "2026-11-30",
+  "first": "2026-11-29",
+  "item": {
+   "announce": "2026-12-03",
+   "checked": true,
+   "condition": "비짓제주 로그인 (추정)",
+   "deadline": "2026-11-30",
+   "entry": "login",
+   "how": "AI제주여행플래너 결과 캡처 후 이벤트 페이지에 후기 댓글 등록",
+   "kind": "공공기관",
+   "org": "제주관광공사(비짓제주)",
+   "prize": "네이버페이 포인트 3만원 80명",
+   "start": "2026-11-10",
+   "title": "제주여행 계획하고 경품 받자! 댓글이벤트",
+   "url": "https://visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015228",
+   "winners": 80
+  },
+  "soon_sent": "2026-11-29"
+ },
  "https://www.gg.go.kr/bbs/boardView.do": {
   "deadline": "2026-12-04",
   "first": "2026-11-28",
@@ -1287,6 +1385,26 @@
    "url": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
    "winners": 103
   }
+ },
+ "https://www.hangeul.go.kr/webzine/202611/sub3_1.html": {
+  "deadline": "2026-11-30",
+  "first": "2026-11-29",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-11-30",
+   "entry": "form",
+   "how": "웹진 기사 읽고 퀴즈 성공 후 구글폼 응모",
+   "kind": "공공기관",
+   "org": "국립한글박물관",
+   "prize": "네이버페이 포인트 5천원 20명",
+   "start": "2026-11-05",
+   "title": "한박웃음 참여하기 (11월호 퀴즈)",
+   "url": "https://www.hangeul.go.kr/webzine/202611/sub3_1.html",
+   "winners": 20
+  },
+  "soon_sent": "2026-11-29"
  },
  "https://www.instagram.com/gyeonggi_jang": {
   "deadline": "2026-11-30",
@@ -1327,6 +1445,25 @@
    "winners": 10
   },
   "soon_sent": "2026-11-22"
+ },
+ "https://www.instagram.com/jeonbukstar/p/DfyJMbHADH_": {
+  "deadline": "2026-12-06",
+  "first": "2026-11-29",
+  "item": {
+   "announce": "2026-12-09",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "인스타 게시물 댓글로 초성 정답+응원 메시지, 캡처를 네이버폼에 등록",
+   "kind": "공공기관",
+   "org": "전북특별자치도",
+   "prize": "커피 기프티콘 1만원 500명",
+   "start": "2026-11-16",
+   "title": "전주올림픽 응원 초성퀴즈",
+   "url": "https://www.instagram.com/jeonbukstar/p/DfyJMbHADH_/",
+   "winners": 500
+  }
  },
  "https://www.instagram.com/p/Df1MXpjA1SC": {
   "deadline": "2026-11-24",
@@ -1918,7 +2055,8 @@
    "title": "2027 서울 역사 달력 이벤트",
    "url": "https://www.instagram.com/p/DgJTNPRh4re/",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-11-29"
  },
  "https://www.instagram.com/p/DgJZA9BvfMr": {
   "deadline": "2026-12-08",
@@ -2379,7 +2517,28 @@
    "title": "2026 우수사례 국민심사 투표",
    "url": "https://www.modu.go.kr",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-11-29"
+ },
+ "https://www.mohw.go.kr/gallery.es": {
+  "deadline": "2026-11-29",
+  "first": "2026-11-29",
+  "item": {
+   "announce": "2026-12-07",
+   "checked": true,
+   "condition": "건강모아 서비스 이용자, 1인 1회",
+   "deadline": "2026-11-29",
+   "entry": "form",
+   "how": "공단 누리집 배너 또는 앱 이벤트 메뉴에서 설문 참여",
+   "kind": "공공기관",
+   "org": "국민건강보험공단",
+   "prize": "GS25 모바일상품권 1만원 250명",
+   "start": "2026-11-10",
+   "title": "건강모아 서비스 만족도 조사 이벤트",
+   "url": "https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380634&mid=a10314000000&tag=",
+   "winners": 250
+  },
+  "soon_sent": "2026-11-29"
  },
  "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do": {
   "deadline": null,
@@ -2397,6 +2556,25 @@
    "start": null,
    "title": "국회예산정책처 재정퀴즈 이벤트 (월간)",
    "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+   "winners": null
+  }
+ },
+ "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do": {
+  "deadline": null,
+  "first": "2026-11-29",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "본인인증",
+   "deadline": null,
+   "entry": "form",
+   "how": "설문 9문항 응답 후 이름·휴대폰·주소 입력",
+   "kind": "공공기관",
+   "org": "국민연금공단",
+   "prize": "사은품 (품목·인원 미기재)",
+   "start": null,
+   "title": "2026년 국민연금 홈페이지 만족도 조사",
+   "url": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do",
    "winners": null
   }
  },
@@ -2537,6 +2715,25 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://www.skt-100day.com": {
+  "deadline": "2026-12-18",
+  "first": "2026-11-29",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "SKT 가입자",
+   "deadline": "2026-12-18",
+   "entry": "login",
+   "how": "프로모션 페이지에서 공연 날짜 선택 후 응모",
+   "kind": "기업",
+   "org": "SK텔레콤",
+   "prize": "가요대전 방청권 150명",
+   "start": "2026-11-19",
+   "title": "2026 SBS 가요대전 30주년 방청권 응모",
+   "url": "https://www.skt-100day.com/",
+   "winners": 150
+  }
+ },
  "https://www.wbridge.or.kr/platform/gnrl/notice/selectNoticeView.do": {
   "deadline": "2026-11-30",
   "first": "2026-11-20",
@@ -2633,7 +2830,8 @@
    "title": "2026 SBS 가요대전 방청 신청",
    "url": "https://x.com/inga_sbs/status/2122993496118419532",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-11-29"
  },
  "https://xn--le5b23c9wbqa.com/communication/event.php": {
   "deadline": "2026-11-27",
@@ -2811,7 +3009,8 @@
    "title": "[EVENT] 의학 속 데이터 이야기 퀴즈 이벤트",
    "url": "https://youtu.be/vLcXqdzwsA4",
    "winners": 40
-  }
+  },
+  "soon_sent": "2026-11-29"
  },
  "https://youtu.be/zHXQF3WvtWw": {
   "deadline": "2026-11-30",
