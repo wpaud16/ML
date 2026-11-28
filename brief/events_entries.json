@@ -50,7 +50,7 @@
   "announce": null,
   "where": "https://nongsaro.go.kr/portal/ps/psx/psxn/eventSurveyMain.ps?menuId=PS65355",
   "status": "pending",
-  "checked": "2026-11-26",
+  "checked": "2026-11-29",
   "result_url": null,
   "note": null,
   "reported": false
@@ -78,7 +78,7 @@
   "announce": "2026-11-26",
   "where": null,
   "status": "pending",
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "result_url": null,
   "note": null,
   "reported": false
@@ -91,10 +91,10 @@
   "entered": "2026-11-19",
   "announce": null,
   "where": null,
-  "status": "pending",
-  "checked": "2026-11-26",
-  "result_url": null,
-  "note": null,
+  "status": "manual",
+  "checked": "2026-11-29",
+  "result_url": "https://tv.seoul.go.kr/event/satisfyWinner2026.do",
+  "note": "명단 원문 없음",
   "reported": false
  },
  {
@@ -274,7 +274,7 @@
   "announce": "2026-11-26",
   "where": "당첨자 문자",
   "status": "pending",
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "result_url": null,
   "note": null,
   "reported": false
