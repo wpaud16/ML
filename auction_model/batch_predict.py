@@ -210,6 +210,15 @@ def sold_recent(key, bidding_date):
     return d if d and d < (bidding_date or '9999') else None
 
 
+def band_exp(it, actual):
+    """A안(2026-11-29): 카드 ▶ 예상 인원 줄(50% = 추천가) 확률표 기준 구간. 줄이 없으면 전체 확률표."""
+    import cards_page as _cp
+    p = it['bid_by_prob_manwon']
+    pr = _cp.exp_prices(it.get('category') or '아파트', it.get('by_bidders'), p['50%'])
+    if pr and all(f'{q}%' in pr for q in (40, 45, 50, 55, 60)): return _cp.band_in(actual, pr)
+    return band_of(actual, p)
+
+
 def band_of(actual, prices):
     """실제 낙찰가가 앙상블 확률 가격표의 어느 구간인지."""
     if prices['40%'] == prices['60%']:
@@ -287,6 +296,8 @@ def update_results(today):
             res[rid]['closest'] = closest_cell(it, res[rid]['actual_manwon'])   # 예전 기록 채우기
         if rid in res and 'trade_manwon' not in res[rid]:
             res[rid]['trade_manwon'] = trade_manwon(dict(it, **(res[rid].get('rescored_pred') or {})))   # 예전 기록 채우기
+        if rid in res and res[rid].get('actual_manwon') and res[rid].get('band_basis') != '▶':   # A안 구간으로 다시 (2026-11-29)
+            res[rid].update(band=band_exp(dict(it, **(res[rid].get('rescored_pred') or {})), res[rid]['actual_manwon']), band_basis='▶')
         # 법원에서 먼저 확인한 매각은 리치고에 응찰자 수가 올라올 때까지 다시 확인 (2026-11-11)
         # 2026-11-12: 법원 결과는 나중에 바로잡힐 수 있어(덕현: 변경→매각) 리치고 인원이 채워질 때까지 매번 다시 맞춤
         if rid in res and res[rid]['status'] in ('매각', '유찰', '변경', '취하', '기각', '정지') \
@@ -329,7 +340,7 @@ def update_results(today):
         if actual:
             p50 = it['bid_by_prob_manwon']['50%']
             r.update(actual_manwon=actual, bidders=bidders, second_manwon=second,
-                     diff_pct=round((actual / p50 - 1) * 100, 1), band=band_of(actual, it['bid_by_prob_manwon']),
+                     diff_pct=round((actual / p50 - 1) * 100, 1), band=band_exp(it, actual), band_basis='▶',
                      closest=closest_cell(it, actual))
         res[rid] = r
     json.dump(dict(sorted(res.items())), open(RESULTS_PATH, 'w'), ensure_ascii=False, indent=1)

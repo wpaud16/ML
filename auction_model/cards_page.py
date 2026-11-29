@@ -132,6 +132,25 @@ def _bins(cat):
     return _BINS_OT if cat == '오피스텔' else _BINS_APT
 
 
+def exp_prices(cat, bb, p50_manwon, n=None):
+    """A안(2026-11-28) ▶ 예상 인원 줄 확률표(만원), 50% = 추천가(p50)가 되게 맞춘 값. 이전 기록(맞추기 전)은 줄 전체를 같은 비율로 옮김.
+    성적표 구간(40~60%) 계산용 (2026-11-29 사용자 요청: 종합 행이 사라져 성적표도 ▶ 줄 기준으로)."""
+    lab = exp_row(cat, n if n is not None else (bb or {}).get('expected_bidders'))
+    row = ((bb or {}).get('bid_by_prob_eok') or {}).get(lab) if lab else None
+    if not row or not row.get('50%') or not p50_manwon: return None
+    s = p50_manwon / (row['50%'] * 1e4)
+    return {q: v * 1e4 * s for q, v in row.items() if v}
+
+
+def band_in(actual, pr):
+    """실제 낙찰가가 확률표(40~60%)의 어느 구간인지."""
+    if pr['40%'] == pr['60%']: return '최저가 단일'
+    lv = [(q, pr[f'{q}%']) for q in (40, 45, 50, 55, 60)]
+    if actual < lv[0][1]: return '40% 미만'
+    if actual >= lv[-1][1]: return '60% 초과'
+    return next((f'{a}~{b}%' for (a, pa), (b, pb) in zip(lv, lv[1:]) if pa <= actual < pb), '-')
+
+
 def row_label(cat, key, bb=None):
     """표시용 인원 구간 라벨. 예측 파일의 row_labels 우선, 없으면(이전 파일) 구간표로."""
     lab = ((bb or {}).get('row_labels') or {}).get(key)
@@ -639,7 +658,14 @@ def scorecard(rows, cat, tracked=None):
     tracked = tracked or {}
     rows = sorted([r for r in rows if r['category'] == cat], key=lambda r: r['bidding_date'], reverse=True)
     if not rows: return '<p class="g">최근 14일 추적 물건 결과 없음</p>'
-    sold = [r for r in rows if r.get('status') == '매각' and r.get('diff_pct') is not None]
+    def bb_of(r):
+        it = tracked.get(f"{r['key']}|{r['bidding_date']}") or {}
+        return (r.get('rescored_pred') or {}).get('by_bidders') or it.get('by_bidders') or {}
+    # 2026-11-29 A안: 구간 = 카드 ▶ 예상 인원 줄(50% = 추천가) 기준으로 다시 계산
+    rows = [dict(r) for r in rows]; sold = [r for r in rows if r.get('status') == '매각' and r.get('diff_pct') is not None]
+    for r in sold:
+        pr = exp_prices(r['category'], bb_of(r), r['bid_by_prob_manwon']['50%'], r.get('expected_bidders'))
+        if pr and all(f'{q}%' in pr for q in (40, 45, 50, 55, 60)): r['band'] = band_in(r['actual_manwon'], pr)
     out = []
     if sold:
         err = sum(abs(r['diff_pct']) for r in sold) / len(sold)
@@ -655,7 +681,7 @@ def scorecard(rows, cat, tracked=None):
         if mk:   # 2026-11-17 사용자 요청: KB 시세 기준도
             md_ = lambda xs: sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2
             out.append(f'<div class="g s">KB 시세 대비 중앙값({len(mk)}건) · 실제 낙찰가 {md_([a / k for a, k, p in mk]) * 100:.1f}% · 예상(50%) {md_([p / k for a, k, p in mk]) * 100:.1f}%</div>')
-    # 2026-11-11 사용자 요청: 차이 두 값이 표를 넘침 + 가독성 → 물건마다 두 행(종합 / 인원 줄)으로 나누고, 물건·실제·인원 칸은 두 행을 합침
+    # 2026-11-11 물건마다 두 행(종합 / 인원 줄) → 2026-11-29 A안으로 한 행 (종합 = ▶ 줄 50%)
     t = ['<table class="sc"><col style="width:25%"><col style="width:12%"><col style="width:20%"><col style="width:15%"><col style="width:17%"><col style="width:11%">',
          '<tr><th>물건</th><th>기준</th><th>예측<br><span class="sub">50%</span></th><th>차이</th><th>실제<br><span class="sub">낙찰</span></th><th>인원<br><span class="sub">실제</span></th></tr>']
 
@@ -679,14 +705,13 @@ def scorecard(rows, cat, tracked=None):
         d = datetime.strptime(r['bidding_date'], '%Y-%m-%d')
         sold_ = r.get('status') == '매각' and r.get('actual_manwon')
         b = r.get('bidders'); x = r.get('expected_bidders')
-        bb = ((r.get('rescored_pred') or {}).get('by_bidders') or it.get('by_bidders') or {})
+        bb = bb_of(r)
         lab = exp_row(r['category'], x if x is not None else bb.get('expected_bidders'))
-        e50 = ((bb.get('bid_by_prob_eok') or {}).get(lab) or {}).get('50%') if lab else None
         d1 = (r.get('diff_pct') or 0) if sold_ else None
-        lines = [('종합', f'<b>{p50:.2f}</b>{star}' + pc(p50m, sise, tr_, kb_), dcell(d1))]
-        if e50:
-            d2 = (r['actual_manwon'] / (e50 * 1e4) - 1) * 100 if sold_ else None
-            lines.append((E(row_label(r['category'], lab, bb)), f'<b>{e50:.2f}</b>' + pc(e50 * 1e4, sise, tr_, kb_), dcell(d2)))
+        # 2026-11-29 A안: ▶ 예상 인원 줄 50% = 추천가 → 물건마다 한 줄 (기준 칸 = 예상 인원 구간)
+        tg = E(row_label(r['category'], lab, bb)) if lab else '추천가'
+        bd_ = f'<div class="sub">{E(r["band"])}</div>' if sold_ and r.get('band') else ''
+        lines = [(tg, f'<b>{p50:.2f}</b>{star}' + pc(p50m, sise, tr_, kb_), dcell(d1) + bd_)]
         act = (f'<b class="big">{r["actual_manwon"] / 1e4:.2f}</b>' + pc(r['actual_manwon'], sise, tr_, kb_)) if sold_ else f'<span class="sub">{E(r.get("status") or "결과대기")}</span>'
         if r.get('source') == '법원': act += '<div class="sub">(법원 확인)</div>'
         ppl = f'<b class="big">{b if b is not None else "-"}</b><div class="sub">예상<br>{f"{x}명" if x is not None else "-"}</div>'
@@ -704,7 +729,8 @@ def scorecard(rows, cat, tracked=None):
     t.append('</table>')
     out.append(''.join(t))
     out.append('<div class="g s">추적했던 물건(기일 전 웹페이지에 표시된 물건)만 · 물건 이름을 누르면 위 \'기일 지남\' 카드로 이동 · '
-               '기준: 종합 = 인원 가정 없는 앙상블 낙찰확률 50% 가격, 8명 등 = 카드 ▶ 예상 인원 줄의 50% 가격 · 차이 = 실제 ÷ 예측 − 1 (빨강 = 실제가 더 높음, 파랑 = 더 낮음) · '
+               '예측 = 추천가 = 카드 ▶ 예상 인원 줄의 50% 가격 (기준 칸 = 예상 인원 구간, 11/28 이전 기록도 같은 값) · 차이 = 실제 ÷ 예측 − 1 (빨강 = 실제가 더 높음, 파랑 = 더 낮음) · '
+               '구간 = 실제 낙찰가가 ▶ 줄 확률표(40~60%)의 어디에 있었는지 · '
                'M = 모델 시세 대비, 실 = 예측 당시 층 보정 실거래 12개월 가중 평균 대비(오피스텔은 리치고), '
                'KB = KB부동산 매매 일반가 대비(예측 당시 값, 없으면 기일 달 KB 월별 시세) · '
                '<sup>*</sup> = 11/5 이전(리치고 시세) 예측을 11/8 현재 M 시세 모델로 다시 계산한 값(사후 계산)</div>')
