@@ -106,7 +106,7 @@
   "announce": "2026-11-30",
   "where": "https://blog.naver.com/kins20/224480163208",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -162,7 +162,7 @@
   "announce": "2026-11-30",
   "where": "서울데이터허브 공지사항",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -218,7 +218,7 @@
   "announce": "2026-11-30",
   "where": "당첨자 연락(문자·카톡)",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -232,7 +232,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -246,7 +246,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -260,7 +260,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -316,7 +316,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -330,7 +330,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
@@ -344,7 +344,7 @@
   "announce": "2026-11-27",
   "where": "당첨자 연락",
   "status": "pending",
-  "checked": "2026-11-28",
+  "checked": "2026-11-30",
   "result_url": null,
   "note": null,
   "reported": false
