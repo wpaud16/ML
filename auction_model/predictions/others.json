@@ -1,15 +1,15 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29T05:18:46+09:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T05:17:52+09:00",
  "station_source": "카카오 로컬",
  "counts": {
-  "listed": 867,
-  "wrong_type": 328,
+  "listed": 859,
+  "wrong_type": 325,
   "other_region": 0,
   "over_budget": 45,
   "no_station": 0,
   "far": 37,
-  "sold": 16,
+  "sold": 11,
   "rights": 104,
   "shown": 337,
   "by_category": {
@@ -11587,6 +11587,166 @@
     }
    ]
   },
+  "2025타경12483[1]": {
+   "key": "2025타경12483[1]",
+   "category": "상가",
+   "auction_id": "C26UMKWF",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 등촌동 849 더리브골드타워  제1층 제126호",
+   "emd": "등촌동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "근린",
+   "appr_manwon": 75000,
+   "low_manwon": 15728,
+   "fails": 7,
+   "bidding_date": "2027-01-20",
+   "area": 53.32,
+   "land_area": 25.34,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "양천향교",
+     "distance_m": 463,
+     "walk_min": 8,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "가양",
+     "distance_m": 868,
+     "walk_min": 15,
+     "lines": [
+      "9호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "양천향교",
+    "distance_m": 463,
+    "walk_min": 8,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건 건물까지 차량의 진출입이 가능하며, 인근에 버스정류장과 지하철역 \"양천향교역\"이 소재하고 있어 교통상황 무난한 편임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 17678,
+    "p50_ratio_appr": 0.236,
+    "bid_by_prob_manwon": {
+     "40%": 16990,
+     "45%": 17320,
+     "50%": 17680,
+     "55%": 18080,
+     "60%": 18490
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 16000,
+      "prob": 21
+     },
+     {
+      "bid_manwon": 16500,
+      "prob": 31
+     },
+     {
+      "bid_manwon": 17000,
+      "prob": 40
+     },
+     {
+      "bid_manwon": 17500,
+      "prob": 47
+     },
+     {
+      "bid_manwon": 18000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 18500,
+      "prob": 60
+     },
+     {
+      "bid_manwon": 19000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 19500,
+      "prob": 71
+     },
+     {
+      "bid_manwon": 20000,
+      "prob": 76
+     }
+    ],
+    "fail_pct": 53,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2022-09-29"
+   },
+   "history": [
+    {
+     "date": "2026-04-14",
+     "type": "매각기일",
+     "low_manwon": 75000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-05-26",
+     "type": "매각기일",
+     "low_manwon": 60000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-07-15",
+     "type": "매각기일",
+     "low_manwon": 48000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-08-14",
+     "type": "매각기일",
+     "low_manwon": 38400,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-09-15",
+     "type": "매각기일",
+     "low_manwon": 30720,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-10-27",
+     "type": "매각기일",
+     "low_manwon": 24576,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-25",
+     "type": "매각기일",
+     "low_manwon": 19660,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-20",
+     "type": "매각기일",
+     "low_manwon": 15728,
+     "result": null
+    },
+    {
+     "date": "2027-01-27",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경10281[2]": {
    "key": "2025타경10281[2]",
    "category": "상가",
@@ -11835,6 +11995,151 @@
     }
    ]
   },
+  "2025타경12110[1]": {
+   "key": "2025타경12110[1]",
+   "category": "건물",
+   "auction_id": "C01IATRG",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 방화동 579-1 ",
+   "emd": "방화동",
+   "type_details": [
+    "근린시설",
+    "대지"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 70700,
+   "low_manwon": 23166,
+   "fails": 5,
+   "bidding_date": "2027-01-21",
+   "area": 478.32,
+   "land_area": 786,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "개화산",
+     "distance_m": 528,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "신방화",
+     "distance_m": 605,
+     "walk_min": 10,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "방화",
+     "distance_m": 670,
+     "walk_min": 11,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "개화산",
+    "distance_m": 528,
+    "walk_min": 9,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "인근에 \"개화산역(지하철 5호선)\" 및 버스정류장 등이 소재하여 대중교통 이용은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 26576,
+    "p50_ratio_appr": 0.376,
+    "bid_by_prob_manwon": {
+     "40%": 25790,
+     "45%": 26250,
+     "50%": 26580,
+     "55%": 27110,
+     "60%": 27670
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 25000,
+      "prob": 30
+     },
+     {
+      "bid_manwon": 26000,
+      "prob": 42
+     },
+     {
+      "bid_manwon": 27000,
+      "prob": 53
+     },
+     {
+      "bid_manwon": 28000,
+      "prob": 62
+     },
+     {
+      "bid_manwon": 29000,
+      "prob": 71
+     },
+     {
+      "bid_manwon": 30000,
+      "prob": 76
+     }
+    ],
+    "fail_pct": 51,
+    "mape": 8.46,
+    "within10": 65.7
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-02-16"
+   },
+   "history": [
+    {
+     "date": "2026-07-16",
+     "type": "매각기일",
+     "low_manwon": 70700,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-08-18",
+     "type": "매각기일",
+     "low_manwon": 56560,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-09-16",
+     "type": "매각기일",
+     "low_manwon": 45248,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-10-28",
+     "type": "매각기일",
+     "low_manwon": 36198,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-26",
+     "type": "매각기일",
+     "low_manwon": 28958,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-21",
+     "type": "매각기일",
+     "low_manwon": 23166,
+     "result": null
+    },
+    {
+     "date": "2027-01-28",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2026타경3751[1]": {
    "key": "2026타경3751[1]",
    "category": "상가",
@@ -12061,299 +12366,6 @@
     },
     {
      "date": "2027-02-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2025타경12110[1]": {
-   "key": "2025타경12110[1]",
-   "category": "건물",
-   "auction_id": "C01IATRG",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 방화동 579-1 ",
-   "emd": "방화동",
-   "type_details": [
-    "근린시설",
-    "대지"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 70700,
-   "low_manwon": 28958,
-   "fails": 4,
-   "bidding_date": "",
-   "area": 478.32,
-   "land_area": 786,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "개화산",
-     "distance_m": 528,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "신방화",
-     "distance_m": 605,
-     "walk_min": 10,
-     "lines": [
-      "9호선"
-     ]
-    },
-    {
-     "name": "방화",
-     "distance_m": 670,
-     "walk_min": 11,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "개화산",
-    "distance_m": 528,
-    "walk_min": 9,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "인근에 \"개화산역(지하철 5호선)\" 및 버스정류장 등이 소재하여 대중교통 이용은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 33021,
-    "p50_ratio_appr": 0.467,
-    "bid_by_prob_manwon": {
-     "40%": 32050,
-     "45%": 32620,
-     "50%": 33020,
-     "55%": 33680,
-     "60%": 34380
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 31000,
-      "prob": 28
-     },
-     {
-      "bid_manwon": 32000,
-      "prob": 39
-     },
-     {
-      "bid_manwon": 33000,
-      "prob": 49
-     },
-     {
-      "bid_manwon": 34000,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 35000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 36000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 37000,
-      "prob": 75
-     }
-    ],
-    "fail_pct": 76,
-    "mape": 8.46,
-    "within10": 65.7
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-02-16"
-   },
-   "history": [
-    {
-     "date": "2026-07-16",
-     "type": "매각기일",
-     "low_manwon": 70700,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-08-18",
-     "type": "매각기일",
-     "low_manwon": 56560,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-09-16",
-     "type": "매각기일",
-     "low_manwon": 45248,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-10-28",
-     "type": "매각기일",
-     "low_manwon": 36198,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-26",
-     "type": "매각기일",
-     "low_manwon": 28958,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-21",
-     "type": "매각기일",
-     "low_manwon": 23166,
-     "result": null
-    },
-    {
-     "date": "2027-01-28",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2025타경12483[1]": {
-   "key": "2025타경12483[1]",
-   "category": "상가",
-   "auction_id": "C26UMKWF",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 등촌동 849 더리브골드타워  제1층 제126호",
-   "emd": "등촌동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "근린",
-   "appr_manwon": 75000,
-   "low_manwon": 19660,
-   "fails": 6,
-   "bidding_date": "",
-   "area": 53.32,
-   "land_area": 25.34,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "양천향교",
-     "distance_m": 463,
-     "walk_min": 8,
-     "lines": [
-      "9호선"
-     ]
-    },
-    {
-     "name": "가양",
-     "distance_m": 868,
-     "walk_min": 15,
-     "lines": [
-      "9호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "양천향교",
-    "distance_m": 463,
-    "walk_min": 8,
-    "lines": [
-     "9호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건 건물까지 차량의 진출입이 가능하며, 인근에 버스정류장과 지하철역 \"양천향교역\"이 소재하고 있어 교통상황 무난한 편임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 22283,
-    "p50_ratio_appr": 0.297,
-    "bid_by_prob_manwon": {
-     "40%": 21420,
-     "45%": 21830,
-     "50%": 22280,
-     "55%": 22790,
-     "60%": 23310
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 21000,
-      "prob": 33
-     },
-     {
-      "bid_manwon": 22000,
-      "prob": 47
-     },
-     {
-      "bid_manwon": 23000,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 24000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 25000,
-      "prob": 75
-     }
-    ],
-    "fail_pct": 83,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2022-09-29"
-   },
-   "history": [
-    {
-     "date": "2026-04-14",
-     "type": "매각기일",
-     "low_manwon": 75000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-05-26",
-     "type": "매각기일",
-     "low_manwon": 60000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-07-15",
-     "type": "매각기일",
-     "low_manwon": 48000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-08-14",
-     "type": "매각기일",
-     "low_manwon": 38400,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-09-15",
-     "type": "매각기일",
-     "low_manwon": 30720,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-10-27",
-     "type": "매각기일",
-     "low_manwon": 24576,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-25",
-     "type": "매각기일",
-     "low_manwon": 19660,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-20",
-     "type": "매각기일",
-     "low_manwon": 15728,
-     "result": null
-    },
-    {
-     "date": "2027-01-27",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
