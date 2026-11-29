@@ -666,6 +666,25 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://forms.gle/zVNPpLnQYa6zbnc86": {
+  "deadline": "2026-12-06",
+  "first": "2026-11-30",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "유튜브 구독",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "유튜브 구독, JG톡파원 1·2편 좋아요와 댓글 후 구글폼 인증",
+   "kind": "공공기관",
+   "org": "전남광주경제자유구역청",
+   "prize": "다이소 2,000원 쿠폰 100명",
+   "start": "2026-11-26",
+   "title": "JG톡파원 유튜브 시청 이벤트",
+   "url": "https://forms.gle/zVNPpLnQYa6zbnc86",
+   "winners": 100
+  }
+ },
  "https://harpersbazaar.co.kr/event/detail/242": {
   "deadline": "2026-12-06",
   "first": "2026-11-19",
@@ -1134,6 +1153,25 @@
    "winners": 20
   }
  },
+ "https://science.kma.go.kr/jbsci/kor/festival/event": {
+  "deadline": "2026-12-06",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-13",
+   "checked": true,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "@jb_sci 팔로우·좋아요, 퀴즈 정답 댓글 후 네이버 폼 제출",
+   "kind": "공공기관",
+   "org": "국립전북기상과학관",
+   "prize": "음료 쿠폰 5명",
+   "start": "2026-11-22",
+   "title": "2026 24절기 SNS 이벤트 (소설)",
+   "url": "https://science.kma.go.kr/jbsci/kor/festival/event?ca=&idx=54&page=&sel_search=&txt_search=&viewMode=view",
+   "winners": 5
+  }
+ },
  "https://seoul.co.kr/event/2026SeoulAdAward/index.php": {
   "deadline": null,
   "first": "2026-11-20",
@@ -1248,7 +1286,8 @@
    "title": "소통이음 이용자 만족도 조사",
    "url": "https://talk.daegu.go.kr",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://tally.so/r/VpL2rN": {
   "deadline": "2026-11-30",
@@ -1269,6 +1308,25 @@
    "winners": 20
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://timeetf.co.kr/board/board.php": {
+  "deadline": "2026-12-15",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-28",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-15",
+   "entry": "form",
+   "how": "구글 폼에서 연금 고민 유형 선택 후 질문 작성 (같은 페이지의 매수 인증 이벤트는 별도이며 매수 필요)",
+   "kind": "금융",
+   "org": "타임폴리오자산운용(TIME ETF)",
+   "prize": "투썸 따뜻한 아메리카노 200명",
+   "start": "2026-11-16",
+   "title": "TIME 액티브 ETF 연금 고민 질문 이벤트",
+   "url": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+   "winners": 200
+  }
  },
  "https://touredu.visitkorea.or.kr/home/support/promotions/prgs/14567": {
   "deadline": "2026-12-13",
@@ -1367,6 +1425,25 @@
    "winners": 400
   }
  },
+ "https://www.gg.go.kr/cont/myggd_hot/user/event26.do": {
+  "deadline": "2026-12-21",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-30",
+   "checked": true,
+   "condition": "뉴스레터 구독(사실상 필수)",
+   "deadline": "2026-12-21",
+   "entry": "form",
+   "how": "뉴스레터 웹진에서 반짝이는 글자 모아 초성 암호 풀고 네이버 폼 제출",
+   "kind": "공공기관",
+   "org": "경기도",
+   "prize": "네이버페이 포인트 5,000원 매주 50명(총 200명)",
+   "start": "2026-11-24",
+   "title": "나의 경기도 핫 연말 퀴즈 이벤트",
+   "url": "https://www.gg.go.kr/cont/myggd_hot/user/event26.do",
+   "winners": 200
+  }
+ },
  "https://www.goodprice.go.kr/cmnt/boardInfo.do": {
   "deadline": "2026-12-16",
   "first": "2026-11-28",
@@ -1405,6 +1482,25 @@
    "winners": 20
   },
   "soon_sent": "2026-11-29"
+ },
+ "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event": {
+  "deadline": "2026-12-21",
+  "first": "2026-11-30",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "휴대폰 본인인증, 시승·방문을 고른 경우 취소·미방문 시 경품 취소",
+   "deadline": "2026-12-21",
+   "entry": "form",
+   "how": "퀴즈 풀고 내 차 만들기(견적)·시승 신청·전시장 방문 예약 중 1개 캡처 업로드 후 룰렛",
+   "kind": "기업",
+   "org": "현대자동차",
+   "prize": "에어팟 5 3명, 배민 기프티콘 100명, 커피 기프티콘 300명 (선착순)",
+   "start": "2026-11-16",
+   "title": "차차 알아보기 룰렛 이벤트",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
+   "winners": 403
+  }
  },
  "https://www.instagram.com/gyeonggi_jang": {
   "deadline": "2026-11-30",
@@ -1702,7 +1798,8 @@
    "title": "수능 응원 댓글 이벤트",
    "url": "https://www.instagram.com/p/Df6mjUSjwKp",
    "winners": 30
-  }
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://www.instagram.com/p/Df6rLmqCVkp": {
   "deadline": "2026-12-03",
@@ -1721,7 +1818,8 @@
    "title": "로컬 여행자 유형 테스트 댓글 이벤트",
    "url": "https://www.instagram.com/p/Df6rLmqCVkp",
    "winners": 40
-  }
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://www.instagram.com/p/Df86QpqPPB-": {
   "deadline": null,
@@ -1742,6 +1840,26 @@
    "winners": 5
   }
  },
+ "https://www.instagram.com/p/Df8Vjm7k051": {
+  "deadline": "2026-11-30",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-11-30",
+   "entry": "form",
+   "how": "안내서 읽고 구글 설문(약 3분) 참여",
+   "kind": "공공기관",
+   "org": "한국여성인권진흥원",
+   "prize": "카페 기프티콘 5천원 200명",
+   "start": "2026-11-20",
+   "title": "디지털 성범죄 예방 안내서 만족도 조사",
+   "url": "https://www.instagram.com/p/Df8Vjm7k051",
+   "winners": 200
+  },
+  "soon_sent": "2026-11-30"
+ },
  "https://www.instagram.com/p/Df8VwjQPZk0": {
   "deadline": "2026-12-03",
   "first": "2026-11-22",
@@ -1759,7 +1877,8 @@
    "title": "수출 1조 달러 기념 대국민 수출퀴즈 이벤트",
    "url": "https://www.instagram.com/p/Df8VwjQPZk0",
    "winners": 2112
-  }
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://www.instagram.com/p/Df8bODINvPI": {
   "deadline": "2026-11-29",
@@ -2019,6 +2138,26 @@
    "winners": 150
   }
  },
+ "https://www.instagram.com/p/DgG50-nHIZC": {
+  "deadline": "2026-11-30",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-04",
+   "checked": true,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-11-30",
+   "entry": "sns",
+   "how": "인스타 팔로우·영상 좋아요 후 디지털정부 이용 경험 댓글",
+   "kind": "공공기관",
+   "org": "행정안전부",
+   "prize": "모바일상품권 1만원 50명",
+   "start": "2026-11-24",
+   "title": "12년 만의 세계 1위! 대한민국 디지털정부 이벤트",
+   "url": "https://www.instagram.com/p/DgG50-nHIZC",
+   "winners": 50
+  },
+  "soon_sent": "2026-11-30"
+ },
  "https://www.instagram.com/p/DgHKJyGCa-h": {
   "deadline": "2026-12-06",
   "first": "2026-11-28",
@@ -2133,7 +2272,8 @@
    "title": "대구시 SNS 만족도 조사",
    "url": "https://www.instagram.com/p/DgL-3j9gTcp/",
    "winners": 100
-  }
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://www.instagram.com/p/DgMVzGAvJdP": {
   "deadline": "2026-12-06",
@@ -2172,6 +2312,26 @@
    "url": "https://www.instagram.com/p/DgMt6NIy_Bp/",
    "winners": 100
   }
+ },
+ "https://www.instagram.com/p/DgO2uubBGt5": {
+  "deadline": "2026-12-03",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-04",
+   "checked": true,
+   "condition": "네이버 블로그 이웃 추가",
+   "deadline": "2026-12-03",
+   "entry": "sns",
+   "how": "블로그 이웃 추가, 네이버폼 인증 후 블로그에 '참여 완료+이뤄낸 일' 댓글",
+   "kind": "공공기관",
+   "org": "경기글로벌게임센터(경기콘텐츠진흥원)",
+   "prize": "BBQ 황금올리브치킨 3명, GS 상품권 1만원 20명",
+   "start": "2026-11-27",
+   "title": "GGC 2026 AWARDS 나의 업적 이벤트",
+   "url": "https://www.instagram.com/p/DgO2uubBGt5",
+   "winners": 23
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://www.instagram.com/p/DgO3gtbuCb3": {
   "deadline": "2026-12-15",
@@ -2230,6 +2390,26 @@
    "winners": 30
   }
  },
+ "https://www.instagram.com/p/DgO7GcOkQC9": {
+  "deadline": "2026-11-30",
+  "first": "2026-11-30",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-11-30",
+   "entry": "form",
+   "how": "게시물 QR로 접속해 유형 테스트 후 설문 완료",
+   "kind": "공공기관",
+   "org": "개인정보보호위원회·한국인터넷진흥원",
+   "prize": "커피 교환권 (수량 미기재)",
+   "start": "2026-11-20",
+   "title": "개인정보 보호 유형 테스트 및 만족도 설문",
+   "url": "https://www.instagram.com/p/DgO7GcOkQC9",
+   "winners": null
+  },
+  "soon_sent": "2026-11-30"
+ },
  "https://www.instagram.com/p/DgOdDEzv4VU": {
   "deadline": "2026-12-06",
   "first": "2026-11-28",
@@ -2285,6 +2465,25 @@
    "title": "가을 숨은 치비언 찾기",
    "url": "https://www.instagram.com/p/DgOxhOAEqkL/",
    "winners": 50
+  }
+ },
+ "https://www.instagram.com/p/DgOzI2BkyOT": {
+  "deadline": "2026-12-08",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-10",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-08",
+   "entry": "sns",
+   "how": "인스타 팔로우 인증샷, 포스터 리그램 후 네이버 폼 제출",
+   "kind": "공공기관",
+   "org": "남원시립김병종미술관",
+   "prize": "올리브영 3만원권 20명, 교촌·배민 3만원권 각 10명, 배스킨라빈스 파인트 40명, 투썸 디저트 20명",
+   "start": "2026-11-27",
+   "title": "새단장 오픈 기념 SNS 이벤트",
+   "url": "https://www.instagram.com/p/DgOzI2BkyOT",
+   "winners": 100
   }
  },
  "https://www.instagram.com/p/DgPCgzWILX7": {
@@ -2439,7 +2638,8 @@
    "title": "수출 1조 달러 기념 대국민 Quiz 이벤트",
    "url": "https://www.kita.net/board/notice/noticeDetail.do?postIndex=1874851",
    "winners": 2112
-  }
+  },
+  "soon_sent": "2026-11-30"
  },
  "https://www.korea.kr/etc/byulbyulList.do": {
   "deadline": "2026-12-06",
@@ -2539,6 +2739,25 @@
    "winners": 250
   },
   "soon_sent": "2026-11-29"
+ },
+ "https://www.musinsa.com/content/1565292232987763711": {
+  "deadline": "2026-12-11",
+  "first": "2026-11-30",
+  "item": {
+   "announce": "2026-12-14",
+   "checked": true,
+   "condition": "무신사 앱 로그인, 본인인증, 마케팅 수신 동의, 알림 허용",
+   "deadline": "2026-12-11",
+   "entry": "app",
+   "how": "앱에서 출석체크·무퀴즈 등 오늘의 미션을 하면 응모권 자동 적립",
+   "kind": "유통·쇼핑",
+   "org": "무신사",
+   "prize": "무신사머니 포인트 총 1,000만 포인트 추첨",
+   "start": "2026-11-20",
+   "title": "무신사 총 1,000만 포인트 이벤트",
+   "url": "https://www.musinsa.com/content/1565292232987763711",
+   "winners": null
+  }
  },
  "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do": {
   "deadline": null,
