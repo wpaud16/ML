@@ -546,7 +546,7 @@ def _bldg_jeonse_ratio(d):
     return float(np.median(rs)) if rs else np.nan
 
 
-def nodanji_row(pg, df):
+def nodanji_row(pg, df, area=None):
     """리치고 단지 페이지가 없는 아파트 (2026-11-30 사용자 요청): 경매 상세(pg) + 국토부 실거래(molit.trade_only)로 입력 행.
     세대수·평형 비중·전세가율은 없음(NaN → 모델이 학습 중앙값으로 채움), 시세 추세는 리치고 단지 차트 대신 시군구 국토부 ㎡당 지수.
     실거래가 없으면 SystemExit (예측 안 함)."""
@@ -554,7 +554,7 @@ def nodanji_row(pg, df):
     sd, sgg, emd = pg.get('sd'), pg.get('sgg'), pg.get('emd')
     addr = pg.get('address') or ''
     jm = re.search(re.escape(emd or '#') + r'\s+(산?\d+(?:-\d+)?)', addr)
-    area = float(pg.get('buildingTotalArea') or 0)
+    area = float(pg.get('buildingTotalArea') or area or 0)   # 상세에 면적이 비면 목록 면적 (2026-11-30)
     T = pd.Timestamp((pg.get('biddingDate') or '')[:10]) if pg.get('biddingDate') and not pg['biddingDate'].startswith('9999') else pd.Timestamp.today().normalize()
     pm = re.search(r'\(([^)]*)\)\s*$', addr)   # 도로명 주소: '(개포동,은마아파트)'
     nm = next((x.strip() for x in (pm.group(1).split(',') if pm else []) if x.strip() and not re.fullmatch(r'\S+[동가리로길]', x.strip())), '')
@@ -571,11 +571,14 @@ def nodanji_row(pg, df):
     ts = molit.trade_only(sd, sgg, emd, jb, area, addr, name=nm) if area else None
     if not ts and kk.get('name') and kk['name'] != nm and area:
         ts = molit.trade_only(sd, sgg, emd, jb, area, addr, name=kk['name'])
+    if not ts and pg.get('appraisedPrice'):   # 2026-11-30: 실거래도 없으면 감정가(시군구 지수 보정)로 대략 예측 (면적 없어도)
+        # 감정 시점: 경매 개시(registrationDate) 무렵 감정 → 그 달 기준
+        ts = molit.appr_sise(sd, sgg, pg['appraisedPrice'], (pg.get('registrationDate') or '')[:10] or None)
     if not ts:
         raise SystemExit(json.dumps({'error': '리치고 단지 없음 · 같은 지번 국토부 실거래 없음'}, ensure_ascii=False))
     mkt = ts['mkt']; tr = ts['trend']; reg = pg.get('registrationDate')
     row = dict(appr=pg['appraisedPrice'], low=pg['lowestSellingPrice'], fails=pg.get('numberOfFailures') or 0,
-               area=area, mkt=mkt, sd=sd, sgg=sgg, emd=emd, seoul=int(sd == '서울'), age=pg.get('constructYear'),
+               area=area or np.nan, mkt=mkt, sd=sd, sgg=sgg, emd=emd, seoul=int(sd == '서울'), age=pg.get('constructYear'),
                hh=np.nan, py_share=np.nan, jeonse_ratio=np.nan, jeonse_ratio_bldg=np.nan,
                mom3=tr['mom3'], mom6=tr['mom6'], mom12=tr['mom12'], dd24=tr['dd24'],
                lag_m=((T - pd.Timestamp(reg[:10])).days / 30.4) if reg else np.nan, date=T)
@@ -586,11 +589,11 @@ def nodanji_row(pg, df):
     for k in ACC_S_COLS:
         row[k] = (ts.get('feat') or {}).get(k, np.nan)
     row['mkt_richgo'] = np.nan; row['danji'] = None
-    info = dict(name=kk.get('name') or nm or None, case=pg.get('caseName'), address=addr, keyword='', pyeong=None, area=area,
+    info = dict(name=kk.get('name') or nm or None, case=pg.get('caseName'), address=addr, keyword='', pyeong=None, area=area or None,
                 appr_eok=round(row['appr'] / 1e8, 3), low_eok=round(row['low'] / 1e8, 3), fails=row['fails'], bidding_date=str(T.date()),
                 richgo_sise_eok=None, model_sise_eok=round(mkt / 1e8, 3), appr_vs_sise=round(row['r_appr_mkt'], 3),
                 nodanji=dict(basis=ts['basis'], n12=ts['n12'], neff=ts['neff'], disp=ts['disp'], floor_bin=ts['floor_bin'],
-                             last_trade=ts['last_trade'], note=ts.get('note')),
+                             last_trade=ts['last_trade'], note=ts.get('note'), appr_based=ts['n12'] == 0, appr_factor=ts.get('appr_factor')),
                 m_sise=dict(mkt=round(mkt / 1e8, 3), trade_w=round(mkt / 1e8, 3), n12=ts['n12'], neff=ts['neff'], w=1.0,
                             no_trade=False, last_trade=ts['last_trade'], note='리치고 단지 없음 → 국토부 실거래만'),
                 no_trade_12m=False)

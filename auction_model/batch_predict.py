@@ -649,7 +649,7 @@ def main():
                     pass
             if not dj:   # 예측은 못 해도 목록에 표시·추적 (2026-11-05 사용자 요청)
                 try:   # 2026-11-30 사용자 요청: 리치고 단지가 없으면 국토부 실거래(같은 지번·단지명)로 시세 → 같은 모델로 예측
-                    p = ap.predict_dict(None, it['id'], df=df, cfg=cfg, prebuilt=ap.nodanji_row(pg, df))
+                    p = ap.predict_dict(None, it['id'], df=df, cfg=cfg, prebuilt=ap.nodanji_row(pg, df, it.get('buildingTotalArea')))
                     items[key] = no_fake_date(dict(base, danji_id=None, danji_name=p.get('name'), **{k: v for k, v in p.items() if k not in ('address', 'area')}), base)
                     items[key].update(risk=risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights')), court=pg.get('caseSite'), category='아파트')
                     continue

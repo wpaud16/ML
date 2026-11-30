@@ -182,6 +182,31 @@ def load_long(sd, sgg, today=None):
         return _MEM[key]
 
 
+def appr_sise(sd, sgg, appr_won, appr_date, today=None):
+    """같은 건물 실거래가 없을 때 대략 시세 (2026-11-30 사용자 요청: 대략적으로라도 예측):
+    법원 감정가 × (지금 시군구 국토부 ㎡당 지수 ÷ 감정 무렵 지수). 지수는 최근 36개월, 감정이 그보다 오래면 가장 오래된 달.
+    국토부 자료가 없으면 감정가 그대로. 반환 dict(mkt, basis, n12=0, …, trend) — trade_only 와 같은 모양."""
+    t0 = pd.Timestamp(today or date.today())
+    f, trend = 1.0, dict(mom3=np.nan, mom6=np.nan, mom12=np.nan, dd24=np.nan)
+    try:
+        m = load_sgg(sd, sgg)
+        lg = load_long(sd, sgg, today)
+        allm = pd.concat([x for x in (lg, m) if x is not None and len(x)], ignore_index=True)
+        ix = allm[allm.d <= t0].groupby('p').ppa.median().sort_index()
+        ix = ix.reindex(pd.period_range(ix.index.min(), ix.index.max(), freq='M')).interpolate(limit_direction='both').rolling(3, min_periods=1).median()
+        I = float(ix.iloc[-1])
+        p0 = pd.Timestamp(appr_date).to_period('M') if appr_date else ix.index[0]
+        f = I / float(ix.get(p0, ix.iloc[0] if p0 < ix.index[0] else I))
+        f = float(np.clip(f, 0.7, 1.4))
+
+        def back(k): return float(ix.iloc[-1 - k]) if len(ix) > k else np.nan
+        trend = dict(mom3=I / back(3) - 1, mom6=I / back(6) - 1, mom12=I / back(12) - 1, dd24=I / float(ix.iloc[-25:].max()) - 1)
+    except Exception:
+        pass
+    return dict(mkt=float(appr_won) * f, basis=f'감정가 기준 (실거래 없음, 감정 후 시군구 시세 {(f - 1) * 100:+.1f}% 보정)', n12=0, neff=0.0,
+                disp=None, floor_bin=None, fprem=1.0, last_trade=None, feat=dict(s_n12=0), trend=trend, note=None, appr_factor=round(f, 4))
+
+
 def _norm_nm(s):
     return re.sub(r'(아파트|apt|APT|\s|\(.*?\)|제?\d+동$)', '', str(s or ''))
 
