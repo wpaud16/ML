@@ -63,6 +63,13 @@ def small_apt(v):
     except (TypeError, ValueError): return False   # 면적 모르면 남김
 
 
+def noname_apt(v):
+    """단지 이름을 몰라 '2동 102호'·'6층601호' 처럼 동·층·호만 남은 아파트 (2026-12-01 사용자 요청: 빼기)."""
+    if v.get('danji_id'): return False
+    nm = v.get('danji_name') or v.get('bldg_name') or ''
+    return not re.search(r'[가-힣A-Za-z]{2,}', re.sub(r'제?\s*\d+\s*(동|층|호)|제|지하', '', nm))
+
+
 def keep(v):
     if v.get('category') not in ('아파트', '오피스텔'): return False
     if (v.get('risk') or {}).get('decision', 'show') != 'show': return False
@@ -71,6 +78,7 @@ def keep(v):
     reg = v.get('region') or ''
     # 2026-11-13 '아파트 전용 50㎡ 이상만' → 2026-11-30 해제 → 2026-12-01 사용자 요청: 전용 40㎡ 이하는 뺌 (도시형생활주택 원룸 등)
     if v.get('category') == '아파트' and small_apt(v): return False
+    if v.get('category') == '아파트' and noname_apt(v): return False
     if '남양주' in reg: return False   # 2026-11-12 사용자 요청: 남양주 제외, 구리만 유지
     if v.get('category') == '아파트' and '구리' in reg:
         s8 = v.get('station8')
@@ -410,7 +418,7 @@ def unmatched(d, today):
         if f.get('category') != '아파트' or (f.get('bidding_date') or '') < today: continue
         if any(x in (f.get('region') or '') for x in ('남양주', '구리', '하남')): continue   # 역세권 판정 불가 지역은 제외
         if (f.get('risk') or {}).get('decision', 'show') == 'hide': continue
-        if small_apt(f): continue   # 전용 40㎡ 이하 제외 (2026-12-01)
+        if small_apt(f) or noname_apt(f): continue   # 전용 40㎡ 이하·이름 모름 제외 (2026-12-01)
         out.append(f)
     return sorted(out, key=lambda f: f.get('bidding_date') or '9999')
 
