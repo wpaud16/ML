@@ -665,7 +665,7 @@ def main():
                 try:   # 2026-11-30 사용자 요청: 리치고 단지가 없으면 국토부 실거래(같은 지번·단지명)로 시세 → 같은 모델로 예측
                     p = ap.predict_dict(None, it['id'], df=df, cfg=cfg, prebuilt=ap.nodanji_row(pg, df, it.get('buildingTotalArea')))
                     items[key] = no_fake_date(dict(base, danji_id=None, danji_name=p.get('name'), **{k: v for k, v in p.items() if k not in ('address', 'area')}), base)
-                    items[key].update(risk=risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights')), court=pg.get('caseSite'), category='아파트')
+                    items[key].update(risk=risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights')), court=pg.get('caseSite'), category='아파트', item_type=pg.get('itemType'))
                     try: put_stations(items[key], kakao_addr.stations(it.get('address')))   # 카카오 좌표 → 주변 역
                     except Exception: pass
                     continue
@@ -673,7 +673,7 @@ def main():
                     pass
                 except Exception as e:
                     how = f'{how} · 국토부 예측 실패: {type(e).__name__}: {str(e)[:60]}'
-                failed.append(dict(base, reason=how, category='아파트', court=pg.get('caseSite'), bldg_name=(kk or {}).get('name'),
+                failed.append(dict(base, reason=how, category='아파트', court=pg.get('caseSite'), bldg_name=(kk or {}).get('name'), item_type=pg.get('itemType'),
                                    risk=risk_check(pg.get('keyword'), None, pg.get('rights')))); continue
             try:
                 p = ap.predict_dict(dj, it['id'], df=df, cfg=cfg)
@@ -681,6 +681,7 @@ def main():
                 items[key]['risk'] = risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights'))
                 items[key]['court'] = pg.get('caseSite')
                 items[key]['category'] = '아파트'
+                items[key]['item_type'] = pg.get('itemType')   # 리치고 물건 분류 — '아파트' 아니면 페이지에서 뺌 (2026-12-01)
                 # 가장 가까운 지하철역 (2026-11-04 사용자 요청: 아파트도 오피스텔처럼 역 표시)
                 try:
                     put_stations(items[key], page_stations(dj, 'danji'))

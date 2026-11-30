@@ -70,6 +70,19 @@ def noname_apt(v):
     return not re.search(r'[가-힣A-Za-z]{2,}', re.sub(r'제?\s*\d+\s*(동|층|호)|제|지하', '', nm))
 
 
+def not_real_apt(v):
+    """리치고 물건 분류가 '아파트'가 아님 (연립·다세대, 노인복지주택 '기타건물', 상가·근린 등) — 2026-12-01 사용자 요청: 진짜 아파트만."""
+    t = v.get('item_type')
+    return bool(t) and t != '아파트'
+
+
+def unverified(v):
+    """등기 요약이 없어 권리를 확인 못 한 물건 (법원 명세서로 '안전' 확인된 건 제외) — 2026-12-01: 깨끗한 물건만."""
+    s = (v.get('risk') or {}).get('summary')
+    if s is None or s.get('registry'): return False
+    return (v.get('safety') or {}).get('grade') != '안전'
+
+
 def keep(v):
     if v.get('category') not in ('아파트', '오피스텔'): return False
     if (v.get('risk') or {}).get('decision', 'show') != 'show': return False
@@ -79,6 +92,8 @@ def keep(v):
     # 2026-11-13 '아파트 전용 50㎡ 이상만' → 2026-11-30 해제 → 2026-12-01 사용자 요청: 전용 40㎡ 이하는 뺌 (도시형생활주택 원룸 등)
     if v.get('category') == '아파트' and small_apt(v): return False
     if v.get('category') == '아파트' and noname_apt(v): return False
+    if v.get('category') == '아파트' and not_real_apt(v): return False
+    if unverified(v): return False
     if '남양주' in reg: return False   # 2026-11-12 사용자 요청: 남양주 제외, 구리만 유지
     if v.get('category') == '아파트' and '구리' in reg:
         s8 = v.get('station8')
@@ -418,7 +433,7 @@ def unmatched(d, today):
         if f.get('category') != '아파트' or (f.get('bidding_date') or '') < today: continue
         if any(x in (f.get('region') or '') for x in ('남양주', '구리', '하남')): continue   # 역세권 판정 불가 지역은 제외
         if (f.get('risk') or {}).get('decision', 'show') == 'hide': continue
-        if small_apt(f) or noname_apt(f): continue   # 전용 40㎡ 이하·이름 모름 제외 (2026-12-01)
+        if small_apt(f) or noname_apt(f) or not_real_apt(f) or unverified(f): continue   # 2026-12-01: 40㎡ 이하·이름 모름·아파트 아님·권리 미확인 제외
         out.append(f)
     return sorted(out, key=lambda f: f.get('bidding_date') or '9999')
 
