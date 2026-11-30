@@ -96,7 +96,10 @@ def fill(pg, url, extra=None, submit=False, yt=''):
                 return 'ready', L
             sb.first.click(); pg.wait_for_timeout(3500)
             body = pg.evaluate('document.body.innerText')
-            ok = not pg.get_by_role('button', name='제출', exact=True).count() and re.search(r'응답이 기록|제출되었|recorded', body)
+            # 2026-11-30: 폼 주인이 확인 문구를 바꾼 경우('참여해 주셔서 감사합니다' 등)도 성공 — 못 알아봐서 착한가격업소에 중복 제출됨
+            ok = not pg.get_by_role('button', name='제출', exact=True).count() and (
+                re.search(r'응답이 기록|제출되었|recorded|감사합니다|감사드립니다|다른 응답 제출|Submit another response', body)
+                or '/formResponse' in pg.url)
             return ('done' if ok else 'stuck'), L + ([] if ok else ['제출 확인 문구 없음'])
         return 'stuck', L + ['다음·제출 버튼 없음']
     return 'stuck', L + ['페이지가 너무 많음']
