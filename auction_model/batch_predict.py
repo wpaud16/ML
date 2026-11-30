@@ -458,7 +458,7 @@ def near_list(sts, limit_m, n=2):
     for d, nm, ln in sts:
         nm = (nm or '').removesuffix('역')
         if not nm or nm in seen: continue
-        if out and d > limit_m: break
+        if d > limit_m: break   # 첫 역도 도보 기준 안일 때만 (2026-11-30)
         seen.add(nm); out.append(dict(name=nm, distance_m=d, walk_min=int(-(-d * 1.3 // 80)), lines=ln))
         if len(out) >= n: break
     return out
@@ -468,8 +468,9 @@ def put_stations(v, sts):
     """역 목록 [(m, 역명, [노선])] → 카드용 station/stations/station8/station5 필드."""
     if not sts: return
     d0, n0, l0 = sts[0]
-    v['station'] = dict(name=n0, distance_m=d0, walk_min=int(-(-d0 * 1.3 // 80)), lines=l0)
-    v['stations'] = near_list(sts, 920)   # 도보 15분 안 역 최대 2개
+    if d0 <= 920:   # 도보 15분(직선 920m) 안 역만 표시 (2026-11-05 규칙, 2026-11-30 첫 역에도 적용)
+        v['station'] = dict(name=n0, distance_m=d0, walk_min=int(-(-d0 * 1.3 // 80)), lines=l0)
+        v['stations'] = near_list(sts, 920)   # 최대 2개
     for k, ln in (('station8', '8호선'), ('station5', '5호선')):   # 하남·구리 판정용 (2026-11-05)
         sx = [x for x in sts if any(ln in s for s in x[2])]
         if sx:

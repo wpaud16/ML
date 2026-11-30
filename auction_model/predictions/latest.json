@@ -53020,25 +53020,7 @@
     "reason": ""
    },
    "court": "서울남부지방법원",
-   "category": "아파트",
-   "station": {
-    "name": "금천구청",
-    "distance_m": 946,
-    "walk_min": 16,
-    "lines": [
-     "1호선"
-    ]
-   },
-   "stations": [
-    {
-     "name": "금천구청",
-     "distance_m": 946,
-     "walk_min": 16,
-     "lines": [
-      "1호선"
-     ]
-    }
-   ]
+   "category": "아파트"
   },
   "2026타경169[1]": {
    "key": "2026타경169[1]",
@@ -54138,24 +54120,6 @@
    },
    "court": "서울북부지방법원",
    "category": "아파트",
-   "station": {
-    "name": "용마산",
-    "distance_m": 1386,
-    "walk_min": 23,
-    "lines": [
-     "7호선"
-    ]
-   },
-   "stations": [
-    {
-     "name": "용마산",
-     "distance_m": 1386,
-     "walk_min": 23,
-     "lines": [
-      "7호선"
-     ]
-    }
-   ],
    "station5": {
     "name": "장한평",
     "distance_m": 1792,
@@ -55081,25 +55045,7 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트",
-   "station": {
-    "name": "홍제",
-    "distance_m": 1271,
-    "walk_min": 21,
-    "lines": [
-     "3호선"
-    ]
-   },
-   "stations": [
-    {
-     "name": "홍제",
-     "distance_m": 1271,
-     "walk_min": 21,
-     "lines": [
-      "3호선"
-     ]
-    }
-   ]
+   "category": "아파트"
   },
   "2026타경100088[1]": {
    "key": "2026타경100088[1]",
@@ -58610,25 +58556,7 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트",
-   "station": {
-    "name": "응암",
-    "distance_m": 975,
-    "walk_min": 16,
-    "lines": [
-     "6호선"
-    ]
-   },
-   "stations": [
-    {
-     "name": "응암",
-     "distance_m": 975,
-     "walk_min": 16,
-     "lines": [
-      "6호선"
-     ]
-    }
-   ]
+   "category": "아파트"
   },
   "2025타경52341[1]": {
    "key": "2025타경52341[1]",
@@ -59399,25 +59327,7 @@
     "reason": ""
    },
    "court": "성남지원",
-   "category": "아파트",
-   "station": {
-    "name": "오리",
-    "distance_m": 1410,
-    "walk_min": 23,
-    "lines": [
-     "수인분당선"
-    ]
-   },
-   "stations": [
-    {
-     "name": "오리",
-     "distance_m": 1410,
-     "walk_min": 23,
-     "lines": [
-      "수인분당선"
-     ]
-    }
-   ]
+   "category": "아파트"
   }
  },
  "failed": [
