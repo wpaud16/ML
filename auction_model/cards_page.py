@@ -877,7 +877,7 @@ table.sc .big{font-size:14.5px}
 .new{color:#d93025;font-size:12px;font-weight:bold}
 .fbar{display:flex;gap:8px;align-items:center;padding:10px 0 4px}
 .fsub{font-size:13px;margin:6px 0 2px} .fsub a{font-size:12px;margin-left:6px}
-.frng input.eo{width:64px} .frng input.ch{width:48px}
+.frng input.eo{width:46px;padding:4px 4px} .frng input.ch{width:36px;padding:4px 4px} .frng{white-space:nowrap}
 .frng{font-size:13px;margin:4px 0} .frng input{width:84px;padding:4px 6px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);font-size:14px}
 .ctag{font-size:11px;color:var(--mut);margin-bottom:2px}
 .fbar button,.fact button{border:1px solid var(--bd);background:var(--bg);color:var(--fg);border-radius:16px;padding:4px 11px;font-size:13px;cursor:pointer}
@@ -1272,9 +1272,9 @@ def build(src, dst):
                     '<div id="fpanel" hidden><div class="fl">종류 <span class="g">(안 고르면 전체)</span></div><div class="fchips" id="fcat"></div>'
                     '<div class="fl">지역 <span class="g">(안 고르면 전체)</span> <a href="#" id="gclr">모두 해제</a></div><div id="fgu"></div>'
                     '<div class="fl">최저입찰가 · 전용면적 <span class="g">(빈 칸 = 제한 없음)</span> <a href="#" id="rclr">지우기</a></div>'
-                    '<div class="frng">최저가 하한 <input id="flo_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="0">억 '
-                    '<input id="flo_c" class="ch" type="number" inputmode="numeric" step="1" min="0" max="9" placeholder="0">천</div>'
-                    '<div class="frng">최저가 상한 <input id="fhi_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="-">억 '
+                    '<div class="frng">최저가 <input id="flo_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="0">억 '
+                    '<input id="flo_c" class="ch" type="number" inputmode="numeric" step="1" min="0" max="9" placeholder="0">천 ~ '
+                    '<input id="fhi_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="-">억 '
                     '<input id="fhi_c" class="ch" type="number" inputmode="numeric" step="1" min="0" max="9" placeholder="0">천</div>'
                     '<div class="frng">전용 <input id="famin" type="number" inputmode="decimal" step="1" min="0" placeholder="하한"> ~ '
                     '<input id="famax" type="number" inputmode="decimal" step="1" min="0" placeholder="상한"> ㎡</div>'
