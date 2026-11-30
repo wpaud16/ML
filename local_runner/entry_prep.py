@@ -67,6 +67,19 @@ def do_youtube(pg, k, video, needs, title, cond, x=None):
 VERIFY = [(re.compile(r'실명\s*인증|본인\s*(인증|확인)|휴대폰\s*인증|아이핀|I-?PIN|checkplus|nice\.co\.kr', re.I), '본인인증(휴대폰 PASS·보안문자 직접)'),
           (re.compile(r'전\s*회원|회원\s*(대상|전용|만)|로그인\s*(후|이 필요|하셔야|해\s*주세요)|로그인이 필요'), '사이트 로그인(회원 대상)')]
 NEEDS_ME = re.compile(r'팔로우|구독|좋아요|댓글|공유|리그램|태그|캡[처쳐]|인증샷|업로드|첨부|스토리|게시물\s*작성|로그인 후|회원\s*가입')
+# 2026-11-30 사용자: 오탐으로 건너뛰지 않게. 하루에 7건이 '공유하기' 버튼·'첨부파일 :' 칸·메뉴의 '회원가입'·'구독 신청' 링크 글자 때문에
+# '내 계정 몫'으로 빠졌다 → 페이지 공통 글자는 지우고, '참여 방법' 부분이 있으면 그 부분만 본다.
+CHROME = re.compile(r'공유\s*(하기|열기|닫기)|(SNS|기사|게시물|페이지)\s*공유|(URL|링크|주소)\s*복사|첨부\s*파일\s*:?\s*(없음)?|로그인\s*회원\s*가입|'
+                    r'회원\s*가입\s*(하기)?\s*(로그인|아이디|비밀번호)|구독\s*신청\s*(지난\s*호|바로가기)|(뉴스레터|웹진)\s*구독\s*신청|'
+                    r'(유튜브|인스타그램|페이스북|블로그|카카오톡?|엑스|X)\s*(바로가기|채널\s*바로가기)|댓글\s*수\s*\(?클릭시')
+HOW = re.compile(r'(참여\s*방법|응모\s*방법|참여하는\s*방법|이벤트\s*방법|참여\s*안내|참여는\s*이렇게|STEP\s*1|미션)')
+
+
+def needs_of(text, extra=''):
+    """응모에 내 계정이 필요한 조건 낱말들. 참여 방법 부분(앞뒤 600자)만, 페이지 공통 글자 지우고."""
+    parts = [text[max(0, m.start() - 50): m.start() + 600] for m in HOW.finditer(text)]
+    body = ' '.join(parts) if parts else text
+    return set(NEEDS_ME.findall(CHROME.sub(' ', body + ' ' + (extra or ''))))
 
 
 def load():
@@ -190,7 +203,7 @@ def main():
                 vm = YT.match(u) or YT.search(text) or next((YT.match(h) for h in links if YT.match(h)), None)
                 video = vm.group(0) if vm else ''
                 cond = text + ' ' + (x.get('how') or '') + ' ' + (x.get('condition') or '')
-                needs = set(NEEDS_ME.findall(cond))
+                needs = needs_of(text, (x.get('how') or '') + ' ' + (x.get('condition') or ''))
                 yt_ok = bool(needs) and needs <= YT_OK and bool(video)   # 유튜브 구독·좋아요·댓글(+캡처)만 필요한 것
                 b = blocker(text)
                 if b:

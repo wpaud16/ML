@@ -56,6 +56,9 @@ def guess(opts):
         for o in opts:
             if re.search(w, o):
                 return o
+    # 2026-11-30: 1~5·1~7 숫자 척도는 첫 보기('1' = 가장 나쁨)를 골랐었음 → 가장 큰 수 (제주관광빅데이터 만족도 '1점' 사례)
+    if len(opts) >= 3 and all(re.fullmatch(r'\s*\d{1,2}\s*(점)?\s*', o or '') for o in opts):
+        return max(opts, key=lambda o: int(re.sub(r'\D', '', o)))
     return next((o for o in opts if o and not re.search(r'^기타|^없|해당 없', o)), opts[0] if opts else None)
 
 
