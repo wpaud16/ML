@@ -874,6 +874,8 @@ table.sc td.nm a{font-weight:bold;color:#8AB4F8;text-decoration:none}
 table.sc .tg{display:inline-block;font-size:10.5px;color:#ddd;background:#2b2b2b;border-radius:4px;padding:1px 5px;white-space:nowrap}
 table.sc .big{font-size:14.5px}
 .foot{color:var(--mut);font-size:12px;margin-top:24px;line-height:1.7}
+.foot summary{cursor:pointer;padding:8px 10px;border:1px dashed var(--line,#ccc);border-radius:8px;font-weight:600}
+.foot .footb{margin-top:8px}.lz{padding:16px 0}
 .new{color:#d93025;font-size:12px;font-weight:bold}
 .fbar{display:flex;gap:8px;align-items:center;padding:10px 0 4px}
 .fsub{font-size:13px;margin:6px 0 2px} .fsub a{font-size:12px;margin-left:6px}
@@ -925,9 +927,9 @@ table.sc .big{font-size:14.5px}
 """
 
 JS = """
-(function(){var t=new Date();var k=new Date(t.getTime()+9*3600e3);var today=Date.UTC(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate());
-document.querySelectorAll('.dday').forEach(function(e){var p=e.getAttribute('data-d').split('-');var d=Date.UTC(+p[0],+p[1]-1,+p[2]);
-var n=Math.round((d-today)/864e5);e.textContent=n>0?('D-'+n):(n==0?'D-day':'기일 지남');});})();
+function DDAY(root){var t=new Date();var k=new Date(t.getTime()+9*3600e3);var today=Date.UTC(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate());
+root.querySelectorAll('.dday').forEach(function(e){var p=e.getAttribute('data-d').split('-');var d=Date.UTC(+p[0],+p[1]-1,+p[2]);
+var n=Math.round((d-today)/864e5);e.textContent=n>0?('D-'+n):(n==0?'D-day':'기일 지남');});}DDAY(document);
 (function(){ /* 탭: 아파트·오피스텔·성적표 → 하위 칸 (2026-11-12) */
 var D=document,R=D.documentElement;R.classList.add('js');
 function $$(s){return Array.prototype.slice.call(D.querySelectorAll(s));}
@@ -939,6 +941,7 @@ function showPane(pid,noSave){var p=D.getElementById(pid);if(!p)return;var m=p.g
  $$('.pane').forEach(function(x){x.classList.toggle('on',x===p);});
  $$('.pane-note').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-main')==m);});
  $$('.sub-t').forEach(function(s){s.classList.toggle('on',s.getAttribute('data-pane')==pid);});
+ if(p.classList.contains('lazy'))LOADALL();
  if(!noSave){save('pane-'+m,pid);save('main',m);}setH();}
 /* 날짜 칸 고정 (2026-11-12): 메뉴 높이 → --navh, 메뉴+날짜칸 → --stk, 지금 보는 날짜 칩 강조 */
 function setH(){var n=D.querySelector('.nav');var nh=n?n.offsetHeight:0;R.style.setProperty('--navh',nh+'px');
@@ -964,10 +967,12 @@ function p2(n){return ('0'+n).slice(-2);}
 var F={cats:['apt','ot'],gus:[]};try{var s=JSON.parse(load('myf')||'null');if(s&&s.cats)F=s;}catch(e){}
 /* 2026-11-30 사용자 요청: 최저가(억)·전용면적(㎡) 범위 필터 — 빈 칸 = 제한 없음 */
 ['lo','hi','amin','amax'].forEach(function(k){if(F[k]==null)F[k]='';});
-var SRC=[];CATS.forEach(function(c){$$('#'+c[0]+'-soon .card,#'+c[0]+'-later .card,#past-'+c[0]+' .card,#'+c[0]+'-nt .card,#'+c[0]+'-um .card').forEach(function(e){SRC.push({c:c[0],lab:c[1],e:e,d:e.getAttribute('data-d')||'',g:e.getAttribute('data-gu')||'',nt:!!e.closest('#'+c[0]+'-nt'),um:!!e.closest('#'+c[0]+'-um'),
+var SRC=[],gcnt={},GUS=[],tmp=null;
+function scan(){SRC=[];CATS.forEach(function(c){$$('#'+c[0]+'-soon .card,#'+c[0]+'-later .card,#past-'+c[0]+' .card,#'+c[0]+'-nt .card,#'+c[0]+'-um .card').forEach(function(e){SRC.push({c:c[0],lab:c[1],e:e,d:e.getAttribute('data-d')||'',g:e.getAttribute('data-gu')||'',nt:!!e.closest('#'+c[0]+'-nt'),um:!!e.closest('#'+c[0]+'-um'),
  lw:parseFloat(e.getAttribute('data-low')),ar:parseFloat(e.getAttribute('data-area'))});});});   /* 2026-11-24: 실거래 없음(참고)도, 2026-11-30: 예측 없음(단지 못 찾음)도 캘린더에 */
-var gcnt={};SRC.forEach(function(x){if(x.g&&x.d>=TD)gcnt[x.g]=(gcnt[x.g]||0)+1;});F.gus.forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});
-(window.CFG_GUS||[]).forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});   /* 2026-11-30: 검색 설정 지역은 물건이 없어도 목록에 */var GUS=Object.keys(gcnt).sort();var tmp=null;
+gcnt={};SRC.forEach(function(x){if(x.g&&x.d>=TD)gcnt[x.g]=(gcnt[x.g]||0)+1;});F.gus.forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});
+(window.CFG_GUS||[]).forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});   /* 2026-11-30: 검색 설정 지역은 물건이 없어도 목록에 */GUS=Object.keys(gcnt).sort();}
+scan();
 function isGG(g){return g.indexOf('시')>=0||g.indexOf('군')==g.length-1;}   /* 경기 = '성남시 수정구'·'과천시' 등, 서울 = '강남구' */
 function chip(box,val,lab,n,sel){var b=D.createElement('button');b.type='button';b.innerHTML=lab+(n!=null?'<i>'+n+'</i>':'');b.setAttribute('data-v',val);
  b.classList.toggle('on',sel.indexOf(val)>=0);b.onclick=function(){var i=sel.indexOf(val);if(i>=0)sel.splice(i,1);else sel.push(val);b.classList.toggle('on',i<0);};box.appendChild(b);}
@@ -1061,7 +1066,19 @@ D.getElementById('fok').onclick=function(){F.cats=tmp.cats;F.gus=tmp.gus;
 D.getElementById('rclr').onclick=function(e){e.preventDefault();['lo_e','lo_c','hi_e','hi_c','amin','amax'].forEach(function(k){D.getElementById('f'+k).value='';});};
 D.getElementById('gclr').onclick=function(e){e.preventDefault();tmp.gus.length=0;$$('#fgu button').forEach(function(b){b.classList.remove('on');});};build();
 /* 2026-11-22: 첫 화면은 항상 캘린더 (주소에 #이 있으면 그 칸) */
-if(!go(location.hash.slice(1),true))showPane('my-list',true);
+/* 2026-11-30 사용자 요청(속도): 상가·건물(그 이후)·기일 지남 칸은 parts/*.html 로 떼어 첫 화면 뒤에 불러옴 */
+var LZP=null;
+function LOADALL(){if(LZP)return LZP;var ps=$$('.pane.lazy');
+ LZP=Promise.all(ps.map(function(p){return fetch(p.getAttribute('data-src')).then(function(r){if(!r.ok)throw 0;return r.text();})
+  .then(function(t){var z=p.querySelector('.lz');if(z)z.remove();p.insertAdjacentHTML('beforeend',t);p.classList.remove('lazy');DDAY(p);})
+  .catch(function(){var z=p.querySelector('.lz');if(z)z.textContent='불러오지 못했어요 — 새로고침해 주세요';});}))
+  .then(function(){var op=D.getElementById('fpanel').hidden;scan();if(op)build();setH();
+   var h=location.hash.slice(1);if(h&&h!=='foot'&&!HG)HG=go(h,true);});
+ return LZP;}
+function FOOT(){var f=D.getElementById('foot');if(f&&location.hash=='#foot'){f.open=true;setTimeout(function(){f.scrollIntoView();},0);}}
+window.addEventListener('hashchange',FOOT);
+var HG=go(location.hash.slice(1),true);if(!HG)showPane('my-list',true);FOOT();
+if(window.fetch&&window.Promise){if(D.readyState=='complete')setTimeout(LOADALL,50);else window.addEventListener('load',function(){setTimeout(LOADALL,50);});}
 })();
 """
 
@@ -1152,6 +1169,9 @@ def prev_keys(day, pred_dir):
         return None
 
 
+LAZY = {'shop-soon', 'shop-later', 'bldg-later', 'past-apt', 'past-ot'}   # 첫 화면 뒤에 불러오는 칸 (2026-11-30)
+
+
 def build(src, dst):
     d = json.load(open(src))
     COURT.clear(); COURT.update(load_court())
@@ -1183,12 +1203,18 @@ def build(src, dst):
     # 2026-11-12 사용자 요청: 아파트·오피스텔·성적표를 탭으로, 그 안을 7일 이내·그 이후·기일 지남 등으로 나누고 날짜별로 바로 이동
     parts, nav, total = [], [], {}
     subnav = {}   # main -> [(pane_id, label, n)]
+    lazy, ver = {}, now.strftime('%Y%m%d%H%M%S')
 
     def pane(main, pid, label, n, inner, dates=None):
         subnav.setdefault(main, []).append((pid, label.split(' · ')[0].replace(' (참고)', ''), n))
         chips = ''
         if dates and len(dates) > 1:
             chips = '<div class="dchips">' + ''.join(f'<a href="#{pid}-{d}">{day_label(d)} <b>{c}</b></a>' for d, c in dates) + '</div>'
+        if pid in LAZY:   # 2026-11-30 사용자 요청(속도): 무거운 칸은 parts/{pid}.html 로 떼고 나중에 불러옴
+            lazy[pid] = chips + inner
+            parts.append(f'<section class="pane lazy" id="{pid}" data-main="{main}" data-src="parts/{pid}.html?v={ver}"><h3>{label} ({n}건)</h3>'
+                         '<p class="g lz">불러오는 중…</p></section>')
+            return
         parts.append(f'<section class="pane" id="{pid}" data-main="{main}"><h3>{label} ({n}건)</h3>{chips}{inner}</section>')
 
     def by_date(pid, rows, render):
@@ -1320,8 +1346,14 @@ def build(src, dst):
 <h1>🏠 경매 전체 카드</h1><div class="meta">예측 {E(gen)} 기준 · 아파트 {total['아파트']}건 · 오피스텔 {total['오피스텔']}건 · 상가 {total.get('상가', 0)} · 건물 {total.get('건물', 0)}건 · 매각기일 순</div>
 <div class="nav">{''.join(nav)}</div>
 {''.join(parts)}
-<div class="foot" id="foot">{foot}</div></div><script>window.CFG_GUS={json.dumps(cfg_gus(), ensure_ascii=False)};</script><script>{JS}</script></body></html>"""
+<details class="foot" id="foot"><summary>ⓘ 설명 보기 · 표시 기준 · 검색 지역 · 모델·시세 설명</summary><div class="footb">{foot}</div></details></div><script>window.CFG_GUS={json.dumps(cfg_gus(), ensure_ascii=False)};</script><script>{JS}</script></body></html>"""
     os.makedirs(os.path.dirname(dst), exist_ok=True)
+    pdir = os.path.join(os.path.dirname(dst), 'parts')
+    os.makedirs(pdir, exist_ok=True)
+    for fn in os.listdir(pdir):   # 지난 빌드 조각 정리
+        if fn.endswith('.html') and fn[:-5] not in lazy: os.remove(os.path.join(pdir, fn))
+    for pid, html in lazy.items():
+        open(os.path.join(pdir, pid + '.html'), 'w').write(html)
     open(dst, 'w').write(doc)
     print('page', dst, total, f'{len(doc.encode()) / 1024:.0f}KB')
 
