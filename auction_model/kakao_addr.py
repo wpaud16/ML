@@ -49,6 +49,43 @@ def lookup(address):
     return out
 
 
+def _get(path, params):
+    key = os.environ.get('KAKAO_REST_KEY', '').strip()
+    if not key: return None
+    u = 'https://dapi.kakao.com' + path + '?' + urllib.parse.urlencode(params)
+    return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'Authorization': 'KakaoAK ' + key}), timeout=10))
+
+
+def stations(address, radius=2000):
+    """주소 → 주변 지하철역 [(직선거리m, 역명, [노선...])] 가까운 순 (2026-11-30: 단지 못 찾은 아파트도 역 거리 표시).
+    batch_predict.page_stations 와 같은 모양. 실패하면 None."""
+    q = query_of(address)
+    if not q: return None
+    c = _cache(); ck = 'st|' + q
+    if ck in c: return [tuple(x) for x in c[ck]] if c[ck] is not None else None
+    try:
+        d = _get('/v2/local/search/address.json', dict(query=q, size=1))
+        if d is None: return None
+        doc = (d.get('documents') or [None])[0]
+        out = None
+        if doc:
+            r = _get('/v2/local/search/category.json', dict(category_group_code='SW8', x=doc['x'], y=doc['y'], radius=radius, sort='distance'))
+            by = {}
+            for p in (r or {}).get('documents') or []:
+                pn = p.get('place_name') or ''
+                nm = re.sub(r'역(\s.*)?$', '', pn).strip()
+                ln = pn.split('역', 1)[-1].strip() if '역' in pn else ''
+                if not nm: continue
+                if nm not in by: by[nm] = [int(p.get('distance') or 0), nm, []]
+                if ln and ln not in by[nm][2]: by[nm][2].append(ln)
+            out = sorted(by.values())
+    except Exception:
+        return None
+    with _LOCK:
+        c[ck] = out; _DIRTY[0] = True
+    return [tuple(x) for x in out] if out is not None else None
+
+
 def save():
     if _DIRTY[0] and _C is not None:
         with _LOCK:

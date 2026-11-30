@@ -47430,7 +47430,35 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "도곡",
+    "distance_m": 204,
+    "walk_min": 4,
+    "lines": [
+     "수인분당선",
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "도곡",
+     "distance_m": 204,
+     "walk_min": 4,
+     "lines": [
+      "수인분당선",
+      "3호선"
+     ]
+    },
+    {
+     "name": "한티",
+     "distance_m": 568,
+     "walk_min": 10,
+     "lines": [
+      "수인분당선"
+     ]
+    }
+   ]
   },
   "2025타경101733[1]": {
    "key": "2025타경101733[1]",
@@ -47897,7 +47925,33 @@
     "reason": "특수물건(감정가<시세60%)"
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "학여울",
+    "distance_m": 554,
+    "walk_min": 10,
+    "lines": [
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "학여울",
+     "distance_m": 554,
+     "walk_min": 10,
+     "lines": [
+      "3호선"
+     ]
+    },
+    {
+     "name": "대치",
+     "distance_m": 616,
+     "walk_min": 11,
+     "lines": [
+      "3호선"
+     ]
+    }
+   ]
   },
   "2026타경100973[1]": {
    "key": "2026타경100973[1]",
@@ -48119,7 +48173,36 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "논현",
+    "distance_m": 208,
+    "walk_min": 4,
+    "lines": [
+     "7호선",
+     "신분당선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "논현",
+     "distance_m": 208,
+     "walk_min": 4,
+     "lines": [
+      "7호선",
+      "신분당선"
+     ]
+    },
+    {
+     "name": "신사",
+     "distance_m": 442,
+     "walk_min": 8,
+     "lines": [
+      "3호선",
+      "신분당선"
+     ]
+    }
+   ]
   },
   "2025타경103165[4]": {
    "key": "2025타경103165[4]",
@@ -48816,7 +48899,25 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "압구정로데오",
+    "distance_m": 626,
+    "walk_min": 11,
+    "lines": [
+     "수인분당선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "압구정로데오",
+     "distance_m": 626,
+     "walk_min": 11,
+     "lines": [
+      "수인분당선"
+     ]
+    }
+   ]
   },
   "2024타경3917[1]": {
    "key": "2024타경3917[1]",
@@ -49306,7 +49407,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "학여울",
+    "distance_m": 554,
+    "walk_min": 10,
+    "lines": [
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "학여울",
+     "distance_m": 554,
+     "walk_min": 10,
+     "lines": [
+      "3호선"
+     ]
+    },
+    {
+     "name": "대치",
+     "distance_m": 616,
+     "walk_min": 11,
+     "lines": [
+      "3호선"
+     ]
+    }
+   ]
   },
   "2025타경104355[1]": {
    "key": "2025타경104355[1]",
@@ -49693,7 +49820,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "봉은사",
+    "distance_m": 286,
+    "walk_min": 5,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "봉은사",
+     "distance_m": 286,
+     "walk_min": 5,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "청담",
+     "distance_m": 586,
+     "walk_min": 10,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ]
   },
   "2025타경103132[1]": {
    "key": "2025타경103132[1]",
@@ -50425,7 +50578,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "봉은사",
+    "distance_m": 286,
+    "walk_min": 5,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "봉은사",
+     "distance_m": 286,
+     "walk_min": 5,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "청담",
+     "distance_m": 586,
+     "walk_min": 10,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ]
   },
   "2025타경104285[1]": {
    "key": "2025타경104285[1]",
@@ -50847,7 +51026,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "봉은사",
+    "distance_m": 286,
+    "walk_min": 5,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "봉은사",
+     "distance_m": 286,
+     "walk_min": 5,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "청담",
+     "distance_m": 586,
+     "walk_min": 10,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ]
   },
   "2025타경2782[1]": {
    "key": "2025타경2782[1]",
@@ -51309,7 +51514,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "봉은사",
+    "distance_m": 286,
+    "walk_min": 5,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "봉은사",
+     "distance_m": 286,
+     "walk_min": 5,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "청담",
+     "distance_m": 586,
+     "walk_min": 10,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ]
   },
   "2025타경52331[1]": {
    "key": "2025타경52331[1]",
@@ -51604,7 +51835,35 @@
     "reason": ""
    },
    "court": "서울동부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "고덕",
+    "distance_m": 207,
+    "walk_min": 4,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "고덕",
+     "distance_m": 207,
+     "walk_min": 4,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station8": {
+    "name": "암사역사공원",
+    "distance_m": 1582,
+    "walk_min": 26
+   },
+   "station5": {
+    "name": "고덕",
+    "distance_m": 207,
+    "walk_min": 4
+   }
   },
   "2025타경52391[1]": {
    "key": "2025타경52391[1]",
@@ -51839,7 +52098,43 @@
     "reason": ""
    },
    "court": "서울동부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "명일",
+    "distance_m": 227,
+    "walk_min": 4,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "명일",
+     "distance_m": 227,
+     "walk_min": 4,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "암사역사공원",
+     "distance_m": 638,
+     "walk_min": 11,
+     "lines": [
+      "사공원역 8호선"
+     ]
+    }
+   ],
+   "station8": {
+    "name": "암사역사공원",
+    "distance_m": 638,
+    "walk_min": 11
+   },
+   "station5": {
+    "name": "명일",
+    "distance_m": 227,
+    "walk_min": 4
+   }
   },
   "2026타경3561[1]": {
    "key": "2026타경3561[1]",
@@ -52144,7 +52439,33 @@
     "reason": ""
    },
    "court": "서울남부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "등촌",
+    "distance_m": 500,
+    "walk_min": 9,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "등촌",
+     "distance_m": 500,
+     "walk_min": 9,
+     "lines": [
+      "9호선"
+     ]
+    },
+    {
+     "name": "염창",
+     "distance_m": 544,
+     "walk_min": 9,
+     "lines": [
+      "9호선"
+     ]
+    }
+   ]
   },
   "2026타경5261[1]": {
    "key": "2026타경5261[1]",
@@ -52436,7 +52757,38 @@
     "reason": ""
    },
    "court": "서울남부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "발산",
+    "distance_m": 560,
+    "walk_min": 10,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "발산",
+     "distance_m": 560,
+     "walk_min": 10,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 596,
+     "walk_min": 10,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station5": {
+    "name": "발산",
+    "distance_m": 560,
+    "walk_min": 10
+   }
   },
   "2026타경6152[1]": {
    "key": "2026타경6152[1]",
@@ -52668,7 +53020,25 @@
     "reason": ""
    },
    "court": "서울남부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "금천구청",
+    "distance_m": 946,
+    "walk_min": 16,
+    "lines": [
+     "1호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "금천구청",
+     "distance_m": 946,
+     "walk_min": 16,
+     "lines": [
+      "1호선"
+     ]
+    }
+   ]
   },
   "2026타경169[1]": {
    "key": "2026타경169[1]",
@@ -52900,7 +53270,34 @@
     "reason": ""
    },
    "court": "서울북부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "방학",
+    "distance_m": 728,
+    "walk_min": 12,
+    "lines": [
+     "1호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "방학",
+     "distance_m": 728,
+     "walk_min": 12,
+     "lines": [
+      "1호선"
+     ]
+    },
+    {
+     "name": "창동",
+     "distance_m": 864,
+     "walk_min": 15,
+     "lines": [
+      "1호선",
+      "4호선"
+     ]
+    }
+   ]
   },
   "2025타경860[1]": {
    "key": "2025타경860[1]",
@@ -53135,7 +53532,44 @@
     "reason": ""
    },
    "court": "서울북부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "청량리",
+    "distance_m": 146,
+    "walk_min": 3,
+    "lines": [
+     "1호선",
+     "수인분당선",
+     "경의중앙선",
+     "경춘선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "청량리",
+     "distance_m": 146,
+     "walk_min": 3,
+     "lines": [
+      "1호선",
+      "수인분당선",
+      "경의중앙선",
+      "경춘선"
+     ]
+    },
+    {
+     "name": "제기동",
+     "distance_m": 841,
+     "walk_min": 14,
+     "lines": [
+      "1호선"
+     ]
+    }
+   ],
+   "station5": {
+    "name": "마장",
+    "distance_m": 1662,
+    "walk_min": 28
+   }
   },
   "2025타경11723[1]": {
    "key": "2025타경11723[1]",
@@ -53703,7 +54137,30 @@
     "reason": ""
    },
    "court": "서울북부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "용마산",
+    "distance_m": 1386,
+    "walk_min": 23,
+    "lines": [
+     "7호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "용마산",
+     "distance_m": 1386,
+     "walk_min": 23,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ],
+   "station5": {
+    "name": "장한평",
+    "distance_m": 1792,
+    "walk_min": 30
+   }
   },
   "2026타경10841[1]": {
    "key": "2026타경10841[1]",
@@ -54336,7 +54793,38 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "이대",
+    "distance_m": 408,
+    "walk_min": 7,
+    "lines": [
+     "2호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "이대",
+     "distance_m": 408,
+     "walk_min": 7,
+     "lines": [
+      "2호선"
+     ]
+    },
+    {
+     "name": "아현",
+     "distance_m": 552,
+     "walk_min": 9,
+     "lines": [
+      "2호선"
+     ]
+    }
+   ],
+   "station5": {
+    "name": "애오개",
+    "distance_m": 573,
+    "walk_min": 10
+   }
   },
   "2026타경50447[1]": {
    "key": "2026타경50447[1]",
@@ -54593,7 +55081,25 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "홍제",
+    "distance_m": 1271,
+    "walk_min": 21,
+    "lines": [
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "홍제",
+     "distance_m": 1271,
+     "walk_min": 21,
+     "lines": [
+      "3호선"
+     ]
+    }
+   ]
   },
   "2026타경100088[1]": {
    "key": "2026타경100088[1]",
@@ -54888,7 +55394,25 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "남부터미널",
+    "distance_m": 776,
+    "walk_min": 13,
+    "lines": [
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "남부터미널",
+     "distance_m": 776,
+     "walk_min": 13,
+     "lines": [
+      "3호선"
+     ]
+    }
+   ]
   },
   "2025타경103101[1]": {
    "key": "2025타경103101[1]",
@@ -55285,7 +55809,25 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "방배",
+    "distance_m": 697,
+    "walk_min": 12,
+    "lines": [
+     "2호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "방배",
+     "distance_m": 697,
+     "walk_min": 12,
+     "lines": [
+      "2호선"
+     ]
+    }
+   ]
   },
   "2025타경103618[1]": {
    "key": "2025타경103618[1]",
@@ -55725,7 +56267,25 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "내방",
+    "distance_m": 591,
+    "walk_min": 10,
+    "lines": [
+     "7호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "내방",
+     "distance_m": 591,
+     "walk_min": 10,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ]
   },
   "2026타경101131[1]": {
    "key": "2026타경101131[1]",
@@ -55967,7 +56527,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "남부터미널",
+    "distance_m": 691,
+    "walk_min": 12,
+    "lines": [
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "남부터미널",
+     "distance_m": 691,
+     "walk_min": 12,
+     "lines": [
+      "3호선"
+     ]
+    },
+    {
+     "name": "서초",
+     "distance_m": 804,
+     "walk_min": 14,
+     "lines": [
+      "2호선"
+     ]
+    }
+   ]
   },
   "2026타경100434[1]": {
    "key": "2026타경100434[1]",
@@ -56359,7 +56945,25 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "내방",
+    "distance_m": 685,
+    "walk_min": 12,
+    "lines": [
+     "7호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "내방",
+     "distance_m": 685,
+     "walk_min": 12,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ]
   },
   "2025타경104699[1]": {
    "key": "2025타경104699[1]",
@@ -56711,7 +57315,33 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "방배",
+    "distance_m": 711,
+    "walk_min": 12,
+    "lines": [
+     "2호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "방배",
+     "distance_m": 711,
+     "walk_min": 12,
+     "lines": [
+      "2호선"
+     ]
+    },
+    {
+     "name": "서초",
+     "distance_m": 757,
+     "walk_min": 13,
+     "lines": [
+      "2호선"
+     ]
+    }
+   ]
   },
   "2026타경101199[1]": {
    "key": "2026타경101199[1]",
@@ -56971,7 +57601,27 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "양재",
+    "distance_m": 126,
+    "walk_min": 3,
+    "lines": [
+     "신분당선",
+     "3호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "양재",
+     "distance_m": 126,
+     "walk_min": 3,
+     "lines": [
+      "신분당선",
+      "3호선"
+     ]
+    }
+   ]
   },
   "2025타경2485[1]": {
    "key": "2025타경2485[1]",
@@ -57316,7 +57966,34 @@
     "reason": ""
    },
    "court": "서울중앙지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "양재시민의숲",
+    "distance_m": 641,
+    "walk_min": 11,
+    "lines": [
+     "신분당선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "양재시민의숲",
+     "distance_m": 641,
+     "walk_min": 11,
+     "lines": [
+      "신분당선"
+     ]
+    },
+    {
+     "name": "양재",
+     "distance_m": 867,
+     "walk_min": 15,
+     "lines": [
+      "신분당선",
+      "3호선"
+     ]
+    }
+   ]
   },
   "2025타경50304[1]": {
    "key": "2025타경50304[1]",
@@ -57683,7 +58360,25 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "이태원",
+    "distance_m": 721,
+    "walk_min": 12,
+    "lines": [
+     "6호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "이태원",
+     "distance_m": 721,
+     "walk_min": 12,
+     "lines": [
+      "6호선"
+     ]
+    }
+   ]
   },
   "2026타경50182[1]": {
    "key": "2026타경50182[1]",
@@ -57915,7 +58610,25 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "응암",
+    "distance_m": 975,
+    "walk_min": 16,
+    "lines": [
+     "6호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "응암",
+     "distance_m": 975,
+     "walk_min": 16,
+     "lines": [
+      "6호선"
+     ]
+    }
+   ]
   },
   "2025타경52341[1]": {
    "key": "2025타경52341[1]",
@@ -58145,7 +58858,33 @@
     "reason": ""
    },
    "court": "서울서부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "응암",
+    "distance_m": 294,
+    "walk_min": 5,
+    "lines": [
+     "6호선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "응암",
+     "distance_m": 294,
+     "walk_min": 5,
+     "lines": [
+      "6호선"
+     ]
+    },
+    {
+     "name": "역촌",
+     "distance_m": 805,
+     "walk_min": 14,
+     "lines": [
+      "촌역 6호선"
+     ]
+    }
+   ]
   },
   "2025타경12135[1]": {
    "key": "2025타경12135[1]",
@@ -58382,7 +59121,25 @@
     "reason": ""
    },
    "court": "서울북부지방법원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "양원",
+    "distance_m": 815,
+    "walk_min": 14,
+    "lines": [
+     "경의중앙선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "양원",
+     "distance_m": 815,
+     "walk_min": 14,
+     "lines": [
+      "경의중앙선"
+     ]
+    }
+   ]
   },
   "2025타경53631[1]": {
    "key": "2025타경53631[1]",
@@ -58642,7 +59399,25 @@
     "reason": ""
    },
    "court": "성남지원",
-   "category": "아파트"
+   "category": "아파트",
+   "station": {
+    "name": "오리",
+    "distance_m": 1410,
+    "walk_min": 23,
+    "lines": [
+     "수인분당선"
+    ]
+   },
+   "stations": [
+    {
+     "name": "오리",
+     "distance_m": 1410,
+     "walk_min": 23,
+     "lines": [
+      "수인분당선"
+     ]
+    }
+   ]
   }
  },
  "failed": [

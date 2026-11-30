@@ -17,6 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import auction_predictor as ap
 import search_cfg   # 종류별 최저가 범위 (2026-11-18)
+import kakao_addr   # 단지 못 찾은 아파트: 이름·역 (2026-11-30)
 
 KST = timezone(timedelta(hours=9))
 REGIONS = [('서울', '강남구'), ('서울', '서초구'), ('서울', '강동구'), ('서울', '광진구'), ('서울', '송파구'),
@@ -463,6 +464,18 @@ def near_list(sts, limit_m, n=2):
     return out
 
 
+def put_stations(v, sts):
+    """역 목록 [(m, 역명, [노선])] → 카드용 station/stations/station8/station5 필드."""
+    if not sts: return
+    d0, n0, l0 = sts[0]
+    v['station'] = dict(name=n0, distance_m=d0, walk_min=int(-(-d0 * 1.3 // 80)), lines=l0)
+    v['stations'] = near_list(sts, 920)   # 도보 15분 안 역 최대 2개
+    for k, ln in (('station8', '8호선'), ('station5', '5호선')):   # 하남·구리 판정용 (2026-11-05)
+        sx = [x for x in sts if any(ln in s for s in x[2])]
+        if sx:
+            v[k] = dict(name=sx[0][1], distance_m=sx[0][0], walk_min=int(-(-sx[0][0] * 1.3 // 80)))
+
+
 def officetel_items(items, skipped, failed, cache, now, workers=8):
     from concurrent.futures import ThreadPoolExecutor
     import officetel_model as om
@@ -652,6 +665,8 @@ def main():
                     p = ap.predict_dict(None, it['id'], df=df, cfg=cfg, prebuilt=ap.nodanji_row(pg, df, it.get('buildingTotalArea')))
                     items[key] = no_fake_date(dict(base, danji_id=None, danji_name=p.get('name'), **{k: v for k, v in p.items() if k not in ('address', 'area')}), base)
                     items[key].update(risk=risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights')), court=pg.get('caseSite'), category='아파트')
+                    try: put_stations(items[key], kakao_addr.stations(it.get('address')))   # 카카오 좌표 → 주변 역
+                    except Exception: pass
                     continue
                 except SystemExit:
                     pass
@@ -667,17 +682,7 @@ def main():
                 items[key]['category'] = '아파트'
                 # 가장 가까운 지하철역 (2026-11-04 사용자 요청: 아파트도 오피스텔처럼 역 표시)
                 try:
-                    sts = page_stations(dj, 'danji')
-                    if sts:
-                        d0, n0, l0 = sts[0]
-                        items[key]['station'] = dict(name=n0, distance_m=d0, walk_min=int(-(-d0 * 1.3 // 80)), lines=l0)
-                        items[key]['stations'] = near_list(sts, 920)   # 도보 15분 안 역 최대 2개
-                        s8 = [x for x in sts if any('8호선' in ln for ln in x[2])]
-                        if s8:
-                            items[key]['station8'] = dict(name=s8[0][1], distance_m=s8[0][0], walk_min=int(-(-s8[0][0] * 1.3 // 80)))
-                        s5 = [x for x in sts if any('5호선' in ln for ln in x[2])]   # 하남: 5호선역 도보 15분 (2026-11-05)
-                        if s5:
-                            items[key]['station5'] = dict(name=s5[0][1], distance_m=s5[0][0], walk_min=int(-(-s5[0][0] * 1.3 // 80)))
+                    put_stations(items[key], page_stations(dj, 'danji'))
                 except Exception:
                     pass
                 # 주변 단지 시세를 종합 시세의 네 번째 근거로 (2026-11-05)
