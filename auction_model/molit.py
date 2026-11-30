@@ -145,6 +145,110 @@ def sise_feat(t, ix, I, tp, t0):
                 s_q60=float(np.quantile(a, .6)) if len(a) >= 3 else np.nan)
 
 
+LONG_MONTHS = 36
+
+
+def load_long(sd, sgg, today=None):
+    """시군구 14~36개월 전 거래 (리치고 단지 없는 물건용, 2026-11-30). 지난 달은 바뀌지 않으므로 없는 달만 받아 apt_<코드>_long.csv.gz 에 쌓음.
+    API 실패한 달은 건너뜀 (있는 만큼만)."""
+    lawd = CODE.get((sd, sgg))
+    if not lawd: return None
+    key = lawd + '_long'
+    if key in _MEM: return _MEM[key]
+    with _LOCK:
+        if key in _MEM: return _MEM[key]
+        path = os.path.join(CACHE, f'apt_{lawd}_long.csv.gz')
+        old = pd.read_csv(path, dtype=str) if os.path.exists(path) else pd.DataFrame(columns=COLS + ['ym'])
+        want = [x for x in _months(LONG_MONTHS, today) if x not in _months(13, today)]
+        have = set(old.ym.unique()) if len(old) else set()
+        parts = [old[old.ym.isin(want)]] if len(old) else []
+        got = False
+        if _key():
+            for ym in want:
+                if ym in have: continue
+                rows, page = [], 1
+                try:
+                    while True:
+                        items, total = _call(lawd, ym, page)
+                        rows += [{c: x.get(c, '') for c in COLS} | {'ym': ym} for x in items]
+                        if page * 1000 >= total: break
+                        page += 1
+                except Exception:
+                    continue
+                parts.append(pd.DataFrame(rows, columns=COLS + ['ym'])); got = True
+        new = pd.concat(parts, ignore_index=True) if parts else old
+        if got: new.to_csv(path, index=False, compression='gzip')
+        _MEM[key] = _prep(new) if len(new) else new
+        return _MEM[key]
+
+
+def _norm_nm(s):
+    return re.sub(r'(아파트|apt|APT|\s|\(.*?\)|제?\d+동$)', '', str(s or ''))
+
+
+def trade_only(sd, sgg, emd, jibun, area, address, today=None, name=None):
+    """리치고 단지 페이지가 없는 아파트용 시세 (2026-11-30 사용자 요청: 단지 못 찾은 물건도 예측).
+    건물 찾기: 같은 동·지번, 지번이 없으면(도로명 주소) 같은 동·단지명(국토부 aptNm).
+    ① 같은 건물·전용 ±1㎡ 최근 12개월 실거래 → m_sise 와 같은 층 보정·최근 가중 평균
+    ② 없으면 같은 건물 비슷한 면적(±20%) 12개월 ㎡당 × 전용면적
+    ③ 12개월에 없으면 최대 36개월 전까지(①→②) — 시군구 국토부 ㎡당 지수로 오늘 값에 맞춤
+    없으면 None. 반환 dict(mkt, basis, n12, neff, disp, last_trade, feat, trend=dict(mom3, mom6, mom12, dd24), note)."""
+    m = load_sgg(sd, sgg)
+    if m is None or not len(m) or not emd: return None
+    nn = _norm_nm(name)
+
+    def pick(x):
+        same = x.umdNm.map(lambda u: u == emd or emd in str(u).split())
+        if jibun:
+            s = x[same & (x.jb == jibun)]
+            if len(s) or not nn: return s
+        if not nn or len(nn) < 2: return x.iloc[:0]
+        return x[same & x.aptNm.map(lambda a: (lambda b: len(b) >= 2 and (nn in b or b in nn))(_norm_nm(a)))]
+    t0 = pd.Timestamp(today or date.today())
+    sj = pick(m)
+    ix = m[m.d <= t0].groupby('p').ppa.median().sort_index()
+    rec = sj[sj.d >= t0 - pd.DateOffset(months=12)] if len(sj) else sj
+    top = sj.top.max() if len(sj) else np.nan
+    exact = rec[(rec.area - area).abs() <= 1.0].sort_values('d') if len(rec) else rec
+    near = rec[((rec.area - area).abs() / area) <= 0.2].sort_values('d') if len(rec) else rec
+    t, basis = (exact, '같은 면적') if len(exact) else (near, '같은 건물 비슷한 면적(㎡당)') if len(near) else (None, None)
+    old_used = False
+    if t is None:   # ③ 36개월
+        try: lg = load_long(sd, sgg, today)
+        except Exception: lg = None
+        if lg is not None and len(lg):
+            allm = pd.concat([lg, m], ignore_index=True)
+            ix = allm[allm.d <= t0].groupby('p').ppa.median().sort_index()
+            sl = pick(allm)
+            if len(sl):
+                top = sl.top.max()
+                ex2 = sl[(sl.area - area).abs() <= 1.0].sort_values('d')
+                nr2 = sl[((sl.area - area).abs() / area) <= 0.2].sort_values('d')
+                t, basis = (ex2, '같은 면적 (3년 안, 지수 보정)') if len(ex2) else (nr2, '같은 건물 비슷한 면적 (3년 안, ㎡당·지수 보정)') if len(nr2) else (None, None)
+                old_used = t is not None
+    if t is None or not len(t): return None
+    fb = fbin(floor_of(address), top); tp = FP.get(fb, 1.0)
+    ix = ix.reindex(pd.period_range(ix.index.min(), ix.index.max(), freq='M')).interpolate(limit_direction='both').rolling(3, min_periods=1).median()
+    I = float(ix.iloc[-1])
+    fl = np.array([tp / FP.get(fbin(f, tt), 1.0) for f, tt in zip(t.floor, t.top)])
+    val = (t.price.values if basis.startswith('같은 면적') else t.ppa.values * area) * fl
+    if old_used:   # 오래된 거래는 시군구 지수로 오늘 값에 맞춤
+        val = val * np.array([I / float(ix.get(p, I)) for p in t.p])
+    age = (t0 - t.d).dt.days.values / 30.4; wt = 0.5 ** (age / (12 if old_used else 3))
+
+    def back(k):
+        return float(ix.iloc[-1 - k]) if len(ix) > k else np.nan
+    trend = dict(mom3=I / back(3) - 1, mom6=I / back(6) - 1, mom12=I / back(12) - 1 if len(ix) > 12 else np.nan,
+                 dd24=I / float(ix.max()) - 1)
+    try: feat = sise_feat(exact, ix, I, tp, t0) if len(exact) and not old_used else dict(s_n12=0)
+    except Exception: feat = dict(s_n12=int(len(exact)))
+    st = _STALE.get(CODE.get((sd, sgg)))
+    return dict(mkt=float(np.sum(wt * val) / wt.sum()), basis=basis, n12=int(len(t)), neff=round(float(wt.sum()), 2),
+                disp=round(float(np.std(val, ddof=1) / np.mean(val)), 3) if len(val) >= 3 else None, floor_bin=fb, fprem=tp,
+                last_trade=dict(date=str(t.d.max().date()), price=int(t.price.iloc[-1]), area=float(t.area.iloc[-1])),
+                feat=feat, trend=trend, note=f'국토부 {st}' if st else None)
+
+
 def m_sise(sd, sgg, emd, jibun_addr, area, address, richgo_won, today=None, lag_days=0):
     """M 시세 (원). today = 기준일(기본 오늘), lag_days = 기준일 이전 며칠까지 계약된 거래만 (재학습: 매각일 −30일, 백테스트와 같게). 반환 dict(mkt, richgo, richgo_floor, trade_w, trade_avg, n12, neff, disp, w, floor_bin, fprem, no_trade, note)."""
     out = dict(mkt=richgo_won, richgo=richgo_won, no_trade=None, n12=0, w=0.0)   # no_trade None = 확인 못 함(숨기지 않음)

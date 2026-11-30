@@ -211,7 +211,7 @@ def build(today, now_hour=None):
     lo = today.isoformat() if hour < 10 else (today + dt.timedelta(days=1)).isoformat()
     sold = sold_keys()  # 이미 낙찰된 물건은 목록에서 뺀다 (성적표에만)
     items = [v for v in L['items'].values() if cp.keep(v) and (v.get('bidding_date') or '') >= lo and v['key'] not in sold
-             and v.get('no_trade_12m') is not True]   # 1년 실거래 0건 아파트는 메일에서 숨김 (웹페이지 '실거래 없음(참고)', 2026-11-05)
+             and v.get('no_trade_12m') is not True and not v.get('nodanji')]   # 리치고 단지 없음(국토부만 예측)도 메일 제외 (2026-11-30)   # 1년 실거래 0건 아파트는 메일에서 숨김 (웹페이지 '실거래 없음(참고)', 2026-11-05)
     pk = prev_keys(today)
     cp.VIEWS.clear(); cp.VIEWS.update(cp.load_views())
     # 오늘 기일 물건은 법원경매정보에서 실제 진행 여부 확인 (노트북에서만, 실패해도 메일은 발송)

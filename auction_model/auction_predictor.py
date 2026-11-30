@@ -546,10 +546,51 @@ def _bldg_jeonse_ratio(d):
     return float(np.median(rs)) if rs else np.nan
 
 
-def predict_dict(danji, auction_id, df=None, cfg=None):
+def nodanji_row(pg, df):
+    """리치고 단지 페이지가 없는 아파트 (2026-11-30 사용자 요청): 경매 상세(pg) + 국토부 실거래(molit.trade_only)로 입력 행.
+    세대수·평형 비중·전세가율은 없음(NaN → 모델이 학습 중앙값으로 채움), 시세 추세는 리치고 단지 차트 대신 시군구 국토부 ㎡당 지수.
+    실거래가 없으면 SystemExit (예측 안 함)."""
+    import molit
+    sd, sgg, emd = pg.get('sd'), pg.get('sgg'), pg.get('emd')
+    addr = pg.get('address') or ''
+    jm = re.search(re.escape(emd or '#') + r'\s+(산?\d+(?:-\d+)?)', addr)
+    area = float(pg.get('buildingTotalArea') or 0)
+    T = pd.Timestamp((pg.get('biddingDate') or '')[:10]) if pg.get('biddingDate') and not pg['biddingDate'].startswith('9999') else pd.Timestamp.today().normalize()
+    pm = re.search(r'\(([^)]*)\)\s*$', addr)   # 도로명 주소: '(개포동,은마아파트)'
+    nm = next((x.strip() for x in (pm.group(1).split(',') if pm else []) if x.strip() and not re.fullmatch(r'\S+[동가리로길]', x.strip())), '')
+    if not nm and jm:
+        nm = re.sub(r'\s+(제?\d+동|제?\d+층|\d+,\d+층).*$', '', addr.split(jm.group(1), 1)[-1].strip()).strip()
+    ts = molit.trade_only(sd, sgg, emd, jm.group(1) if jm else None, area, addr, name=nm) if area else None
+    if not ts:
+        raise SystemExit(json.dumps({'error': '리치고 단지 없음 · 같은 지번 국토부 실거래 없음'}, ensure_ascii=False))
+    mkt = ts['mkt']; tr = ts['trend']; reg = pg.get('registrationDate')
+    row = dict(appr=pg['appraisedPrice'], low=pg['lowestSellingPrice'], fails=pg.get('numberOfFailures') or 0,
+               area=area, mkt=mkt, sd=sd, sgg=sgg, emd=emd, seoul=int(sd == '서울'), age=pg.get('constructYear'),
+               hh=np.nan, py_share=np.nan, jeonse_ratio=np.nan, jeonse_ratio_bldg=np.nan,
+               mom3=tr['mom3'], mom6=tr['mom6'], mom12=tr['mom12'], dd24=tr['dd24'],
+               lag_m=((T - pd.Timestamp(reg[:10])).days / 30.4) if reg else np.nan, date=T)
+    row['r_appr_mkt'] = row['appr'] / mkt; row['r_low_mkt'] = row['low'] / mkt
+    row['heat'] = recent_heat(df, row['seoul'], T)
+    row['rate'] = rate_at(T); row['rate_chg6'] = rate_at(T) - rate_at(T - pd.DateOffset(months=6))
+    row['tohu_r'] = int(tohu_at(T, sd, sgg, emd)); row['regulated'] = regulated_at(T, sd, sgg); row['loan_ratio'] = loan_ratio(T, sd, sgg, mkt)
+    for k in ACC_S_COLS:
+        row[k] = (ts.get('feat') or {}).get(k, np.nan)
+    row['mkt_richgo'] = np.nan; row['danji'] = None
+    info = dict(name=nm or None, case=pg.get('caseName'), address=addr, keyword='', pyeong=None, area=area,
+                appr_eok=round(row['appr'] / 1e8, 3), low_eok=round(row['low'] / 1e8, 3), fails=row['fails'], bidding_date=str(T.date()),
+                richgo_sise_eok=None, model_sise_eok=round(mkt / 1e8, 3), appr_vs_sise=round(row['r_appr_mkt'], 3),
+                nodanji=dict(basis=ts['basis'], n12=ts['n12'], neff=ts['neff'], disp=ts['disp'], floor_bin=ts['floor_bin'],
+                             last_trade=ts['last_trade'], note=ts.get('note')),
+                m_sise=dict(mkt=round(mkt / 1e8, 3), trade_w=round(mkt / 1e8, 3), n12=ts['n12'], neff=ts['neff'], w=1.0,
+                            no_trade=False, last_trade=ts['last_trade'], note='리치고 단지 없음 → 국토부 실거래만'),
+                no_trade_12m=False)
+    return pd.DataFrame([row]), info
+
+
+def predict_dict(danji, auction_id, df=None, cfg=None, prebuilt=None):
     cfg = cfg or json.load(open(os.path.join(HERE, 'auction_config.json')))
     df = load_train() if df is None else df
-    row, info = target_row(danji, auction_id, df)
+    row, info = prebuilt if prebuilt is not None else target_row(danji, auction_id, df)   # prebuilt = nodanji_row (2026-11-30)
     T = row.date.iloc[0]
     c_raw = float(np.mean([fit_predict(m, df, row, T)[0] for m in ENSEMBLE]))
     c_ens = c_raw

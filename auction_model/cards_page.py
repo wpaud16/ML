@@ -610,6 +610,12 @@ def card(v, today, cid=None, res=None):
             L.append(f"📈 월세 {pb['monthly_rent_manwon']}만 × 약 {pb['years']:.1f}년({pb['months']}개월)이면 50% 가격 {pb['price_manwon'] / 1e4:.2f}억 <span class=\"g\">(대출·세금·비용 제외 단순 계산)</span>")
     gw = gap_short(v)
     if gw: L.append(f'<span class="warn s">{gw}</span>')
+    nd = v.get('nodanji')
+    if nd:   # 2026-11-30: 리치고 단지 없음 → 국토부 실거래로만 시세
+        lt = nd.get('last_trade') or {}
+        low_w = ' · 시세가 최저가보다 낮게 잡힘 — 실거래가 오래됐거나 층·동 차이일 수 있어요' if (v.get('model_sise_eok') or 0) < (v.get('low_manwon') or 0) / 1e4 else ''
+        L.append(f'<span class="warn s">⚠ 리치고 단지 없음 — 국토부 실거래 {nd.get("n12")}건({E(nd.get("basis") or "")})만으로 시세 추정'
+                 + (f' · 최근 {lt.get("date")} {lt.get("price", 0) / 1e8:.2f}억({lt.get("area")}㎡)' if lt else '') + f' · 일반 물건보다 오차 큼{low_w}</span>')
     sa = v.get('small_danji_adj') or {}
     if sa.get('applied'):
         L.append('<span class="g s">🏘 소규모 단지(300세대 미만) −3% 보정 적용</span>')
@@ -855,6 +861,7 @@ table.sc .big{font-size:14.5px}
 .new{color:#d93025;font-size:12px;font-weight:bold}
 .fbar{display:flex;gap:8px;align-items:center;padding:10px 0 4px}
 .fsub{font-size:13px;margin:6px 0 2px} .fsub a{font-size:12px;margin-left:6px}
+.frng input.eo{width:64px} .frng input.ch{width:48px}
 .frng{font-size:13px;margin:4px 0} .frng input{width:84px;padding:4px 6px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);font-size:14px}
 .ctag{font-size:11px;color:var(--mut);margin-bottom:2px}
 .fbar button,.fact button{border:1px solid var(--bd);background:var(--bg);color:var(--fg);border-radius:16px;padding:4px 11px;font-size:13px;cursor:pointer}
@@ -956,8 +963,14 @@ function grp(box,lab,gs){if(!gs.length)return;var h=D.createElement('div');h.cla
 function openP(){tmp={cats:F.cats.slice(),gus:F.gus.slice()};var a=D.getElementById('fcat'),b=D.getElementById('fgu');a.innerHTML='';b.innerHTML='';
  CATS.forEach(function(c){chip(a,c[0],c[1],SRC.filter(function(x){return x.c==c[0]&&x.d>=TD;}).length,tmp.cats);});
  grp(b,'서울',GUS.filter(function(g){return !isGG(g);}));grp(b,'경기',GUS.filter(isGG));
- ['lo','hi','amin','amax'].forEach(function(k){D.getElementById('f'+k).value=F[k];});
+ ['lo','hi'].forEach(function(k){var v=F[k];D.getElementById('f'+k+'_e').value=v===''?'':Math.floor(+v+1e-9);
+  D.getElementById('f'+k+'_c').value=v===''?'':Math.round((+v-Math.floor(+v+1e-9))*10);});
+ ['amin','amax'].forEach(function(k){D.getElementById('f'+k).value=F[k];});
  D.getElementById('fpanel').hidden=false;setH();}
+/* 2026-11-30 사용자 요청: 금액은 'N억 M천' 으로 입력 → 억 단위 소수(3억 4천 = 3.4) */
+function eokOf(k){var e=D.getElementById('f'+k+'_e').value.trim(),c=D.getElementById('f'+k+'_c').value.trim();if(e===''&&c==='')return '';
+ var v=(+e||0)+Math.min(9,Math.max(0,+c||0))/10;return String(Math.round(v*10)/10);}
+function eokTxt(v){if(v==='')return '';var e=Math.floor(+v+1e-9),c=Math.round((+v-e)*10);return (e?e+'억':'')+(c?(e?' ':'')+c+'천':'')||'0';}
 function inR(v,lo,hi){if(lo===''&&hi==='')return true;if(isNaN(v))return true;return (lo===''||v>=+lo)&&(hi===''||v<=+hi);}   /* 값이 없는 카드는 거르지 않음 */
 function rngTxt(lo,hi,u){if(lo===''&&hi==='')return '';return (lo!==''?lo:'')+'~'+(hi!==''?hi:'')+u;}
 function dl(d){var p=d.split('-');if(p.length<3)return '미정';var w='일월화수목금토'[new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()];return (+p[1])+'/'+(+p[2])+'('+w+')';}
@@ -967,7 +980,7 @@ function sumOf(x){var c=x.e,t=c.querySelector('.t'),tx=c.textContent,nm='',tags=
  if(t){var q=t.cloneNode(true);q.querySelectorAll('.hh,.new').forEach(function(e){e.remove();});nm=q.textContent.split('·')[0].trim();}
  var sz=t&&(t.textContent.match(/전용 ([0-9.]+)㎡/)||t.textContent.match(/([0-9.]+)㎡/));
  if(!sz&&!isNaN(x.ar))sz=['전용 '+x.ar+'㎡',x.ar];
- if(x.nt)tags.push('🔍실거래 없음');if(x.um)tags.push('🔍예측 없음');if(tx.indexOf('✅ 정밀(낙찰 시)')>=0)tags.push('✅정밀(낙찰 시)');else if(tx.indexOf('✅ 정밀')>=0)tags.push('✅정밀');if(t&&t.textContent.indexOf('🛡 안전')>=0)tags.push('🛡안전');
+ if(x.nt)tags.push('🔍실거래 없음');if(x.um)tags.push(c.getAttribute('data-p50')?'🔍국토부 예측':'🔍예측 없음');if(tx.indexOf('✅ 정밀(낙찰 시)')>=0)tags.push('✅정밀(낙찰 시)');else if(tx.indexOf('✅ 정밀')>=0)tags.push('✅정밀');if(t&&t.textContent.indexOf('🛡 안전')>=0)tags.push('🛡안전');
  var cs=c.getAttribute('data-case')||'',p5=c.getAttribute('data-p50');
  var sub=[x.g].concat(sz?[(/전용/.test(sz[0])?'전용 ':'')+(+sz[1]).toFixed(1).replace(/\.0$/,'')+'㎡']:[]).concat(tags).filter(Boolean).join(' · ');
  var lo=tx.match(/최저가? ([0-9.]+억)/),pc=tx.match(/최저가 [0-9.]+억 [(]시세 대비 ([0-9]+)%/),pa=tx.match(/최저 [0-9.]+억 [(]([0-9]+)%[)]/);
@@ -1018,16 +1031,17 @@ function build(){var xs=SRC.filter(function(x){return (!F.cats.length||F.cats.in
  xs=xs.filter(function(x){return x.d>=TD;});
  var nm=CATS.filter(function(c){return F.cats.indexOf(c[0])>=0;}).map(function(c){return c[1].split(' ')[1];});
  var gs=F.gus.length?(F.gus.length>3?F.gus.slice(0,3).join('·')+' 외 '+(F.gus.length-3)+'곳':F.gus.join('·')):'모든 지역';
- var rr=[rngTxt(F.lo,F.hi,'억'),rngTxt(F.amin,F.amax,'㎡')].filter(Boolean);
+ var rr=[(F.lo!==''||F.hi!=='')?eokTxt(F.lo)+'~'+eokTxt(F.hi):'',rngTxt(F.amin,F.amax,'㎡')].filter(Boolean);
  D.getElementById('fsum').textContent=(nm.length?nm.join('·'):'모든 종류')+' · '+gs+(rr.length?' · 최저가·면적 '+rr.join(' · '):'')+' · 다가오는 '+xs.length+'건';
  var tb=D.querySelector('.tab[data-main="my"]');if(tb){var b=tb.querySelector('b');if(!b){b=D.createElement('b');tb.appendChild(D.createTextNode(' '));tb.appendChild(b);}b.textContent=xs.length;}
  save('myf',JSON.stringify(F));setH();}
 D.getElementById('fbtn').onclick=function(){var p=D.getElementById('fpanel');if(!p.hidden){p.hidden=true;setH();}else openP();};
 D.getElementById('fcancel').onclick=function(){D.getElementById('fpanel').hidden=true;setH();};
 D.getElementById('fok').onclick=function(){F.cats=tmp.cats;F.gus=tmp.gus;
- ['lo','hi','amin','amax'].forEach(function(k){var v=D.getElementById('f'+k).value.trim();F[k]=(v===''||isNaN(+v))?'':String(+v);});
+ F.lo=eokOf('lo');F.hi=eokOf('hi');
+ ['amin','amax'].forEach(function(k){var v=D.getElementById('f'+k).value.trim();F[k]=(v===''||isNaN(+v))?'':String(+v);});
  D.getElementById('fpanel').hidden=true;build();window.scrollTo(0,0);};
-D.getElementById('rclr').onclick=function(e){e.preventDefault();['lo','hi','amin','amax'].forEach(function(k){D.getElementById('f'+k).value='';});};
+D.getElementById('rclr').onclick=function(e){e.preventDefault();['lo_e','lo_c','hi_e','hi_c','amin','amax'].forEach(function(k){D.getElementById('f'+k).value='';});};
 D.getElementById('gclr').onclick=function(e){e.preventDefault();tmp.gus.length=0;$$('#fgu button').forEach(function(b){b.classList.remove('on');});};build();
 /* 2026-11-22: 첫 화면은 항상 캘린더 (주소에 #이 있으면 그 칸) */
 if(!go(location.hash.slice(1),true))showPane('my-list',true);
@@ -1177,6 +1191,8 @@ def build(src, dst):
 
     for cat, title, anchor in (('아파트', '🏢 아파트', 'apt'), ('오피스텔', '🏬 오피스텔 (서울 · 역 도보 10분)', 'ot')):
         xs = sorted((v for v in items if v['category'] == cat), key=lambda v: (v.get('bidding_date') or '9999', v.get('danji_name') or ''))
+        nd = [v for v in xs if v.get('nodanji')]   # 리치고 단지 없음 → 국토부 실거래로만 예측 (2026-11-30), 아래 '단지 못 찾음' 칸에
+        xs = [v for v in xs if not v.get('nodanji')]
         nt = [v for v in xs if v.get('no_trade_12m') is True]   # 1년 실거래 0건 → 따로 (2026-11-05 사용자 결정: 예측 오차 큼)
         xs = [v for v in xs if v.get('no_trade_12m') is not True]
         total[cat] = len(xs)
@@ -1200,10 +1216,13 @@ def build(src, dst):
                  + ''.join(card(v, today) for v in nt))
         # 예측 불가(단지 못 찾음) 물건: 2026-11-05 숨김 → 2026-11-30 사용자 요청으로 다시 표시 (투자용, 예측 없이 사실만)
         um = unmatched(d, today) if cat == '아파트' else []
-        if um:
-            html, dates = by_date(f'{anchor}-um', um, unmatched_card)
-            pane(anchor, f'{anchor}-um', '🔍 예측 없음 (단지 못 찾음)', len(um),
-                 '<p class="g s">리치고에 단지 페이지가 없어 시세·낙찰가 예측이 없는 물건 — 도시형생활주택·나홀로 단지 등이 많음, 권리·시세 직접 확인</p>' + html, dates)
+        um_all = sorted([('nd', v) for v in nd if (v.get('bidding_date') or '') >= today] + [('um', f) for f in um],
+                        key=lambda x: (x[1].get('bidding_date') or '9999', x[0]))
+        if um_all:
+            html, dates = by_date(f'{anchor}-um', um_all, lambda x: card(x[1], today) if x[0] == 'nd' else unmatched_card(x[1]))
+            pane(anchor, f'{anchor}-um', '🔍 단지 못 찾음 (국토부 실거래로 예측·참고)', len(um_all),
+                 '<p class="g s">리치고에 단지 페이지가 없는 물건 — 같은 지번·단지명의 국토부 실거래(최대 3년, 오래된 거래는 시군구 지수로 보정)로 시세를 잡아 같은 모델로 예측. '
+                 '세대수·전세가율·단지 시세 추세가 없어 일반 물건보다 오차가 큼, 메일에는 넣지 않음. 실거래도 없는 물건은 예측 없이 사실만 · 도시형생활주택·나홀로 단지 많음</p>' + html, dates)
     # 빌라·상가·건물 탭 (2026-11-16 사용자 요청) — 예측 없이 사실만, other_items.py 결과
     oth = load_others(os.path.dirname(src))
     for cat, title, anchor, cond in OTHER_CATS:
@@ -1236,8 +1255,10 @@ def build(src, dst):
                     '<div id="fpanel" hidden><div class="fl">종류 <span class="g">(안 고르면 전체)</span></div><div class="fchips" id="fcat"></div>'
                     '<div class="fl">지역 <span class="g">(안 고르면 전체)</span> <a href="#" id="gclr">모두 해제</a></div><div id="fgu"></div>'
                     '<div class="fl">최저입찰가 · 전용면적 <span class="g">(빈 칸 = 제한 없음)</span> <a href="#" id="rclr">지우기</a></div>'
-                    '<div class="frng">최저가 <input id="flo" type="number" inputmode="decimal" step="0.1" min="0" placeholder="하한"> ~ '
-                    '<input id="fhi" type="number" inputmode="decimal" step="0.1" min="0" placeholder="상한"> 억</div>'
+                    '<div class="frng">최저가 하한 <input id="flo_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="0">억 '
+                    '<input id="flo_c" class="ch" type="number" inputmode="numeric" step="1" min="0" max="9" placeholder="0">천</div>'
+                    '<div class="frng">최저가 상한 <input id="fhi_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="-">억 '
+                    '<input id="fhi_c" class="ch" type="number" inputmode="numeric" step="1" min="0" max="9" placeholder="0">천</div>'
                     '<div class="frng">전용 <input id="famin" type="number" inputmode="decimal" step="1" min="0" placeholder="하한"> ~ '
                     '<input id="famax" type="number" inputmode="decimal" step="1" min="0" placeholder="상한"> ㎡</div>'
                     '<div class="fact"><button type="button" id="fok">적용</button><button type="button" id="fcancel">닫기</button></div></div>'
