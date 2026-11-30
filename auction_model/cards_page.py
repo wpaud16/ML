@@ -187,16 +187,20 @@ def gap_short(v):
 
 
 # ---- 1원 단위 추천 입찰가 (2026-11-25 사용자 요청) ----
-# q% 가격 → 다음 딱 떨어지는 금액(1억↑ 100만원, 1천만↑ 10만원, 그 아래 1만원)으로 올림 → 사건별로 고정된 끝자리.
-# 경쟁자가 많이 쓰는 딱 떨어지는 금액 바로 위에 서기 위한 것. 올림·끝자리로 바뀌는 낙찰확률은 1%p 안쪽.
+# 2026-11-30 사용자 요청: 선형으로 — 예전엔 100만원 단위 올림이라 예측이 35만원 움직여도 추천가가 100만원 뛰었음(삼부 823→824백만).
+# 이제 q% 가격을 1만원 단위로 올림(1천만 미만은 1천원) + 사건별 고정 끝자리 → 추천가가 예측 변화만큼만 움직임.
+# 딱 떨어지는 금액(1억↑ 100만원, 1천만↑ 10만원, 그 아래 1만원) 바로 아래(단위의 5% 안)면 그 금액 바로 위로 (경쟁자 많이 쓰는 금액 넘기).
 REC_Q = (45, 50, 55)
 
 
 def _rec_one(won, key, q):
     import math, zlib
-    step = 1_000_000 if won >= 1e8 else 100_000 if won >= 1e7 else 10_000
-    tail = step // 100 + zlib.crc32(f'{key}|{q}'.encode()) % (step // 10 - step // 100)
-    return int(math.ceil(won / step) * step + tail)
+    unit = 10_000 if won >= 1e7 else 1_000
+    big = 1_000_000 if won >= 9.5e7 else 100_000 if won >= 9.5e6 else 10_000   # 1억·1천만 바로 아래도 넘기게
+    base = math.ceil(won / unit) * unit
+    if base % big and big - base % big <= big * 0.05: base = math.ceil(base / big) * big
+    tail = unit // 10 + zlib.crc32(f'{key}|{q}'.encode()) % (unit - unit // 10)
+    return int(base + tail)
 
 
 def _prob_at(prices, won):
