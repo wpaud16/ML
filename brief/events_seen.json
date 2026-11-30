@@ -77,6 +77,25 @@
   },
   "soon_sent": "2026-11-19"
  },
+ "https://blog.naver.com/junggu4u/224491192526": {
+  "deadline": "2026-12-07",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-07",
+   "entry": "form",
+   "how": "중구 소식 4번째 기사의 빈칸 정답을 설문으로 제출",
+   "kind": "공공기관",
+   "org": "서울특별시 중구",
+   "prize": "신세계상품권 5만원 10명, 치킨 기프티콘 30명, 커피세트 기프티콘 160명",
+   "start": "2026-11-30",
+   "title": "중구 뉴스 빈칸 퀴즈",
+   "url": "https://blog.naver.com/junggu4u/224491192526",
+   "winners": 200
+  }
+ },
  "https://blog.naver.com/kins20/224480163208": {
   "deadline": "2026-11-24",
   "first": "2026-11-19",
@@ -937,6 +956,25 @@
    "winners": 100
   }
  },
+ "https://me2.kr/7rxQx": {
+  "deadline": "2026-12-07",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-14",
+   "checked": false,
+   "condition": "유튜브 계정",
+   "deadline": "2026-12-07",
+   "entry": "sns",
+   "how": "영상 시청 후 OX 퀴즈 정답을 영상 댓글로 작성",
+   "kind": "공공기관",
+   "org": "질병관리청(아프지마TV)",
+   "prize": "케이크 모바일 쿠폰 20명",
+   "start": "2026-11-30",
+   "title": "성장일기 9부 OX 퀴즈 이벤트",
+   "url": "https://me2.kr/7rxQx",
+   "winners": 20
+  }
+ },
  "https://mediahub.seoul.go.kr/missions/2000319": {
   "deadline": "2026-11-22",
   "first": "2026-11-19",
@@ -1406,6 +1444,44 @@
   },
   "soon_sent": "2026-11-29"
  },
+ "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-01",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "이메일 구독",
+   "deadline": "2026-12-18",
+   "entry": "form",
+   "how": "웹진에 이메일로 구독 신청 후 구글 폼 제출",
+   "kind": "공공기관",
+   "org": "제주특별자치도개발공사",
+   "prize": "네이버페이 포인트 5만원 1명, 3만원 2명, 3천원 10명",
+   "start": "2026-11-27",
+   "title": "삼다소담 웹진 이달의 구독 이벤트(Vol.73)",
+   "url": "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php",
+   "winners": 13
+  }
+ },
+ "https://wonju.go.kr/survey/survey_write/IspOuJaR": {
+  "deadline": null,
+  "first": "2026-12-01",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "누리집 만족도 설문 제출",
+   "kind": "공공기관",
+   "org": "원주시",
+   "prize": "커피 기프티콘 50명(모음 사이트 기준, 공식 페이지에는 경품 기재 없음)",
+   "start": "2026-11-24",
+   "title": "2026 원주시 누리집 만족도 설문조사",
+   "url": "https://wonju.go.kr/survey/survey_write/IspOuJaR",
+   "winners": 50
+  }
+ },
  "https://www.gg.go.kr/bbs/boardView.do": {
   "deadline": "2026-12-04",
   "first": "2026-11-28",
@@ -1423,7 +1499,8 @@
    "title": "경기도뉴스포털 만족도 조사 이벤트",
    "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=276274137&bsIdx=838&menuId=1534",
    "winners": 400
-  }
+  },
+  "soon_sent": "2026-12-01"
  },
  "https://www.gg.go.kr/cont/myggd_hot/user/event26.do": {
   "deadline": "2026-12-21",
@@ -2275,6 +2352,101 @@
   },
   "soon_sent": "2026-11-30"
  },
+ "https://www.instagram.com/p/DgL-i7YytuF": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "SNS 계정",
+   "deadline": "2026-12-09",
+   "entry": "sns",
+   "how": "영상 시청·응원 댓글 후 퀴즈 정답과 ID 제출",
+   "kind": "공공기관",
+   "org": "사천시",
+   "prize": "교촌 허니콤보 10명, 배스킨라빈스 20명, 롯데리아 30명, 스타벅스 100명",
+   "start": "2026-11-26",
+   "title": "사천 영상 퀴즈 이벤트",
+   "url": "https://www.instagram.com/p/DgL-i7YytuF",
+   "winners": 160
+  }
+ },
+ "https://www.instagram.com/p/DgL1buEyY1N": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": false,
+   "condition": "SNS 구독",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "구독 캡처, 명소 추천 댓글, 폼 제출",
+   "kind": "공공기관",
+   "org": "서울특별시 관악구",
+   "prize": "네이버페이 1만원 30명",
+   "start": "2026-11-20",
+   "title": "힐링 명소 추천 이벤트",
+   "url": "https://www.instagram.com/p/DgL1buEyY1N",
+   "winners": 30
+  }
+ },
+ "https://www.instagram.com/p/DgLx8iWIRap": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-14",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "팔로우·좋아요, 새해 소원 댓글, 폼 제출",
+   "kind": "공공기관",
+   "org": "울산광역시",
+   "prize": "피자헛 콤비네이션 10명, BBQ 치킨 세트 10명",
+   "start": "2026-11-26",
+   "title": "2027 새해 소원 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgLx8iWIRap",
+   "winners": 20
+  }
+ },
+ "https://www.instagram.com/p/DgMALLpEzdc": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-09",
+   "entry": "sns",
+   "how": "팔로우 후 할인 카드뉴스 보고 사고 싶은 제품 댓글(구매 불필요)",
+   "kind": "기업",
+   "org": "농협목우촌",
+   "prize": "네이버페이 5만원 3명, 배달의민족 3만원 5명, CU 1만원 10명, 메가MGC 아메리카노 100명",
+   "start": "2026-11-26",
+   "title": "목우촌 할인상품 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgMALLpEzdc",
+   "winners": 118
+  }
+ },
+ "https://www.instagram.com/p/DgMVYlftsx8": {
+  "deadline": "2026-12-08",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-15",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-08",
+   "entry": "sns",
+   "how": "팔로우, 릴스 좋아요, 바뀐 재료 정답 댓글",
+   "kind": "기타",
+   "org": "소비자공익네트워크",
+   "prize": "네이버페이 5천원 100명",
+   "start": "2026-11-26",
+   "title": "장바구니 바뀐 재료 찾기 이벤트",
+   "url": "https://www.instagram.com/p/DgMVYlftsx8",
+   "winners": 100
+  }
+ },
  "https://www.instagram.com/p/DgMVzGAvJdP": {
   "deadline": "2026-12-06",
   "first": "2026-11-28",
@@ -2410,6 +2582,25 @@
   },
   "soon_sent": "2026-11-30"
  },
+ "https://www.instagram.com/p/DgORLKNk47u": {
+  "deadline": "2026-12-11",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-11",
+   "entry": "sns",
+   "how": "팔로우·좋아요, 지인 태그 덕담 댓글, 폼 인증",
+   "kind": "공공기관",
+   "org": "대전광역시 대덕구",
+   "prize": "배달상품권 1만원 150명",
+   "start": "2026-11-27",
+   "title": "연말 덕담 이벤트",
+   "url": "https://www.instagram.com/p/DgORLKNk47u",
+   "winners": 150
+  }
+ },
  "https://www.instagram.com/p/DgOdDEzv4VU": {
   "deadline": "2026-12-06",
   "first": "2026-11-28",
@@ -2446,6 +2637,82 @@
    "title": "의회용어 초성퀴즈",
    "url": "https://www.instagram.com/p/DgOjpJPDVbh/",
    "winners": 60
+  }
+ },
+ "https://www.instagram.com/p/DgOlN8-iE8h": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-08",
+   "checked": false,
+   "condition": "SNS 구독",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "SNS 1곳 구독, 트리 소원 댓글, 폼 인증",
+   "kind": "공공기관",
+   "org": "대구광역시 남구",
+   "prize": "메가MGC커피 1만원권 50명",
+   "start": "2026-11-27",
+   "title": "앞산 트리 소원 이벤트",
+   "url": "https://www.instagram.com/p/DgOlN8-iE8h",
+   "winners": 50
+  }
+ },
+ "https://www.instagram.com/p/DgOn4Hbk8pV": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "팔로우·좋아요, 명소·맛집 댓글, 태그·공유 후 캡처 폼 제출",
+   "kind": "공공기관",
+   "org": "칠곡군",
+   "prize": "전기차충전권/GS주유권 5만원 4명, 배달의민족 3만원 10명, 네이버페이 5천원 100명",
+   "start": "2026-11-27",
+   "title": "칠곡 명소·맛집 추천 이벤트",
+   "url": "https://www.instagram.com/p/DgOn4Hbk8pV",
+   "winners": 114
+  }
+ },
+ "https://www.instagram.com/p/DgOw5s_s7D-": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "팔로우 후 원하는 키링과 명장면 댓글",
+   "kind": "유통·쇼핑",
+   "org": "이마트",
+   "prize": "고래잇 피규어 키링 5종 세트 50명",
+   "start": "2026-11-27",
+   "title": "최애 고래잇 키링 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgOw5s_s7D-",
+   "winners": 50
+  }
+ },
+ "https://www.instagram.com/p/DgOx48uPTn8": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "투자 고민을 다섯 글자로 댓글",
+   "kind": "공공기관",
+   "org": "한국벤처투자",
+   "prize": "노트북 거치대 등 20명",
+   "start": "2026-11-27",
+   "title": "투자 고민 다섯 글자 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgOx48uPTn8",
+   "winners": 20
   }
  },
  "https://www.instagram.com/p/DgOxhOAEqkL": {
@@ -2486,6 +2753,26 @@
    "winners": 100
   }
  },
+ "https://www.instagram.com/p/DgPBvrpx0te": {
+  "deadline": "2026-12-04",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-04",
+   "entry": "sns",
+   "how": "인스타그램 팔로우, 친구 태그 댓글, 팔로우 인증 폼",
+   "kind": "공공기관",
+   "org": "한국해운조합",
+   "prize": "네이버페이 포인트 5천원 10명",
+   "start": "2026-11-27",
+   "title": "조합소식 친구 태그 이벤트",
+   "url": "https://www.instagram.com/p/DgPBvrpx0te",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-01"
+ },
  "https://www.instagram.com/p/DgPCgzWILX7": {
   "deadline": "2026-12-10",
   "first": "2026-11-28",
@@ -2503,6 +2790,25 @@
    "title": "눈 내리는 빛의 숲 SNS 소문내기",
    "url": "https://www.instagram.com/p/DgPCgzWILX7/",
    "winners": 43
+  }
+ },
+ "https://www.instagram.com/p/DgPF3IhvvTu": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-08",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "팔로우, 게시물 좋아요, 초성 퀴즈 정답 댓글",
+   "kind": "공공기관",
+   "org": "공공디자인",
+   "prize": "메가MGC커피 아메리카노 100명",
+   "start": "2026-11-27",
+   "title": "공공디자인 초성 퀴즈",
+   "url": "https://www.instagram.com/p/DgPF3IhvvTu",
+   "winners": 100
   }
  },
  "https://www.instagram.com/p/DgPOHxUPNgi": {
@@ -2524,6 +2830,25 @@
    "winners": 150
   }
  },
+ "https://www.instagram.com/p/DgPSXwdESsK": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "팝업 게임 6종 확인 후 기대 게임과 이유 댓글",
+   "kind": "기업",
+   "org": "동아제약 박카스",
+   "prize": "얼박사 기프티콘 50명, 박맛젤 기프티콘 50명",
+   "start": "2026-11-27",
+   "title": "박카스 팝업 기대 게임 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgPSXwdESsK",
+   "winners": 100
+  }
+ },
  "https://www.instagram.com/p/DgPTulEn1BE": {
   "deadline": "2026-12-13",
   "first": "2026-11-28",
@@ -2541,6 +2866,101 @@
    "title": "SNS 만족도 조사",
    "url": "https://www.instagram.com/p/DgPTulEn1BE/",
    "winners": 200
+  }
+ },
+ "https://www.instagram.com/p/DgWNxc-PtLD": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-09",
+   "checked": false,
+   "condition": "SNS 구독",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "SNS 3곳 구독, 콘텐츠명·이유 댓글, 인증 폼 제출",
+   "kind": "공공기관",
+   "org": "한국잡월드",
+   "prize": "투썸 모바일 금액권 5천원 20명",
+   "start": "2026-11-30",
+   "title": "올해의 콘텐츠 뽑기 이벤트",
+   "url": "https://www.instagram.com/p/DgWNxc-PtLD",
+   "winners": 20
+  }
+ },
+ "https://www.instagram.com/p/DgWVPoIjzq0": {
+  "deadline": "2026-12-11",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-17",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-11",
+   "entry": "sns",
+   "how": "인스타그램 팔로우, 정답 댓글, 설문·인증",
+   "kind": "공공기관",
+   "org": "한국농어촌공사",
+   "prize": "5천원 기프티콘 50명",
+   "start": "2026-11-30",
+   "title": "비전 빈칸 퀴즈 이벤트",
+   "url": "https://www.instagram.com/p/DgWVPoIjzq0",
+   "winners": 50
+  }
+ },
+ "https://www.instagram.com/p/DgWY7nWk7W4": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-09",
+   "entry": "sns",
+   "how": "레드플래그 테스트 후 결과 캡처를 폼으로 제출",
+   "kind": "공공기관",
+   "org": "성평등가족부",
+   "prize": "BHC 후라이드+콜라 100명",
+   "start": "2026-11-30",
+   "title": "레드플래그 테스트 인증 이벤트",
+   "url": "https://www.instagram.com/p/DgWY7nWk7W4",
+   "winners": 100
+  }
+ },
+ "https://www.instagram.com/p/DgWkjeHt9os": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "설문 참여 후 인증 댓글, 완료 화면 DM 전송",
+   "kind": "공공기관",
+   "org": "국립일제강제동원역사관",
+   "prize": "이디야 카페라떼 L 150명",
+   "start": "2026-11-30",
+   "title": "역사관 만족도 설문 인증 이벤트",
+   "url": "https://www.instagram.com/p/DgWkjeHt9os",
+   "winners": 150
+  }
+ },
+ "https://www.instagram.com/p/DgWzrWSE8kN": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "누리집 만족도 설문 제출(팔로우 시 당첨 확률 증가)",
+   "kind": "공공기관",
+   "org": "국립농업박물관",
+   "prize": "네이버페이 포인트 1만원 15명",
+   "start": "2026-11-26",
+   "title": "누리집 콘텐츠 만족도 설문 이벤트",
+   "url": "https://www.instagram.com/p/DgWzrWSE8kN",
+   "winners": 15
   }
  },
  "https://www.instagram.com/reel/Df4DYOcz2Q3": {
@@ -2973,6 +3393,25 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://www.youtube.com/post/Ugkx4hrtnX1DzvLCTSXohuPWWoaixIeUTByy": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-09",
+   "checked": false,
+   "condition": "유튜브 구독",
+   "deadline": "2026-12-06",
+   "entry": "sns",
+   "how": "유튜브 구독, 감상평 댓글, 폼 제출",
+   "kind": "공공기관",
+   "org": "서울특별시 강남구",
+   "prize": "올리브영 1만원권 20명",
+   "start": "2026-11-27",
+   "title": "숏폼 드라마 감상평 이벤트",
+   "url": "https://www.youtube.com/post/Ugkx4hrtnX1DzvLCTSXohuPWWoaixIeUTByy",
+   "winners": 20
+  }
+ },
  "https://www.youtube.com/post/UgkxPQM6qHPIfEFY-3bOR5Qzsu5JS5-vAqhD": {
   "deadline": null,
   "first": "2026-11-19",
@@ -2989,6 +3428,25 @@
    "start": null,
    "title": "국민과 함께 만드는 홍보 설문 - 한국가스안전공사 채널 만족도 조사",
    "url": "https://www.youtube.com/post/UgkxPQM6qHPIfEFY-3bOR5Qzsu5JS5-vAqhD",
+   "winners": 100
+  }
+ },
+ "https://www.youtube.com/post/UgkxUaUdNkIREjZAOeK9Bq8YQfmdRyliEbZI": {
+  "deadline": "2026-12-11",
+  "first": "2026-12-01",
+  "item": {
+   "announce": "2026-12-14",
+   "checked": false,
+   "condition": "유튜브 구독",
+   "deadline": "2026-12-11",
+   "entry": "sns",
+   "how": "유튜브 구독·좋아요, 영상 퀴즈 정답 댓글, 폼 제출",
+   "kind": "기타",
+   "org": "러브온탑",
+   "prize": "달콤 충전 세트 100명",
+   "start": "2026-11-27",
+   "title": "러브온탑 영상 퀴즈 이벤트",
+   "url": "https://www.youtube.com/post/UgkxUaUdNkIREjZAOeK9Bq8YQfmdRyliEbZI",
    "winners": 100
   }
  },
@@ -3092,6 +3550,25 @@
   },
   "soon_sent": "2026-11-19"
  },
+ "https://yongsannews.com/vol602/sub17.html": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-01",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-13",
+   "entry": "form",
+   "how": "다른 그림 찾기 정답을 응모 양식에 제출",
+   "kind": "공공기관",
+   "org": "서울특별시 용산구(용산구소식)",
+   "prize": "상품권 10명(정답자 중 추첨)",
+   "start": "2026-11-23",
+   "title": "용산 곳곳 다른 그림 찾기",
+   "url": "https://yongsannews.com/vol602/sub17.html",
+   "winners": 10
+  }
+ },
  "https://youth.seoul.go.kr/bbs/view.do": {
   "deadline": "2026-12-04",
   "first": "2026-11-28",
@@ -3109,7 +3586,8 @@
    "title": "서울 영테크 홈페이지 만족도 조사",
    "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2611230003&sc_bbsCtgrySn=2304110001",
    "winners": 100
-  }
+  },
+  "soon_sent": "2026-12-01"
  },
  "https://youtu.be/6zVIFh3ePm4": {
   "deadline": "2026-11-30",

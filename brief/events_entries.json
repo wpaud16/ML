@@ -25,7 +25,7 @@
   "checked": "2026-12-01",
   "result_url": null,
   "note": "명단 원문 없음",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://know.tour.go.kr/customer/event/list19Re.do",
@@ -165,7 +165,7 @@
   "checked": "2026-12-01",
   "result_url": "https://data.seoul.go.kr/bsp/wgs/notice/detailView/86.do",
   "note": "명단에 없음",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://harpersbazaar.co.kr/event/detail/242",
