@@ -55,13 +55,22 @@ def station_text(v, short=False):
     return ' · '.join(f"{E(x['name'])}역 도보 약 {x['walk_min']}분 ({x['distance_m']}m)" for x in sl)
 
 
+APT_MIN_AREA = 40   # ㎡, 이하 제외 (2026-12-01)
+
+
+def small_apt(v):
+    try: return float(v.get('area')) <= APT_MIN_AREA
+    except (TypeError, ValueError): return False   # 면적 모르면 남김
+
+
 def keep(v):
     if v.get('category') not in ('아파트', '오피스텔'): return False
     if (v.get('risk') or {}).get('decision', 'show') != 'show': return False
     if (v.get('safety') or {}).get('grade', '보통') not in ('안전', '보통'): return False
     if not v.get('bid_by_prob_eok'): return False
     reg = v.get('region') or ''
-    # 2026-11-13 '아파트 전용 50㎡ 이상만' → 2026-11-30 사용자 요청으로 해제 (투자용: 평형 조건 없음)
+    # 2026-11-13 '아파트 전용 50㎡ 이상만' → 2026-11-30 해제 → 2026-12-01 사용자 요청: 전용 40㎡ 이하는 뺌 (도시형생활주택 원룸 등)
+    if v.get('category') == '아파트' and small_apt(v): return False
     if '남양주' in reg: return False   # 2026-11-12 사용자 요청: 남양주 제외, 구리만 유지
     if v.get('category') == '아파트' and '구리' in reg:
         s8 = v.get('station8')
@@ -401,6 +410,7 @@ def unmatched(d, today):
         if f.get('category') != '아파트' or (f.get('bidding_date') or '') < today: continue
         if any(x in (f.get('region') or '') for x in ('남양주', '구리', '하남')): continue   # 역세권 판정 불가 지역은 제외
         if (f.get('risk') or {}).get('decision', 'show') == 'hide': continue
+        if small_apt(f): continue   # 전용 40㎡ 이하 제외 (2026-12-01)
         out.append(f)
     return sorted(out, key=lambda f: f.get('bidding_date') or '9999')
 
@@ -533,7 +543,7 @@ def region_text():
     ot_t = '서울 전체' if len(ot) >= 25 else '서울 ' + '·'.join(g.removesuffix('구') for g in ot)
     import search_cfg
     pa, po = search_cfg.price_text('아파트', rc), search_cfg.price_text('오피스텔', rc)
-    return (f'아파트({pa + " · " if pa else ""}평형 제한 없음) {apt} · '   # 2026-11-30 50㎡ 조건 해제
+    return (f'아파트({pa + " · " if pa else ""}전용 {APT_MIN_AREA}㎡ 초과) {apt} · '   # 2026-11-30 50㎡ 해제 → 2026-12-01 40㎡ 이하 제외
             f'오피스텔 {ot_t}(역 도보 10분{", " + po if po else ""})')
 
 
