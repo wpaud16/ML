@@ -560,7 +560,17 @@ def nodanji_row(pg, df):
     nm = next((x.strip() for x in (pm.group(1).split(',') if pm else []) if x.strip() and not re.fullmatch(r'\S+[동가리로길]', x.strip())), '')
     if not nm and jm:
         nm = re.sub(r'\s+(제?\d+동|제?\d+층|\d+,\d+층).*$', '', addr.split(jm.group(1), 1)[-1].strip()).strip()
-    ts = molit.trade_only(sd, sgg, emd, jm.group(1) if jm else None, area, addr, name=nm) if area else None
+    try:   # 카카오 주소 검색: 건물 이름·지번 (도로명 주소 → 지번, 2026-11-30)
+        import kakao_addr
+        kk = kakao_addr.lookup(addr) or {}
+    except Exception:
+        kk = {}
+    jb = jm.group(1) if jm else kk.get('jibun')
+    if not jm and kk.get('emd'): emd = kk['emd']
+    nm = nm or kk.get('name') or ''
+    ts = molit.trade_only(sd, sgg, emd, jb, area, addr, name=nm) if area else None
+    if not ts and kk.get('name') and kk['name'] != nm and area:
+        ts = molit.trade_only(sd, sgg, emd, jb, area, addr, name=kk['name'])
     if not ts:
         raise SystemExit(json.dumps({'error': '리치고 단지 없음 · 같은 지번 국토부 실거래 없음'}, ensure_ascii=False))
     mkt = ts['mkt']; tr = ts['trend']; reg = pg.get('registrationDate')
@@ -576,7 +586,7 @@ def nodanji_row(pg, df):
     for k in ACC_S_COLS:
         row[k] = (ts.get('feat') or {}).get(k, np.nan)
     row['mkt_richgo'] = np.nan; row['danji'] = None
-    info = dict(name=nm or None, case=pg.get('caseName'), address=addr, keyword='', pyeong=None, area=area,
+    info = dict(name=kk.get('name') or nm or None, case=pg.get('caseName'), address=addr, keyword='', pyeong=None, area=area,
                 appr_eok=round(row['appr'] / 1e8, 3), low_eok=round(row['low'] / 1e8, 3), fails=row['fails'], bidding_date=str(T.date()),
                 richgo_sise_eok=None, model_sise_eok=round(mkt / 1e8, 3), appr_vs_sise=round(row['r_appr_mkt'], 3),
                 nodanji=dict(basis=ts['basis'], n12=ts['n12'], neff=ts['neff'], disp=ts['disp'], floor_bin=ts['floor_bin'],

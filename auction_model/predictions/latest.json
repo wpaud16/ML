@@ -47027,7 +47027,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "청암빌라트"
   },
   {
    "key": "2025타경101733[1]",
@@ -47054,7 +47055,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "은마아파트"
   },
   {
    "key": "2026타경100973[1]",
@@ -47081,7 +47083,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "벨루스빌"
   },
   {
    "key": "2025타경103165[4]",
@@ -47108,7 +47111,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "청담브르넨"
   },
   {
    "key": "2024타경3917[1]",
@@ -47135,7 +47139,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "은마아파트"
   },
   {
    "key": "2025타경104355[1]",
@@ -47162,7 +47167,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "삼성 브르넨"
   },
   {
    "key": "2025타경103132[1]",
@@ -47189,7 +47195,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "삼성 브르넨"
   },
   {
    "key": "2025타경104285[1]",
@@ -47216,7 +47223,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "삼성 브르넨"
   },
   {
    "key": "2025타경103751[1]",
@@ -47256,7 +47264,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "삼성 브르넨"
   },
   {
    "key": "2025타경52331[1]",
@@ -47283,7 +47292,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "고덕복합빌딩"
   },
   {
    "key": "2025타경52391[1]",
@@ -47310,7 +47320,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "우성아파트"
   },
   {
    "key": "2026타경3561[1]",
@@ -47337,7 +47348,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "보람더하임"
   },
   {
    "key": "2026타경5261[1]",
@@ -47364,7 +47376,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "청솔샤르망아파트"
   },
   {
    "key": "2026타경6152[1]",
@@ -47391,7 +47404,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "스카이아파트"
   },
   {
    "key": "2026타경169[1]",
@@ -47418,7 +47432,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "창동2차현대아파트"
   },
   {
    "key": "2025타경860[1]",
@@ -47445,7 +47460,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "청량리현대코아"
   },
   {
    "key": "2025타경11723[1]",
@@ -47472,7 +47488,8 @@
     "resale": false,
     "decision": "check",
     "reason": "대항력 임차인: 요약엔 있음·키워드엔 없음 / 인수 권리: 요약엔 있음·키워드엔 없음"
-   }
+   },
+   "bldg_name": "휘경리오포레아파트"
   },
   {
    "key": "2025타경13152[1]",
@@ -47499,7 +47516,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "장안동 파크뷰아파트"
   },
   {
    "key": "2026타경10841[1]",
@@ -47526,7 +47544,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "휘경리오포레아파트"
   },
   {
    "key": "2024타경55203[1]",
@@ -47553,7 +47572,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "마포더클래시"
   },
   {
    "key": "2026타경50447[1]",
@@ -47580,7 +47600,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "넥서스빌"
   },
   {
    "key": "2026타경100722[1]",
@@ -47620,7 +47641,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "서초네스피아"
   },
   {
    "key": "2025타경103101[1]",
@@ -47647,7 +47669,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "월드빌라트"
   },
   {
    "key": "2025타경103618[1]",
@@ -47674,7 +47697,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "성지 라빌레뜨 B"
   },
   {
    "key": "2026타경101131[1]",
@@ -47701,7 +47725,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "보미리즌빌아파트"
   },
   {
    "key": "2026타경100434[1]",
@@ -47728,7 +47753,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "힐스나인빌리지"
   },
   {
    "key": "2025타경104699[1]",
@@ -47755,7 +47781,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "루컴즈힐 서리풀"
   },
   {
    "key": "2026타경101199[1]",
@@ -47782,7 +47809,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "강남월드메르디앙프레스티지아파트"
   },
   {
    "key": "2025타경2485[1]",
@@ -47809,7 +47837,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "메르디안하우스"
   },
   {
    "key": "2026타경4672[1]",
@@ -47849,7 +47878,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "라이온스아파트"
   },
   {
    "key": "2026타경50182[1]",
@@ -47876,7 +47906,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "덕산아파트"
   },
   {
    "key": "2025타경52341[1]",
@@ -47903,7 +47934,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "예청아파트"
   },
   {
    "key": "2025타경12135[1]",
@@ -47930,7 +47962,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "세움삼익플라주"
   },
   {
    "key": "2025타경53631[1]",
@@ -47957,7 +47990,8 @@
     "resale": false,
     "decision": "show",
     "reason": ""
-   }
+   },
+   "bldg_name": "무지개마을제일아파트"
   }
  ],
  "skipped": [

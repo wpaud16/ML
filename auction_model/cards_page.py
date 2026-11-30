@@ -490,7 +490,9 @@ def unmatched_card(f):
     reg = (f.get('region') or '').split(' ', 1)[-1]
     rk = f.get('risk') or {}
     chk = ' · ⚠ 권리 확인 필요' if rk.get('decision') == 'check' else ''
-    L = [f'<div class="t">{E((f.get("address") or "").split(" ", 2)[-1])}</div>',
+    nm = f.get('bldg_name')   # 카카오 주소 검색 건물 이름 (2026-11-30)
+    L = [(f'<div class="t">{E(nm)} · 전용 {f.get("area")}㎡</div><div class="g s">{E((f.get("address") or "").split(" ", 2)[-1])}</div>' if nm
+          else f'<div class="t">{E((f.get("address") or "").split(" ", 2)[-1])}</div>'),
          f'<div class="g s">{E(reg)} · {E(f["key"].replace("[1]", ""))} · {E(f.get("court") or "")}{chk}</div>',
          f'매각기일 {md(f["bidding_date"])} · <span class="dday" data-d="{f["bidding_date"]}"></span> · 전용 {f.get("area")}㎡',
          court_line(f['key'], f.get('bidding_date')),

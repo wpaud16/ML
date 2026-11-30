@@ -168,6 +168,24 @@ def find_danji(item, cache, kind='apart'):
     return None, f'단지 못 찾음 (확인 {len(tried)}곳)'
 
 
+def find_danji_by_name(item, name, cache, kind='apart'):
+    """카카오 건물 이름으로 리치고 검색 → 이 경매가 걸린 단지 (2026-11-30). 이름 그대로·'아파트' 뺀 이름·동+이름."""
+    aid = item['id']
+    sgg_word = (item.get('sgg') or '').split()[-1] if item.get('sgg') else ''
+    terms = dict.fromkeys([name, re.sub(r'아파트$', '', name).strip(), f"{item.get('emd') or ''} {re.sub(r'아파트$', '', name).strip()}".strip()])
+    tried = set()
+    for t in terms:
+        if not t: continue
+        for dj, nm, ad in search(t, kind)[:8]:
+            if dj in tried: continue
+            tried.add(dj)
+            if sgg_word and sgg_word not in ad: continue
+            if aid in danji_auctions(dj, 'officetel' if kind == 'officetel' else 'danji'):
+                cache[aid] = dj
+                return dj, f'{nm} (카카오 이름)'
+    return None, None
+
+
 # ---------------- 모델 성적표: 예측했던 물건의 실제 결과 ----------------
 RESULTS_PATH = os.path.join(OUT_DIR, 'results.json')
 
@@ -619,6 +637,16 @@ def main():
             if sd_:
                 skipped.append(dict(base, reason=f'매각완료 ({sd_[5:]} 매각, 리치고 미반영)')); continue
             dj, how = find_danji(it, cache)
+            kk = None
+            if not dj:   # 2026-11-30: 카카오 주소 검색의 건물 이름으로 리치고 단지 다시 찾기 (도로명 주소·이름 없는 주소)
+                try:
+                    import kakao_addr
+                    kk = kakao_addr.lookup(it.get('address')) or {}
+                    if kk.get('name'):
+                        dj2, how2 = find_danji_by_name(it, kk['name'], cache)
+                        if dj2: dj, how = dj2, how2
+                except Exception:
+                    pass
             if not dj:   # 예측은 못 해도 목록에 표시·추적 (2026-11-05 사용자 요청)
                 try:   # 2026-11-30 사용자 요청: 리치고 단지가 없으면 국토부 실거래(같은 지번·단지명)로 시세 → 같은 모델로 예측
                     p = ap.predict_dict(None, it['id'], df=df, cfg=cfg, prebuilt=ap.nodanji_row(pg, df))
@@ -629,7 +657,7 @@ def main():
                     pass
                 except Exception as e:
                     how = f'{how} · 국토부 예측 실패: {type(e).__name__}: {str(e)[:60]}'
-                failed.append(dict(base, reason=how, category='아파트', court=pg.get('caseSite'),
+                failed.append(dict(base, reason=how, category='아파트', court=pg.get('caseSite'), bldg_name=(kk or {}).get('name'),
                                    risk=risk_check(pg.get('keyword'), None, pg.get('rights')))); continue
             try:
                 p = ap.predict_dict(dj, it['id'], df=df, cfg=cfg)
@@ -718,6 +746,10 @@ def main():
     for fn in ['latest.json', f'{day}.json']:
         json.dump(out, open(os.path.join(OUT_DIR, fn), 'w'), ensure_ascii=False, indent=1)
     json.dump(dict(sorted(cache.items())), open(MAP_PATH, 'w'), ensure_ascii=False, indent=1)
+    try:
+        import kakao_addr; kakao_addr.save()   # 카카오 건물 이름 캐시 (2026-11-30)
+    except Exception:
+        pass
     print(json.dumps(out['counts'], ensure_ascii=False), 'errors', errors)
     for f in failed: print('FAILED', f['key'], f['address'], f['reason'])
 
