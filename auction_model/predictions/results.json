@@ -8584,7 +8584,7 @@
   "diff_basis": "추천"
  },
  "2025타경480[1]|2026-11-30": {
-  "source": "리치고",
+  "source": "법원",
   "key": "2025타경480[1]",
   "auction_id": "C72LTHHO",
   "category": "오피스텔",
@@ -8601,7 +8601,7 @@
    "55%": 15760,
    "60%": 15941
   },
-  "status": "결과대기",
+  "status": "유찰",
   "checked": "2026-12-01",
   "expected_bidders": 1,
   "expected_range": [
@@ -9000,7 +9000,7 @@
   "kb_date": null
  },
  "2025타경51482[1]|2026-11-30": {
-  "source": "리치고",
+  "source": "법원",
   "key": "2025타경51482[1]",
   "auction_id": "C44JIWNC",
   "category": "오피스텔",
@@ -9017,7 +9017,7 @@
    "55%": 26498,
    "60%": 26803
   },
-  "status": "결과대기",
+  "status": "유찰",
   "checked": "2026-12-01",
   "expected_bidders": 1,
   "expected_range": [
@@ -10157,7 +10157,7 @@
   "kb_date": "2026-11"
  },
  "2025타경52585[1]|2026-11-30": {
-  "source": "리치고",
+  "source": "법원",
   "key": "2025타경52585[1]",
   "auction_id": "C30LHHZM",
   "category": "오피스텔",
@@ -10174,7 +10174,7 @@
    "55%": 17621,
    "60%": 17824
   },
-  "status": "결과대기",
+  "status": "유찰",
   "checked": "2026-12-01",
   "expected_bidders": 1,
   "expected_range": [
@@ -10334,7 +10334,7 @@
   "diff_basis": "추천"
  },
  "2025타경5317[1]|2026-11-30": {
-  "source": "리치고",
+  "source": "법원",
   "key": "2025타경5317[1]",
   "auction_id": "C81EBBBM",
   "category": "아파트",
@@ -10351,7 +10351,7 @@
    "55%": 67104,
    "60%": 67638
   },
-  "status": "결과대기",
+  "status": "유찰",
   "checked": "2026-12-01",
   "expected_bidders": 3,
   "expected_range": [
@@ -17293,7 +17293,7 @@
   "kb_date": "2026-11-13"
  },
  "2026타경4672[1]|2026-11-26": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경4672[1]",
   "auction_id": "C84CUYZB",
   "category": "아파트",
