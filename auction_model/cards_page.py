@@ -533,8 +533,19 @@ def region_text():
     ot_t = '서울 전체' if len(ot) >= 25 else '서울 ' + '·'.join(g.removesuffix('구') for g in ot)
     import search_cfg
     pa, po = search_cfg.price_text('아파트', rc), search_cfg.price_text('오피스텔', rc)
-    return (f'아파트(전용 50㎡ 이상{", " + pa if pa else ""}) {apt} · '
+    return (f'아파트({pa + " · " if pa else ""}평형 제한 없음) {apt} · '   # 2026-11-30 50㎡ 조건 해제
             f'오피스텔 {ot_t}(역 도보 10분{", " + po if po else ""})')
+
+
+def cfg_gus():
+    """캘린더 지역 필터에 항상 보일 지역 = 검색 설정(search_regions.json)의 모든 지역 (2026-11-30 사용자 요청:
+    물건이 아직 없는 새 지역도 목록에). 카드 data-gu 와 같은 형식: 서울 '강남구', 경기 '성남시 수정구'·'과천시'."""
+    try:
+        rc = json.load(open(os.path.join(HERE, 'search_regions.json'), encoding='utf-8'))
+    except Exception:
+        return []
+    gs = [sgg for sd, sgg in rc.get('apt') or []] + [g for k in ('ot', 'shop', 'bldg') for g in rc.get(k) or []]
+    return list(dict.fromkeys(gs))
 
 
 def unit_text(v):
@@ -955,7 +966,8 @@ var F={cats:['apt','ot'],gus:[]};try{var s=JSON.parse(load('myf')||'null');if(s&
 ['lo','hi','amin','amax'].forEach(function(k){if(F[k]==null)F[k]='';});
 var SRC=[];CATS.forEach(function(c){$$('#'+c[0]+'-soon .card,#'+c[0]+'-later .card,#past-'+c[0]+' .card,#'+c[0]+'-nt .card,#'+c[0]+'-um .card').forEach(function(e){SRC.push({c:c[0],lab:c[1],e:e,d:e.getAttribute('data-d')||'',g:e.getAttribute('data-gu')||'',nt:!!e.closest('#'+c[0]+'-nt'),um:!!e.closest('#'+c[0]+'-um'),
  lw:parseFloat(e.getAttribute('data-low')),ar:parseFloat(e.getAttribute('data-area'))});});});   /* 2026-11-24: 실거래 없음(참고)도, 2026-11-30: 예측 없음(단지 못 찾음)도 캘린더에 */
-var gcnt={};SRC.forEach(function(x){if(x.g&&x.d>=TD)gcnt[x.g]=(gcnt[x.g]||0)+1;});F.gus.forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});var GUS=Object.keys(gcnt).sort();var tmp=null;
+var gcnt={};SRC.forEach(function(x){if(x.g&&x.d>=TD)gcnt[x.g]=(gcnt[x.g]||0)+1;});F.gus.forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});
+(window.CFG_GUS||[]).forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});   /* 2026-11-30: 검색 설정 지역은 물건이 없어도 목록에 */var GUS=Object.keys(gcnt).sort();var tmp=null;
 function isGG(g){return g.indexOf('시')>=0||g.indexOf('군')==g.length-1;}   /* 경기 = '성남시 수정구'·'과천시' 등, 서울 = '강남구' */
 function chip(box,val,lab,n,sel){var b=D.createElement('button');b.type='button';b.innerHTML=lab+(n!=null?'<i>'+n+'</i>':'');b.setAttribute('data-v',val);
  b.classList.toggle('on',sel.indexOf(val)>=0);b.onclick=function(){var i=sel.indexOf(val);if(i>=0)sel.splice(i,1);else sel.push(val);b.classList.toggle('on',i<0);};box.appendChild(b);}
@@ -1308,7 +1320,7 @@ def build(src, dst):
 <h1>🏠 경매 전체 카드</h1><div class="meta">예측 {E(gen)} 기준 · 아파트 {total['아파트']}건 · 오피스텔 {total['오피스텔']}건 · 상가 {total.get('상가', 0)} · 건물 {total.get('건물', 0)}건 · 매각기일 순</div>
 <div class="nav">{''.join(nav)}</div>
 {''.join(parts)}
-<div class="foot" id="foot">{foot}</div></div><script>{JS}</script></body></html>"""
+<div class="foot" id="foot">{foot}</div></div><script>window.CFG_GUS={json.dumps(cfg_gus(), ensure_ascii=False)};</script><script>{JS}</script></body></html>"""
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     open(dst, 'w').write(doc)
     print('page', dst, total, f'{len(doc.encode()) / 1024:.0f}KB')
