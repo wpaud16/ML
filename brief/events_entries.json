@@ -8,7 +8,7 @@
   "announce": null,
   "where": null,
   "status": "pending",
-  "checked": "2026-11-28",
+  "checked": "2026-12-01",
   "result_url": null,
   "note": null,
   "reported": false
@@ -21,10 +21,10 @@
   "entered": "2026-11-18",
   "announce": null,
   "where": null,
-  "status": "pending",
-  "checked": "2026-11-28",
+  "status": "manual",
+  "checked": "2026-12-01",
   "result_url": null,
-  "note": null,
+  "note": "명단 원문 없음",
   "reported": false
  },
  {
@@ -78,7 +78,7 @@
   "announce": "2026-11-26",
   "where": null,
   "status": "pending",
-  "checked": "2026-11-29",
+  "checked": "2026-12-01",
   "result_url": null,
   "note": null,
   "reported": false
@@ -106,7 +106,7 @@
   "announce": "2026-11-30",
   "where": "https://blog.naver.com/kins20/224480163208",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result_url": null,
   "note": null,
   "reported": false
@@ -161,10 +161,10 @@
   "entered": "2026-11-20",
   "announce": "2026-11-30",
   "where": "서울데이터허브 공지사항",
-  "status": "pending",
-  "checked": "2026-11-30",
-  "result_url": null,
-  "note": null,
+  "status": "lost",
+  "checked": "2026-12-01",
+  "result_url": "https://data.seoul.go.kr/bsp/wgs/notice/detailView/86.do",
+  "note": "명단에 없음",
   "reported": false
  },
  {
@@ -218,7 +218,7 @@
   "announce": "2026-11-30",
   "where": "당첨자 연락(문자·카톡)",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result_url": null,
   "note": null,
   "reported": false
@@ -274,7 +274,7 @@
   "announce": "2026-11-26",
   "where": "당첨자 문자",
   "status": "pending",
-  "checked": "2026-11-29",
+  "checked": "2026-12-01",
   "result_url": null,
   "note": null,
   "reported": false
@@ -358,7 +358,7 @@
   "announce": "2026-12-01",
   "where": "정답자 선착순 기프티콘 문자 (영상 2개 모두 응모)",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-01",
   "result_url": null,
   "note": null,
   "reported": false
