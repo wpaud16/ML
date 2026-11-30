@@ -498,7 +498,20 @@ def unmatched_card(f):
          f'<span class="g s">🔍 예측 불가: {E(f.get("reason") or "")} — 리치고 단지 페이지가 없어 시세·모델 예측 없음</span>']
     if f.get('auction_id'):
         L.append(f'<a href="https://m.richgo.ai/auctionMobile/{E(f["auction_id"])}" target="_blank" rel="noopener">상세 보기 ↗</a>')
-    return f'<div class="card">' + '<br>'.join(x for x in L if x) + '</div>'
+    return (f'<div class="card" data-d="{E(f.get("bidding_date") or "")}" data-gu="{E(reg)}" data-case="{E(f["key"].replace("[1]", ""))}"'
+            f'{fattrs(f.get("low_manwon"), f.get("area"))}>' + '<br>'.join(x for x in L if x) + '</div>')
+
+
+def fattrs(low_manwon, area):
+    """캘린더 필터용 (2026-11-30 사용자 요청: 최저가·전용면적으로 거르기): data-low = 최저가(억), data-area = 전용㎡."""
+    s = ''
+    try:
+        if low_manwon: s += f' data-low="{float(low_manwon) / 1e4:.3f}"'
+    except (TypeError, ValueError): pass
+    try:
+        if area: s += f' data-area="{float(area):.2f}"'
+    except (TypeError, ValueError): pass
+    return s
 
 
 def region_text():
@@ -607,7 +620,7 @@ def card(v, today, cid=None, res=None):
     body += '<div class="sec s">' + '<br>'.join(rights(v, seoul)) + '</div>'   # 상세 링크는 권리 마지막 줄 (2026-11-25)
     idattr = f' id="{cid}"' if cid else ''
     p50 = (v.get('bid_by_prob_eok') or {}).get('50%')   # 캘린더 요약 줄용 (2026-11-22): 사건번호 · 종합 50% 예상 낙찰가
-    extra = f' data-case="{E(case)}"' + (f' data-p50="{p50:.2f}"' if p50 else '')
+    extra = f' data-case="{E(case)}"' + (f' data-p50="{p50:.2f}"' if p50 else '') + fattrs(v.get('low_manwon'), v.get('area'))
     return f'<div class="card"{idattr} data-d="{bd}" data-gu="{E(gu)}"{extra}>{body}</div>'
 
 
@@ -841,6 +854,8 @@ table.sc .big{font-size:14.5px}
 .foot{color:var(--mut);font-size:12px;margin-top:24px;line-height:1.7}
 .new{color:#d93025;font-size:12px;font-weight:bold}
 .fbar{display:flex;gap:8px;align-items:center;padding:10px 0 4px}
+.fsub{font-size:13px;margin:6px 0 2px} .fsub a{font-size:12px;margin-left:6px}
+.frng{font-size:13px;margin:4px 0} .frng input{width:84px;padding:4px 6px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);font-size:14px}
 .ctag{font-size:11px;color:var(--mut);margin-bottom:2px}
 .fbar button,.fact button{border:1px solid var(--bd);background:var(--bg);color:var(--fg);border-radius:16px;padding:4px 11px;font-size:13px;cursor:pointer}
 .fbar button.on{border-color:#1a73e8;background:#1a73e8;color:#fff}
@@ -924,20 +939,35 @@ var CATS=[['apt','🏢 아파트'],['ot','🏬 오피스텔'],['shop','🏪 상�
 var TD=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
 function p2(n){return ('0'+n).slice(-2);}
 var F={cats:['apt','ot'],gus:[]};try{var s=JSON.parse(load('myf')||'null');if(s&&s.cats)F=s;}catch(e){}
-var SRC=[];CATS.forEach(function(c){$$('#'+c[0]+'-soon .card,#'+c[0]+'-later .card,#past-'+c[0]+' .card,#'+c[0]+'-nt .card').forEach(function(e){SRC.push({c:c[0],lab:c[1],e:e,d:e.getAttribute('data-d')||'',g:e.getAttribute('data-gu')||'',nt:!!e.closest('#'+c[0]+'-nt')});});});   /* 2026-11-24: 실거래 없음(참고)도 캘린더에 */
+/* 2026-11-30 사용자 요청: 최저가(억)·전용면적(㎡) 범위 필터 — 빈 칸 = 제한 없음 */
+['lo','hi','amin','amax'].forEach(function(k){if(F[k]==null)F[k]='';});
+var SRC=[];CATS.forEach(function(c){$$('#'+c[0]+'-soon .card,#'+c[0]+'-later .card,#past-'+c[0]+' .card,#'+c[0]+'-nt .card,#'+c[0]+'-um .card').forEach(function(e){SRC.push({c:c[0],lab:c[1],e:e,d:e.getAttribute('data-d')||'',g:e.getAttribute('data-gu')||'',nt:!!e.closest('#'+c[0]+'-nt'),um:!!e.closest('#'+c[0]+'-um'),
+ lw:parseFloat(e.getAttribute('data-low')),ar:parseFloat(e.getAttribute('data-area'))});});});   /* 2026-11-24: 실거래 없음(참고)도, 2026-11-30: 예측 없음(단지 못 찾음)도 캘린더에 */
 var gcnt={};SRC.forEach(function(x){if(x.g&&x.d>=TD)gcnt[x.g]=(gcnt[x.g]||0)+1;});F.gus.forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});var GUS=Object.keys(gcnt).sort();var tmp=null;
-function chip(box,val,lab,n,sel){var b=D.createElement('button');b.type='button';b.innerHTML=lab+(n!=null?'<i>'+n+'</i>':'');
+function isGG(g){return g.indexOf('시')>=0||g.indexOf('군')==g.length-1;}   /* 경기 = '성남시 수정구'·'과천시' 등, 서울 = '강남구' */
+function chip(box,val,lab,n,sel){var b=D.createElement('button');b.type='button';b.innerHTML=lab+(n!=null?'<i>'+n+'</i>':'');b.setAttribute('data-v',val);
  b.classList.toggle('on',sel.indexOf(val)>=0);b.onclick=function(){var i=sel.indexOf(val);if(i>=0)sel.splice(i,1);else sel.push(val);b.classList.toggle('on',i<0);};box.appendChild(b);}
+function grp(box,lab,gs){if(!gs.length)return;var h=D.createElement('div');h.className='fsub';h.innerHTML='<b>'+lab+'</b> ';
+ var all=D.createElement('a');all.href='#';all.textContent='전체 선택/해제';h.appendChild(all);box.appendChild(h);
+ var w=D.createElement('div');w.className='fchips';box.appendChild(w);gs.forEach(function(g){chip(w,g,g,gcnt[g],tmp.gus);});
+ all.onclick=function(e){e.preventDefault();var on=gs.every(function(g){return tmp.gus.indexOf(g)>=0;});
+  gs.forEach(function(g){var i=tmp.gus.indexOf(g);if(on&&i>=0)tmp.gus.splice(i,1);if(!on&&i<0)tmp.gus.push(g);});
+  w.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',!on);});};}
 function openP(){tmp={cats:F.cats.slice(),gus:F.gus.slice()};var a=D.getElementById('fcat'),b=D.getElementById('fgu');a.innerHTML='';b.innerHTML='';
  CATS.forEach(function(c){chip(a,c[0],c[1],SRC.filter(function(x){return x.c==c[0]&&x.d>=TD;}).length,tmp.cats);});
- GUS.forEach(function(g){chip(b,g,g,gcnt[g],tmp.gus);});D.getElementById('fpanel').hidden=false;setH();}
+ grp(b,'서울',GUS.filter(function(g){return !isGG(g);}));grp(b,'경기',GUS.filter(isGG));
+ ['lo','hi','amin','amax'].forEach(function(k){D.getElementById('f'+k).value=F[k];});
+ D.getElementById('fpanel').hidden=false;setH();}
+function inR(v,lo,hi){if(lo===''&&hi==='')return true;if(isNaN(v))return true;return (lo===''||v>=+lo)&&(hi===''||v<=+hi);}   /* 값이 없는 카드는 거르지 않음 */
+function rngTxt(lo,hi,u){if(lo===''&&hi==='')return '';return (lo!==''?lo:'')+'~'+(hi!==''?hi:'')+u;}
 function dl(d){var p=d.split('-');if(p.length<3)return '미정';var w='일월화수목금토'[new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()];return (+p[1])+'/'+(+p[2])+'('+w+')';}
 var BY={},YM=null,SEL=null,SHOWPAST=false;
 function esc(s){return s.replace(/[&<>"]/g,function(x){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x];});}
 function sumOf(x){var c=x.e,t=c.querySelector('.t'),tx=c.textContent,nm='',tags=[];
  if(t){var q=t.cloneNode(true);q.querySelectorAll('.hh,.new').forEach(function(e){e.remove();});nm=q.textContent.split('·')[0].trim();}
  var sz=t&&(t.textContent.match(/전용 ([0-9.]+)㎡/)||t.textContent.match(/([0-9.]+)㎡/));
- if(x.nt)tags.push('🔍실거래 없음');if(tx.indexOf('✅ 정밀(낙찰 시)')>=0)tags.push('✅정밀(낙찰 시)');else if(tx.indexOf('✅ 정밀')>=0)tags.push('✅정밀');if(t&&t.textContent.indexOf('🛡 안전')>=0)tags.push('🛡안전');
+ if(!sz&&!isNaN(x.ar))sz=['전용 '+x.ar+'㎡',x.ar];
+ if(x.nt)tags.push('🔍실거래 없음');if(x.um)tags.push('🔍예측 없음');if(tx.indexOf('✅ 정밀(낙찰 시)')>=0)tags.push('✅정밀(낙찰 시)');else if(tx.indexOf('✅ 정밀')>=0)tags.push('✅정밀');if(t&&t.textContent.indexOf('🛡 안전')>=0)tags.push('🛡안전');
  var cs=c.getAttribute('data-case')||'',p5=c.getAttribute('data-p50');
  var sub=[x.g].concat(sz?[(/전용/.test(sz[0])?'전용 ':'')+(+sz[1]).toFixed(1).replace(/\.0$/,'')+'㎡']:[]).concat(tags).filter(Boolean).join(' · ');
  var lo=tx.match(/최저가? ([0-9.]+억)/),pc=tx.match(/최저가 [0-9.]+억 [(]시세 대비 ([0-9]+)%/),pa=tx.match(/최저 [0-9.]+억 [(]([0-9]+)%[)]/);
@@ -980,21 +1010,25 @@ function openDay(){var o=D.createElement('div');o.className='cal-open';var xs=BY
  if(!xs.length){var p=D.createElement('div');p.className='fempty';p.textContent='이 날은 조건에 맞는 경매가 없어요';o.appendChild(p);}
  xs.forEach(function(x){var r=D.createElement('div');r.className='cal-sum';r.innerHTML=sumOf(x);var k=x.e.cloneNode(true);k.removeAttribute('id');k.hidden=true;
   r.onclick=function(){k.hidden=!k.hidden;r.classList.toggle('on',!k.hidden);setH();};o.appendChild(r);o.appendChild(k);});return o;}
-function build(){var xs=SRC.filter(function(x){return (!F.cats.length||F.cats.indexOf(x.c)>=0)&&(!F.gus.length||F.gus.indexOf(x.g)>=0);});
+function build(){var xs=SRC.filter(function(x){return (!F.cats.length||F.cats.indexOf(x.c)>=0)&&(!F.gus.length||F.gus.indexOf(x.g)>=0)
+  &&inR(x.lw,F.lo,F.hi)&&inR(x.ar,F.amin,F.amax);});
  xs.sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:0;});BY={};xs.forEach(function(x){if(x.d)(BY[x.d]=BY[x.d]||[]).push(x);});
  if(!SEL||!BY[SEL]){var up=Object.keys(BY).filter(function(d){return d>=TD;}).sort();SEL=BY[TD]?TD:(up[0]||TD);}
  YM=[+SEL.slice(0,4),+SEL.slice(5,7)-1];cal();
  xs=xs.filter(function(x){return x.d>=TD;});
  var nm=CATS.filter(function(c){return F.cats.indexOf(c[0])>=0;}).map(function(c){return c[1].split(' ')[1];});
  var gs=F.gus.length?(F.gus.length>3?F.gus.slice(0,3).join('·')+' 외 '+(F.gus.length-3)+'곳':F.gus.join('·')):'모든 지역';
- D.getElementById('fsum').textContent=(nm.length?nm.join('·'):'모든 종류')+' · '+gs+' · 다가오는 '+xs.length+'건';
+ var rr=[rngTxt(F.lo,F.hi,'억'),rngTxt(F.amin,F.amax,'㎡')].filter(Boolean);
+ D.getElementById('fsum').textContent=(nm.length?nm.join('·'):'모든 종류')+' · '+gs+(rr.length?' · 최저가·면적 '+rr.join(' · '):'')+' · 다가오는 '+xs.length+'건';
  var tb=D.querySelector('.tab[data-main="my"]');if(tb){var b=tb.querySelector('b');if(!b){b=D.createElement('b');tb.appendChild(D.createTextNode(' '));tb.appendChild(b);}b.textContent=xs.length;}
  save('myf',JSON.stringify(F));setH();}
 D.getElementById('fbtn').onclick=function(){var p=D.getElementById('fpanel');if(!p.hidden){p.hidden=true;setH();}else openP();};
 D.getElementById('fcancel').onclick=function(){D.getElementById('fpanel').hidden=true;setH();};
-D.getElementById('fok').onclick=function(){F.cats=tmp.cats;F.gus=tmp.gus;D.getElementById('fpanel').hidden=true;build();window.scrollTo(0,0);};
-D.getElementById('gclr').onclick=function(e){e.preventDefault();tmp.gus.length=0;$$('#fgu button').forEach(function(b){b.classList.remove('on');});};
-build();
+D.getElementById('fok').onclick=function(){F.cats=tmp.cats;F.gus=tmp.gus;
+ ['lo','hi','amin','amax'].forEach(function(k){var v=D.getElementById('f'+k).value.trim();F[k]=(v===''||isNaN(+v))?'':String(+v);});
+ D.getElementById('fpanel').hidden=true;build();window.scrollTo(0,0);};
+D.getElementById('rclr').onclick=function(e){e.preventDefault();['lo','hi','amin','amax'].forEach(function(k){D.getElementById('f'+k).value='';});};
+D.getElementById('gclr').onclick=function(e){e.preventDefault();tmp.gus.length=0;$$('#fgu button').forEach(function(b){b.classList.remove('on');});};build();
 /* 2026-11-22: 첫 화면은 항상 캘린더 (주소에 #이 있으면 그 칸) */
 if(!go(location.hash.slice(1),true))showPane('my-list',true);
 })();
@@ -1075,7 +1109,7 @@ def other_card(v):
     L.append(f'<div class="s"><a href="https://m.richgo.ai/auctionMobile/{E(v.get("auction_id") or "")}">상세 보기 →</a></div>')
     gu = (v.get('region') or '').split(' ', 1)[-1]
     return (f'<div class="card" data-d="{E(bd)}" data-gu="{E(gu)}" data-case="{E(v["key"].replace("[1]", ""))}"'
-            + (f' data-p50="{p50:.2f}"' if p50 else '') + '>' + ''.join(x for x in L if x) + '</div>')
+            + (f' data-p50="{p50:.2f}"' if p50 else '') + fattrs(v.get('low_manwon'), v.get('area')) + '>' + ''.join(x for x in L if x) + '</div>')
 
 
 def prev_keys(day, pred_dir):
@@ -1164,7 +1198,12 @@ def build(src, dst):
             pane(anchor, f'{anchor}-nt', '🔍 실거래 없음 (참고)', len(nt),
                  '<p class="g s">최근 1년 같은 평형 실거래가 없어 시세가 불확실한 물건 — 백테스트에서 이런 물건은 평균 오차 약 6.1% (다른 물건 4.6%), 메일에는 넣지 않음</p>'
                  + ''.join(card(v, today) for v in nt))
-        # 예측 불가(단지 못 찾음) 물건은 표시하지 않음 (2026-11-05 사용자 요청: 이상한 물건이 많음)
+        # 예측 불가(단지 못 찾음) 물건: 2026-11-05 숨김 → 2026-11-30 사용자 요청으로 다시 표시 (투자용, 예측 없이 사실만)
+        um = unmatched(d, today) if cat == '아파트' else []
+        if um:
+            html, dates = by_date(f'{anchor}-um', um, unmatched_card)
+            pane(anchor, f'{anchor}-um', '🔍 예측 없음 (단지 못 찾음)', len(um),
+                 '<p class="g s">리치고에 단지 페이지가 없어 시세·낙찰가 예측이 없는 물건 — 도시형생활주택·나홀로 단지 등이 많음, 권리·시세 직접 확인</p>' + html, dates)
     # 빌라·상가·건물 탭 (2026-11-16 사용자 요청) — 예측 없이 사실만, other_items.py 결과
     oth = load_others(os.path.dirname(src))
     for cat, title, anchor, cond in OTHER_CATS:
@@ -1195,7 +1234,12 @@ def build(src, dst):
     parts.insert(0, '<h2 class="mainh" id="my" data-main="my">📅 캘린더</h2><section class="pane" id="my-list" data-main="my">'
                     '<div class="fbar"><span id="fsum" class="s"></span><button type="button" id="fbtn">⚙️ 조건 바꾸기</button></div>'
                     '<div id="fpanel" hidden><div class="fl">종류 <span class="g">(안 고르면 전체)</span></div><div class="fchips" id="fcat"></div>'
-                    '<div class="fl">지역 (구) <span class="g">(안 고르면 전체)</span> <a href="#" id="gclr">모두 해제</a></div><div class="fchips" id="fgu"></div>'
+                    '<div class="fl">지역 <span class="g">(안 고르면 전체)</span> <a href="#" id="gclr">모두 해제</a></div><div id="fgu"></div>'
+                    '<div class="fl">최저입찰가 · 전용면적 <span class="g">(빈 칸 = 제한 없음)</span> <a href="#" id="rclr">지우기</a></div>'
+                    '<div class="frng">최저가 <input id="flo" type="number" inputmode="decimal" step="0.1" min="0" placeholder="하한"> ~ '
+                    '<input id="fhi" type="number" inputmode="decimal" step="0.1" min="0" placeholder="상한"> 억</div>'
+                    '<div class="frng">전용 <input id="famin" type="number" inputmode="decimal" step="1" min="0" placeholder="하한"> ~ '
+                    '<input id="famax" type="number" inputmode="decimal" step="1" min="0" placeholder="상한"> ㎡</div>'
                     '<div class="fact"><button type="button" id="fok">적용</button><button type="button" id="fcancel">닫기</button></div></div>'
                     '<div class="cal" id="cal"></div></section>')
     res = results_14d(today, RS, tracked)

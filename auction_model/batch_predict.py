@@ -465,7 +465,10 @@ def officetel_items(items, skipped, failed, cache, now, workers=8):
                 seen.add(it['id']); todo.append((gu, key, it))
 
     neg_path = os.path.join(HERE, 'officetel', 'nomatch.json')
-    neg = json.load(open(neg_path)) if os.path.exists(neg_path) else {}
+    try:   # 2026-11-30: 파일이 git 충돌 표시로 깨져 오피스텔 단계 전체가 실패(11/29~30 오피스텔 0건) → 깨졌으면 비우고 계속
+        neg = json.load(open(neg_path, encoding='utf-8')) if os.path.exists(neg_path) else {}
+    except Exception:
+        neg = {}
     today = str(now.date())
     week_ago = str((now - timedelta(days=7)).date())
 
