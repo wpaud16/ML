@@ -248,8 +248,20 @@ def rec_bids(prices_manwon, key, bd=None):
 
 
 def save_rec_hold():
+    """오늘 표시한 추천가 + 기일 지난 지 60일 안의 이전 기록 (성적표가 기일 뒤에 '보여준 추천가'로 채점, 2026-11-30)."""
     h = _hold()
-    if h['new']: json.dump(dict(sorted(h['new'].items())), open(REC_HOLD_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    if not h['new']: return
+    lo = (datetime.now() - timedelta(days=60)).strftime('%Y-%m-%d')
+    keep = {k: v for k, v in h['old'].items() if k not in h['new'] and k.rsplit('|', 1)[-1] >= lo}
+    json.dump(dict(sorted({**keep, **h['new']}.items())), open(REC_HOLD_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+
+
+def shown_rec_won(prices_manwon, key, bd):
+    """성적표 채점용: 그 기일에 카드에 보여준 1원 단위 추천가(50%). 기록이 없으면(11/30 이전) 같은 계산식으로."""
+    h = (_hold()['old'].get(f'{key}|{bd}') or {}).get('50')
+    if h: return int(h)
+    p = (prices_manwon or {}).get('50%')
+    return _rec_one(p * 1e4, key, 50) if p else None
 
 
 FAIL_HI = 50   # 2026-11-26 사용자 요청: 이번 회차 유찰 확률 50%↑이면 추천 칸에 유찰 예상 표시 (처음 70% → 같은 날 50%로)
@@ -532,7 +544,7 @@ def result_line(r):
     a = r['actual_manwon']; s = r.get('sise_manwon')
     out = f'<b>📊 결과: 매각 {a / 1e4:.2f}억</b>' + (f' (시세 대비 {a / s * 100:.1f}%)' if s else '')
     if r.get('bidders') is not None: out += f' · 응찰 {r["bidders"]}명'
-    if r.get('diff_pct') is not None: out += f' · 예상(50%) 대비 {r["diff_pct"]:+.1f}%'
+    if r.get('diff_pct') is not None: out += f' · {"추천가" if r.get("diff_basis") == "추천" else "예상(50%)"} 대비 {r["diff_pct"]:+.1f}%'
     return out
 
 
@@ -704,18 +716,19 @@ def scorecard(rows, cat, tracked=None):
         w5 = sum(1 for r in sold if abs(r['diff_pct']) <= 5)
         mid = sum(1 for r in sold if (r.get('band') or '') not in ('', '60% 초과', '최저가 단일') and not (r.get('band') or '').startswith('40% 미만'))
         out.append(f'<div class="g s">낙찰 {len(sold)}건 · 평균 오차 {err:.1f}% · ±5% 안 {w5}건 · 40~60% 구간 안 {mid}건</div>')
-        mt = [(r['actual_manwon'], r['sise_manwon'], r['trade_manwon'], r['bid_by_prob_manwon']['50%']) for r in sold if r.get('sise_manwon') and r.get('trade_manwon')]
+        rp = lambda r: r['rec_won'] / 1e4 if r.get('rec_won') else r['bid_by_prob_manwon']['50%']   # 2026-11-30 추천가 기준
+        mt = [(r['actual_manwon'], r['sise_manwon'], r['trade_manwon'], rp(r)) for r in sold if r.get('sise_manwon') and r.get('trade_manwon')]
         if mt:   # 2026-11-10 사용자 요청: M 시세 vs 실거래 기준 비교
             md_ = lambda xs: sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2
             out.append(f'<div class="g s">시세 대비 중앙값({len(mt)}건) · 실제 낙찰가 M {md_([a / s for a, s, t, p in mt]) * 100:.1f}% / 실거래 {md_([a / t for a, s, t, p in mt]) * 100:.1f}%'
-                       f' · 예상(50%) M {md_([p / s for a, s, t, p in mt]) * 100:.1f}% / 실거래 {md_([p / t for a, s, t, p in mt]) * 100:.1f}%</div>')
-        mk = [(r['actual_manwon'], r['kb_manwon'], r['bid_by_prob_manwon']['50%']) for r in sold if r.get('kb_manwon')]
+                       f' · 추천가 M {md_([p / s for a, s, t, p in mt]) * 100:.1f}% / 실거래 {md_([p / t for a, s, t, p in mt]) * 100:.1f}%</div>')
+        mk = [(r['actual_manwon'], r['kb_manwon'], rp(r)) for r in sold if r.get('kb_manwon')]
         if mk:   # 2026-11-17 사용자 요청: KB 시세 기준도
             md_ = lambda xs: sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2
-            out.append(f'<div class="g s">KB 시세 대비 중앙값({len(mk)}건) · 실제 낙찰가 {md_([a / k for a, k, p in mk]) * 100:.1f}% · 예상(50%) {md_([p / k for a, k, p in mk]) * 100:.1f}%</div>')
+            out.append(f'<div class="g s">KB 시세 대비 중앙값({len(mk)}건) · 실제 낙찰가 {md_([a / k for a, k, p in mk]) * 100:.1f}% · 추천가 {md_([p / k for a, k, p in mk]) * 100:.1f}%</div>')
     # 2026-11-11 물건마다 두 행(종합 / 인원 줄) → 2026-11-29 A안으로 한 행 (종합 = ▶ 줄 50%)
     t = ['<table class="sc"><col style="width:25%"><col style="width:12%"><col style="width:20%"><col style="width:15%"><col style="width:17%"><col style="width:11%">',
-         '<tr><th>물건</th><th>기준</th><th>예측<br><span class="sub">50%</span></th><th>차이</th><th>실제<br><span class="sub">낙찰</span></th><th>인원<br><span class="sub">실제</span></th></tr>']
+         '<tr><th>물건</th><th>기준</th><th>추천가<br><span class="sub">1원 단위</span></th><th>차이</th><th>실제<br><span class="sub">낙찰</span></th><th>인원<br><span class="sub">실제</span></th></tr>']
 
     def pc(x, s, tr, kb=None):   # 시세 대비 % (M · 실 · KB 각 한 줄, KB 는 2026-11-17)
         if not (x and s): return ''
@@ -732,7 +745,8 @@ def scorecard(rows, cat, tracked=None):
         sise = r.get('sise_manwon') or (base_sise(it) or 0) * 1e4 or None
         tr_ = r.get('trade_manwon') if r['category'] == '아파트' else None
         kb_ = r.get('kb_manwon') or (it.get('kb') or {}).get('manwon')
-        p50m = r['bid_by_prob_manwon']['50%']; p50 = p50m / 1e4
+        rw = r.get('rec_won') or shown_rec_won(r.get('bid_by_prob_manwon'), r['key'], r['bidding_date'])   # 2026-11-30: 1원 단위 추천가 기준
+        p50m = rw / 1e4 if rw else r['bid_by_prob_manwon']['50%']; p50 = p50m / 1e4
         star = '<sup>*</sup>' if r.get('rescored') else ''
         d = datetime.strptime(r['bidding_date'], '%Y-%m-%d')
         sold_ = r.get('status') == '매각' and r.get('actual_manwon')
@@ -743,7 +757,8 @@ def scorecard(rows, cat, tracked=None):
         # 2026-11-29 A안: ▶ 예상 인원 줄 50% = 추천가 → 물건마다 한 줄 (기준 칸 = 예상 인원 구간)
         tg = E(row_label(r['category'], lab, bb)) if lab else '추천가'
         bd_ = f'<div class="sub">{E(r["band"])}</div>' if sold_ and r.get('band') else ''
-        lines = [(tg, f'<b>{p50:.2f}</b>{star}' + pc(p50m, sise, tr_, kb_), dcell(d1) + bd_)]
+        won_ = f'<div class="sub">{rw:,}원</div>' if rw else ''
+        lines = [(tg, f'<b>{p50:.2f}</b>{star}' + won_ + pc(p50m, sise, tr_, kb_), dcell(d1) + bd_)]
         act = (f'<b class="big">{r["actual_manwon"] / 1e4:.2f}</b>' + pc(r['actual_manwon'], sise, tr_, kb_)) if sold_ else f'<span class="sub">{E(r.get("status") or "결과대기")}</span>'
         if r.get('source') == '법원': act += '<div class="sub">(법원 확인)</div>'
         ppl = f'<b class="big">{b if b is not None else "-"}</b><div class="sub">예상<br>{f"{x}명" if x is not None else "-"}</div>'
@@ -761,7 +776,7 @@ def scorecard(rows, cat, tracked=None):
     t.append('</table>')
     out.append(''.join(t))
     out.append('<div class="g s">추적했던 물건(기일 전 웹페이지에 표시된 물건)만 · 물건 이름을 누르면 위 \'기일 지남\' 카드로 이동 · '
-               '예측 = 추천가 = 카드 ▶ 예상 인원 줄의 50% 가격 (기준 칸 = 예상 인원 구간, 11/28 이전 기록도 같은 값) · 차이 = 실제 ÷ 예측 − 1 (빨강 = 실제가 더 높음, 파랑 = 더 낮음) · '
+               '예측 = 카드에 보여준 1원 단위 추천가(50%, ▶ 예상 인원 줄, 기준 칸 = 예상 인원 구간 · 11/30 이전 기록은 같은 계산식으로 다시 계산) · 차이 = 실제 ÷ 추천가 − 1 (빨강 = 실제가 더 높음, 파랑 = 더 낮음) · '
                '구간 = 실제 낙찰가가 ▶ 줄 확률표(40~60%)의 어디에 있었는지 · '
                'M = 모델 시세 대비, 실 = 예측 당시 층 보정 실거래 12개월 가중 평균 대비(오피스텔은 리치고), '
                'KB = KB부동산 매매 일반가 대비(예측 당시 값, 없으면 기일 달 KB 월별 시세) · '

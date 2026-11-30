@@ -210,6 +210,17 @@ def sold_recent(key, bidding_date):
     return d if d and d < (bidding_date or '9999') else None
 
 
+def rec_diff(r, key, bd):
+    """2026-11-30 사용자 요청: 성적표 차이 = 실제 ÷ 카드에 보여준 1원 단위 추천가 − 1 (이전: 모델 50% 가격).
+    model_diff_pct 에 모델 50% 기준 차이를 남김 (지역 보정 recent_sgg_adj 는 모델 50% 가격 그대로 씀)."""
+    import cards_page as _cp
+    w = _cp.shown_rec_won(r.get('bid_by_prob_manwon'), key, bd)
+    if not w: return {}
+    p50 = r['bid_by_prob_manwon']['50%']
+    return dict(rec_won=w, model_diff_pct=round((r['actual_manwon'] / p50 - 1) * 100, 1),
+                diff_pct=round((r['actual_manwon'] * 1e4 / w - 1) * 100, 1), diff_basis='추천')
+
+
 def band_exp(it, actual):
     """A안(2026-11-29): 카드 ▶ 예상 인원 줄(50% = 추천가) 확률표 기준 구간. 줄이 없으면 전체 확률표."""
     import cards_page as _cp
@@ -298,6 +309,8 @@ def update_results(today):
             res[rid]['trade_manwon'] = trade_manwon(dict(it, **(res[rid].get('rescored_pred') or {})))   # 예전 기록 채우기
         if rid in res and res[rid].get('actual_manwon') and res[rid].get('band_basis') != '▶':   # A안 구간으로 다시 (2026-11-29)
             res[rid].update(band=band_exp(dict(it, **(res[rid].get('rescored_pred') or {})), res[rid]['actual_manwon']), band_basis='▶')
+        if rid in res and res[rid].get('actual_manwon') and res[rid].get('diff_basis') != '추천':   # 추천가 기준 차이로 다시 (2026-11-30)
+            res[rid].update(rec_diff(res[rid], k, bd))
         # 법원에서 먼저 확인한 매각은 리치고에 응찰자 수가 올라올 때까지 다시 확인 (2026-11-11)
         # 2026-11-12: 법원 결과는 나중에 바로잡힐 수 있어(덕현: 변경→매각) 리치고 인원이 채워질 때까지 매번 다시 맞춤
         if rid in res and res[rid]['status'] in ('매각', '유찰', '변경', '취하', '기각', '정지') \
@@ -342,6 +355,7 @@ def update_results(today):
             r.update(actual_manwon=actual, bidders=bidders, second_manwon=second,
                      diff_pct=round((actual / p50 - 1) * 100, 1), band=band_exp(it, actual), band_basis='▶',
                      closest=closest_cell(it, actual))
+            r.update(rec_diff(r, k, bd))
         res[rid] = r
     json.dump(dict(sorted(res.items())), open(RESULTS_PATH, 'w'), ensure_ascii=False, indent=1)
     lo = str((datetime.fromisoformat(today) - timedelta(days=7)).date())

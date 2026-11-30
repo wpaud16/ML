@@ -119,10 +119,10 @@ def scorecard(rows, cat, today):
         mid = sum(1 for r in sold if r.get('band') and r['band'][0].isdigit() and r['band'] not in ('60% 초과',) and not r['band'].startswith('40% 미만'))
         sm = f'낙찰 {len(sold)}건 · 평균 오차 {err:.1f}% · ±5% 안 {w5}건 · 40~60% 구간 안 {mid}건'
     c = CELL.replace('9px 2px', '8px 2px')
-    th = ''.join(f'<th style="{c}">{x}</th>' for x in ('물건', '기일', '예상(50%)', '실제', '차이', '인원<br><span style="font-size:10px;color:#BBBBBB">실제/예상</span>'))
+    th = ''.join(f'<th style="{c}">{x}</th>' for x in ('물건', '기일', '추천가', '실제', '차이', '인원<br><span style="font-size:10px;color:#BBBBBB">실제/예상</span>'))
     tr, T = [], []
     for r in rows:
-        p50 = r['bid_by_prob_manwon']['50%'] / 1e4
+        p50 = r['rec_won'] / 1e8 if r.get('rec_won') else r['bid_by_prob_manwon']['50%'] / 1e4   # 2026-11-30 추천가 기준
         d = dt.date.fromisoformat(r['bidding_date']); dd = f'{d.month}/{d.day}'
         sv, tv = r.get('sise_manwon'), (r.get('trade_manwon') if cat == '아파트' else None)
         def pc(x):   # 2026-11-10 사용자 요청: 시세 대비 % (아파트 M / 실거래 함께)
@@ -139,10 +139,10 @@ def scorecard(rows, cat, today):
             T.append(f"{dd} {r['danji_name']} — 예상 {p50:.2f}억 → {r.get('status')}")
         ppl = f'<b>{r["bidders"] if r.get("bidders") is not None else "-"}</b>/{r["expected_bidders"] if r.get("expected_bidders") is not None else "-"}'
         name = f'{E(r["danji_name"] or "")}<br><span style="font-size:11px;color:#BBBBBB">{E(r["key"].replace("[1]", ""))}<br>{r.get("area")}㎡</span>'
-        tr.append('<tr>' + ''.join(f'<td style="{c};font-size:12px">{x}</td>' for x in (name, dd, f'{p50:.2f}' + pc(r['bid_by_prob_manwon']['50%']), act, diff, ppl)) + '</tr>')
+        tr.append('<tr>' + ''.join(f'<td style="{c};font-size:12px">{x}</td>' for x in (name, dd, f'{p50:.2f}' + pc(p50 * 1e4), act, diff, ppl)) + '</tr>')
     h = (f'<div style="{GRAY}">{sm}</div>' if sm else '') + (
         f'<table style="{TABLE};font-size:12px"><col style="width:28%"><col style="width:11%"><col><col><col><col style="width:14%">'
-        f'<tr>{th}</tr>{"".join(tr)}</table><div style="{GRAY}">예상 = 기일 전에 기록한 앙상블 낙찰확률 50% 가격 · 인원 = 실제 응찰자 수 / 기일 전 모델이 예상한 인원 · '
+        f'<tr>{th}</tr>{"".join(tr)}</table><div style="{GRAY}">추천가 = 기일 전 카드에 보여준 1원 단위 추천가(낙찰확률 50%) · 차이 = 실제 ÷ 추천가 − 1 ·인원 = 실제 응찰자 수 / 기일 전 모델이 예상한 인원 · '
         '구간 = 실제 낙찰가가 확률표의 어디에 있었는지 (40~60% 안이면 모델 범위 안) · M = 모델 시세 대비, 실 = 실거래 시세 대비</div>')
     return h, (sm + '\n' if sm else '') + '\n'.join(T)
 

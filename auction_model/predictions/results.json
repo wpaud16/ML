@@ -40,7 +40,10 @@
    "actual_pct_of_sise": 84.7,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 5584238922,
+  "model_diff_pct": -4.1,
+  "diff_basis": "추천"
  },
  "2023타경115973[1]|2026-11-24": {
   "source": "리치고",
@@ -83,7 +86,10 @@
    "actual_pct_of_sise": 88.5,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1318807824,
+  "model_diff_pct": -5.1,
+  "diff_basis": "추천"
  },
  "2023타경4780[1]|2026-11-12": {
   "source": "리치고",
@@ -126,7 +132,10 @@
   },
   "kb_manwon": 100000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 867878251,
+  "model_diff_pct": 6.1,
+  "diff_basis": "추천"
  },
  "2023타경80463[1]|2026-11-10": {
   "key": "2023타경80463[1]",
@@ -168,7 +177,10 @@
   },
   "kb_manwon": 70000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 574858016,
+  "model_diff_pct": 13.4,
+  "diff_basis": "추천"
  },
  "2023타경81282[1]|2026-11-05": {
   "key": "2023타경81282[1]",
@@ -238,7 +250,10 @@
   },
   "kb_manwon": 102500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 893348149,
+  "model_diff_pct": 6.6,
+  "diff_basis": "추천"
  },
  "2024타경111351[1]|2026-11-18": {
   "source": "리치고",
@@ -339,7 +354,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 284819101,
+  "model_diff_pct": 9.0,
+  "diff_basis": "추천"
  },
  "2024타경120408[1]|2026-11-04": {
   "key": "2024타경120408[1]",
@@ -380,7 +398,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 189538490,
+  "model_diff_pct": 4.6,
+  "diff_basis": "추천"
  },
  "2024타경120477[1]|2026-11-04": {
   "key": "2024타경120477[1]",
@@ -421,7 +442,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 254854282,
+  "model_diff_pct": -0.7,
+  "diff_basis": "추천"
  },
  "2024타경125893[1]|2026-11-13": {
   "source": "법원",
@@ -522,7 +546,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 195562255,
+  "model_diff_pct": 6.3,
+  "diff_basis": "추천"
  },
  "2024타경146957[1]|2026-11-04": {
   "key": "2024타경146957[1]",
@@ -563,7 +590,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 253671300,
+  "model_diff_pct": 10.4,
+  "diff_basis": "추천"
  },
  "2024타경1535[1]|2026-11-17": {
   "source": "리치고",
@@ -606,7 +636,10 @@
   },
   "kb_manwon": 110000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 924466619,
+  "model_diff_pct": 3.8,
+  "diff_basis": "추천"
  },
  "2024타경3470[1]|2026-11-04": {
   "key": "2024타경3470[1]",
@@ -811,7 +844,10 @@
   "trade_manwon": 106520,
   "kb_manwon": 113000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 996305008,
+  "model_diff_pct": 7.6,
+  "diff_basis": "추천"
  },
  "2024타경461[1]|2026-11-16": {
   "source": "리치고",
@@ -854,7 +890,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 188007309,
+  "model_diff_pct": 14.9,
+  "diff_basis": "추천"
  },
  "2024타경5319[1]|2026-11-18": {
   "source": "리치고",
@@ -897,7 +936,10 @@
    "actual_pct_of_sise": 76.4,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 210774442,
+  "model_diff_pct": -9.4,
+  "diff_basis": "추천"
  },
  "2024타경5319[1]|2026-11-19": {
   "source": "리치고",
@@ -940,7 +982,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 211184442,
+  "model_diff_pct": -9.6,
+  "diff_basis": "추천"
  },
  "2024타경5530[12]|2026-11-24": {
   "source": "리치고",
@@ -1553,7 +1598,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 209634884,
+  "model_diff_pct": -1.3,
+  "diff_basis": "추천"
  },
  "2024타경5530[32]|2026-11-24": {
   "source": "리치고",
@@ -1686,7 +1734,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 211664734,
+  "model_diff_pct": -1.3,
+  "diff_basis": "추천"
  },
  "2024타경5530[4]|2026-11-24": {
   "source": "리치고",
@@ -1879,7 +1930,10 @@
    "actual_pct_of_sise": 82.3,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1669107362,
+  "model_diff_pct": -8.9,
+  "diff_basis": "추천"
  },
  "2024타경6202[1]|2026-11-01": {
   "key": "2024타경6202[1]",
@@ -2082,7 +2136,10 @@
   "trade_manwon": 34020,
   "kb_manwon": 34750,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 356007694,
+  "model_diff_pct": 0.0,
+  "diff_basis": "추천"
  },
  "2024타경6202[1]|2026-11-04": {
   "key": "2024타경6202[1]",
@@ -2287,7 +2344,10 @@
   "trade_manwon": 34020,
   "kb_manwon": 34750,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 356007694,
+  "model_diff_pct": 0.0,
+  "diff_basis": "추천"
  },
  "2024타경62768[1]|2026-11-04": {
   "key": "2024타경62768[1]",
@@ -2328,7 +2388,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 279308696,
+  "model_diff_pct": 2.8,
+  "diff_basis": "추천"
  },
  "2024타경63150[1]|2026-11-03": {
   "key": "2024타경63150[1]",
@@ -2366,7 +2429,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 272743992,
+  "model_diff_pct": 1.7,
+  "diff_basis": "추천"
  },
  "2024타경63150[1]|2026-11-04": {
   "key": "2024타경63150[1]",
@@ -2407,7 +2473,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 273073992,
+  "model_diff_pct": 1.5,
+  "diff_basis": "추천"
  },
  "2024타경63389[1]|2026-11-03": {
   "key": "2024타경63389[1]",
@@ -2445,7 +2514,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 222052964,
+  "model_diff_pct": -0.3,
+  "diff_basis": "추천"
  },
  "2024타경63389[1]|2026-11-04": {
   "key": "2024타경63389[1]",
@@ -2677,7 +2749,10 @@
   "trade_manwon": 168620,
   "kb_manwon": 180000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1640263137,
+  "model_diff_pct": -4.9,
+  "diff_basis": "추천"
  },
  "2024타경64236[1]|2026-11-04": {
   "key": "2024타경64236[1]",
@@ -2882,7 +2957,10 @@
   "trade_manwon": 168620,
   "kb_manwon": 180000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1640263137,
+  "model_diff_pct": -4.9,
+  "diff_basis": "추천"
  },
  "2024타경71282[1]|2026-11-12": {
   "source": "리치고",
@@ -2925,7 +3003,10 @@
   },
   "kb_manwon": 25000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 218512552,
+  "model_diff_pct": 6.5,
+  "diff_basis": "추천"
  },
  "2024타경72971[1]|2026-11-12": {
   "source": "리치고",
@@ -3025,7 +3106,10 @@
   },
   "kb_manwon": 38500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 336113784,
+  "model_diff_pct": 5.1,
+  "diff_basis": "추천"
  },
  "2024타경83810[1]|2026-11-01": {
   "key": "2024타경83810[1]",
@@ -3228,7 +3312,10 @@
   "trade_manwon": 52470,
   "kb_manwon": 61000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 445911135,
+  "model_diff_pct": 7.6,
+  "diff_basis": "추천"
  },
  "2024타경83810[1]|2026-11-04": {
   "key": "2024타경83810[1]",
@@ -3433,7 +3520,10 @@
   "trade_manwon": 52470,
   "kb_manwon": 61000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 444931135,
+  "model_diff_pct": 7.9,
+  "diff_basis": "추천"
  },
  "2025타경102542[1]|2026-11-03": {
   "key": "2025타경102542[1]",
@@ -3532,7 +3622,10 @@
   },
   "kb_manwon": 124000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1097701872,
+  "model_diff_pct": 0.5,
+  "diff_basis": "추천"
  },
  "2025타경103145[1]|2026-11-12": {
   "source": "리치고",
@@ -3604,7 +3697,10 @@
   },
   "kb_manwon": 67500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 593902168,
+  "model_diff_pct": -2.5,
+  "diff_basis": "추천"
  },
  "2025타경103241[1]|2026-11-10": {
   "key": "2025타경103241[1]",
@@ -3646,7 +3742,10 @@
   },
   "kb_manwon": 16500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 100702387,
+  "model_diff_pct": -72.5,
+  "diff_basis": "추천"
  },
  "2025타경103267[1]|2026-11-19": {
   "source": "리치고",
@@ -3777,7 +3876,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 200728757,
+  "model_diff_pct": 13.1,
+  "diff_basis": "추천"
  },
  "2025타경103829[1]|2026-11-19": {
   "source": "리치고",
@@ -3992,7 +4094,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 201308484,
+  "model_diff_pct": 10.0,
+  "diff_basis": "추천"
  },
  "2025타경103942[1]|2026-11-26": {
   "source": "리치고",
@@ -4093,7 +4198,10 @@
    "actual_pct_of_sise": 90.1,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 184243362,
+  "model_diff_pct": 7.5,
+  "diff_basis": "추천"
  },
  "2025타경104069[1]|2026-11-05": {
   "key": "2025타경104069[1]",
@@ -4164,7 +4272,10 @@
    "actual_pct_of_sise": 87.1,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 553106919,
+  "model_diff_pct": -5.8,
+  "diff_basis": "추천"
  },
  "2025타경104192[1]|2026-11-17": {
   "source": "리치고",
@@ -4371,7 +4482,7 @@
   "actual_manwon": 9882,
   "bidders": 1,
   "second_manwon": null,
-  "diff_pct": 9.7,
+  "diff_pct": 9.6,
   "band": "60% 초과",
   "closest": {
    "label": "2명 55%",
@@ -4383,7 +4494,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 90124575,
+  "model_diff_pct": 9.7,
+  "diff_basis": "추천"
  },
  "2025타경104552[1]|2026-11-18": {
   "source": "리치고",
@@ -4426,7 +4540,10 @@
    "actual_pct_of_sise": 84.0,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 344209504,
+  "model_diff_pct": 3.2,
+  "diff_basis": "추천"
  },
  "2025타경104552[1]|2026-11-19": {
   "source": "리치고",
@@ -4469,7 +4586,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 343399504,
+  "model_diff_pct": 3.5,
+  "diff_basis": "추천"
  },
  "2025타경104585[1]|2026-11-17": {
   "source": "리치고",
@@ -4660,7 +4780,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 219849508,
+  "model_diff_pct": 8.8,
+  "diff_basis": "추천"
  },
  "2025타경104626[1]|2026-11-17": {
   "source": "리치고",
@@ -4703,7 +4826,10 @@
   },
   "kb_manwon": 63500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 599109455,
+  "model_diff_pct": -3.0,
+  "diff_basis": "추천"
  },
  "2025타경10467[1]|2026-11-05": {
   "key": "2025타경10467[1]",
@@ -4774,7 +4900,10 @@
    "actual_pct_of_sise": 70.5,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 153265315,
+  "model_diff_pct": -0.2,
+  "diff_basis": "추천"
  },
  "2025타경10615[1]|2026-11-05": {
   "key": "2025타경10615[1]",
@@ -4871,7 +5000,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 167376327,
+  "model_diff_pct": 7.4,
+  "diff_basis": "추천"
  },
  "2025타경11424[1]|2026-11-04": {
   "key": "2025타경11424[1]",
@@ -4912,7 +5044,10 @@
   "trade_manwon": null,
   "kb_manwon": 12800,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 78542954,
+  "model_diff_pct": 12.0,
+  "diff_basis": "추천"
  },
  "2025타경11570[1]|2026-11-25": {
   "source": "리치고",
@@ -5039,7 +5174,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 152933464,
+  "model_diff_pct": -2.8,
+  "diff_basis": "추천"
  },
  "2025타경13284[1]|2026-11-04": {
   "key": "2025타경13284[1]",
@@ -5080,7 +5218,10 @@
   "trade_manwon": null,
   "kb_manwon": 14500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 106448381,
+  "model_diff_pct": -7.7,
+  "diff_basis": "추천"
  },
  "2025타경13300[1]|2026-11-26": {
   "source": "리치고",
@@ -5123,7 +5264,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 67466936,
+  "model_diff_pct": -11.8,
+  "diff_basis": "추천"
  },
  "2025타경13352[1]|2026-11-02": {
   "key": "2025타경13352[1]",
@@ -5218,7 +5362,10 @@
   },
   "kb_manwon": 32375,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 245505950,
+  "model_diff_pct": 3.9,
+  "diff_basis": "추천"
  },
  "2025타경13476[1]|2026-11-04": {
   "key": "2025타경13476[1]",
@@ -5259,7 +5406,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 236007066,
+  "model_diff_pct": 8.6,
+  "diff_basis": "추천"
  },
  "2025타경13505[1]|2026-11-10": {
   "key": "2025타경13505[1]",
@@ -5301,7 +5451,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 99726469,
+  "model_diff_pct": 12.9,
+  "diff_basis": "추천"
  },
  "2025타경13525[1]|2026-11-10": {
   "key": "2025타경13525[1]",
@@ -5343,7 +5496,10 @@
   },
   "kb_manwon": 91500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 827086384,
+  "model_diff_pct": -0.9,
+  "diff_basis": "추천"
  },
  "2025타경13575[1]|2026-11-05": {
   "key": "2025타경13575[1]",
@@ -5384,7 +5540,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 202252340,
+  "model_diff_pct": 8.8,
+  "diff_basis": "추천"
  },
  "2025타경13577[1]|2026-11-24": {
   "source": "리치고",
@@ -5457,7 +5616,10 @@
    "actual_pct_of_sise": 85.0,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 990521502,
+  "model_diff_pct": -6.0,
+  "diff_basis": "추천"
  },
  "2025타경13621[1]|2026-11-10": {
   "key": "2025타경13621[1]",
@@ -5499,7 +5661,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 175932014,
+  "model_diff_pct": -0.5,
+  "diff_basis": "추천"
  },
  "2025타경13629[1]|2026-11-18": {
   "source": "리치고",
@@ -5542,7 +5707,10 @@
    "actual_pct_of_sise": 65.9,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 138239993,
+  "model_diff_pct": 7.2,
+  "diff_basis": "추천"
  },
  "2025타경13629[1]|2026-11-19": {
   "source": "리치고",
@@ -5585,7 +5753,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 138309993,
+  "model_diff_pct": 7.2,
+  "diff_basis": "추천"
  },
  "2025타경13643[1]|2026-11-13": {
   "source": "리치고",
@@ -5686,7 +5857,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 292523929,
+  "model_diff_pct": 5.3,
+  "diff_basis": "추천"
  },
  "2025타경13708[1]|2026-11-26": {
   "source": "리치고",
@@ -5877,7 +6051,10 @@
   "trade_manwon": null,
   "kb_manwon": 14000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 101006006,
+  "model_diff_pct": -9.8,
+  "diff_basis": "추천"
  },
  "2025타경13745[1]|2026-11-04": {
   "key": "2025타경13745[1]",
@@ -5918,7 +6095,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 238041489,
+  "model_diff_pct": 5.0,
+  "diff_basis": "추천"
  },
  "2025타경13766[1]|2026-11-10": {
   "source": "리치고",
@@ -6019,7 +6199,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 214685721,
+  "model_diff_pct": 6.7,
+  "diff_basis": "추천"
  },
  "2025타경13841[1]|2026-11-05": {
   "key": "2025타경13841[1]",
@@ -6088,7 +6271,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 88961028,
+  "model_diff_pct": -3.2,
+  "diff_basis": "추천"
  },
  "2025타경13918[1]|2026-11-10": {
   "source": "리치고",
@@ -6393,7 +6579,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 177732024,
+  "model_diff_pct": -1.5,
+  "diff_basis": "추천"
  },
  "2025타경14074[1]|2026-11-05": {
   "key": "2025타경14074[1]",
@@ -6550,7 +6739,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 224541318,
+  "model_diff_pct": -6.6,
+  "diff_basis": "추천"
  },
  "2025타경14177[1]|2026-11-11": {
   "source": "리치고",
@@ -6593,7 +6785,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 172804896,
+  "model_diff_pct": 10.1,
+  "diff_basis": "추천"
  },
  "2025타경14179[1]|2026-11-17": {
   "source": "리치고",
@@ -6636,7 +6831,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 163843061,
+  "model_diff_pct": 3.1,
+  "diff_basis": "추천"
  },
  "2025타경14204[1]|2026-11-05": {
   "key": "2025타경14204[1]",
@@ -6735,7 +6933,10 @@
   },
   "kb_manwon": 26500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 190361461,
+  "model_diff_pct": -3.4,
+  "diff_basis": "추천"
  },
  "2025타경1956[1]|2026-11-24": {
   "source": "리치고",
@@ -6778,7 +6979,10 @@
    "actual_pct_of_sise": 79.2,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 189757590,
+  "model_diff_pct": 5.5,
+  "diff_basis": "추천"
  },
  "2025타경2102[2]|2026-11-19": {
   "source": "리치고",
@@ -6821,7 +7025,10 @@
    "actual_pct_of_sise": 77.5,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 545173322,
+  "model_diff_pct": -7.6,
+  "diff_basis": "추천"
  },
  "2025타경2102[2]|2026-11-20": {
   "source": "리치고",
@@ -6864,7 +7071,10 @@
    "actual_pct_of_sise": 77.5,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 544023322,
+  "model_diff_pct": -7.4,
+  "diff_basis": "추천"
  },
  "2025타경2268[1]|2026-11-03": {
   "key": "2025타경2268[1]",
@@ -6992,7 +7202,10 @@
   },
   "kb_manwon": 167000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1422661214,
+  "model_diff_pct": -6.5,
+  "diff_basis": "추천"
  },
  "2025타경3006[1]|2026-11-24": {
   "source": "리치고",
@@ -7035,7 +7248,10 @@
    "actual_pct_of_sise": 96.7,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 704216948,
+  "model_diff_pct": 3.1,
+  "diff_basis": "추천"
  },
  "2025타경3174[1]|2026-11-19": {
   "source": "리치고",
@@ -7078,7 +7294,10 @@
    "actual_pct_of_sise": 76.6,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 328453423,
+  "model_diff_pct": -5.6,
+  "diff_basis": "추천"
  },
  "2025타경3174[1]|2026-11-20": {
   "source": "리치고",
@@ -7151,7 +7370,10 @@
    "actual_pct_of_sise": 62.3,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 239749096,
+  "model_diff_pct": -17.0,
+  "diff_basis": "추천"
  },
  "2025타경3491[1]|2026-11-12": {
   "source": "리치고",
@@ -7224,7 +7446,10 @@
    "actual_pct_of_sise": 95.8,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 269009088,
+  "model_diff_pct": 8.8,
+  "diff_basis": "추천"
  },
  "2025타경3675[1]|2026-11-12": {
   "source": "리치고",
@@ -7276,7 +7501,7 @@
   "actual_manwon": 38300,
   "bidders": 1,
   "second_manwon": null,
-  "diff_pct": 0.0,
+  "diff_pct": -0.0,
   "band": "최저가 단일",
   "closest": {
    "label": "1명 40%",
@@ -7457,7 +7682,10 @@
   "trade_manwon": 37890,
   "kb_manwon": 37500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 383003417,
+  "model_diff_pct": 0.0,
+  "diff_basis": "추천"
  },
  "2025타경3804[1]|2026-11-18": {
   "source": "리치고",
@@ -7530,7 +7758,10 @@
    "actual_pct_of_sise": 63.7,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 197396121,
+  "model_diff_pct": -4.9,
+  "diff_basis": "추천"
  },
  "2025타경4115[1]|2026-11-18": {
   "source": "리치고",
@@ -7661,7 +7892,10 @@
   },
   "kb_manwon": 34500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 292464234,
+  "model_diff_pct": 1.1,
+  "diff_basis": "추천"
  },
  "2025타경4459[1]|2026-11-01": {
   "key": "2025타경4459[1]",
@@ -7864,7 +8098,10 @@
   "trade_manwon": 80410,
   "kb_manwon": 81500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 812864100,
+  "model_diff_pct": 4.6,
+  "diff_basis": "추천"
  },
  "2025타경4459[1]|2026-11-04": {
   "key": "2025타경4459[1]",
@@ -8069,7 +8306,10 @@
   "trade_manwon": 80410,
   "kb_manwon": 81500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 814484100,
+  "model_diff_pct": 4.4,
+  "diff_basis": "추천"
  },
  "2025타경455[1]|2026-11-16": {
   "source": "리치고",
@@ -8172,7 +8412,10 @@
   },
   "kb_manwon": 32500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 283525334,
+  "model_diff_pct": 1.9,
+  "diff_basis": "추천"
  },
  "2025타경4623[1]|2026-11-05": {
   "key": "2025타경4623[1]",
@@ -8301,7 +8544,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 269675316,
+  "model_diff_pct": 7.4,
+  "diff_basis": "추천"
  },
  "2025타경50403[1]|2026-11-17": {
   "source": "리치고",
@@ -8333,7 +8579,7 @@
   "actual_manwon": 21655,
   "bidders": 1,
   "second_manwon": null,
-  "diff_pct": -3.7,
+  "diff_pct": -3.8,
   "band": "40% 미만",
   "closest": {
    "label": "1명 40%",
@@ -8344,7 +8590,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 225001053,
+  "model_diff_pct": -3.7,
+  "diff_basis": "추천"
  },
  "2025타경50739[1]|2026-11-23": {
   "source": "리치고",
@@ -8416,7 +8665,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 133592116,
+  "model_diff_pct": -7.7,
+  "diff_basis": "추천"
  },
  "2025타경51381[1]|2026-11-03": {
   "key": "2025타경51381[1]",
@@ -8454,7 +8706,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 153066774,
+  "model_diff_pct": 5.0,
+  "diff_basis": "추천"
  },
  "2025타경51381[1]|2026-11-04": {
   "key": "2025타경51381[1]",
@@ -8495,7 +8750,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 145826774,
+  "model_diff_pct": 10.3,
+  "diff_basis": "추천"
  },
  "2025타경51439[1]|2026-11-16": {
   "source": "리치고",
@@ -8538,7 +8796,10 @@
   },
   "kb_manwon": 162500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1547118302,
+  "model_diff_pct": 0.8,
+  "diff_basis": "추천"
  },
  "2025타경51442[1]|2026-11-17": {
   "source": "리치고",
@@ -8609,7 +8870,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 171848151,
+  "model_diff_pct": 7.5,
+  "diff_basis": "추천"
  },
  "2025타경51732[1]|2026-11-16": {
   "source": "리치고",
@@ -8652,7 +8916,10 @@
   },
   "kb_manwon": 177500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1665628569,
+  "model_diff_pct": -0.4,
+  "diff_basis": "추천"
  },
  "2025타경51733[1]|2026-11-09": {
   "key": "2025타경51733[1]",
@@ -8694,7 +8961,10 @@
   },
   "kb_manwon": 73000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 646282837,
+  "model_diff_pct": -9.9,
+  "diff_basis": "추천"
  },
  "2025타경51793[1]|2026-11-03": {
   "key": "2025타경51793[1]",
@@ -8850,7 +9120,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 102003526,
+  "model_diff_pct": 0.1,
+  "diff_basis": "추천"
  },
  "2025타경52040[1]|2026-11-09": {
   "source": "리치고",
@@ -8977,7 +9250,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 208006787,
+  "model_diff_pct": 3.7,
+  "diff_basis": "추천"
  },
  "2025타경52098[1]|2026-11-17": {
   "source": "리치고",
@@ -9039,7 +9315,7 @@
   "actual_manwon": 7099,
   "bidders": 3,
   "second_manwon": 6664,
-  "diff_pct": -0.0,
+  "diff_pct": -0.1,
   "band": "45~50%",
   "closest": {
    "label": "2명 45%",
@@ -9050,7 +9326,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 71026005,
+  "model_diff_pct": -0.0,
+  "diff_basis": "추천"
  },
  "2025타경52138[1]|2026-11-16": {
   "source": "리치고",
@@ -9093,7 +9372,10 @@
   },
   "kb_manwon": 205000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1895576046,
+  "model_diff_pct": 3.9,
+  "diff_basis": "추천"
  },
  "2025타경52183[1]|2026-11-16": {
   "source": "리치고",
@@ -9136,7 +9418,10 @@
   },
   "kb_manwon": 287500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 2633594930,
+  "model_diff_pct": 1.8,
+  "diff_basis": "추천"
  },
  "2025타경52197[1]|2026-11-03": {
   "key": "2025타경52197[1]",
@@ -9442,7 +9727,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 139481884,
+  "model_diff_pct": 11.1,
+  "diff_basis": "추천"
  },
  "2025타경52394[1]|2026-11-10": {
   "source": "리치고",
@@ -9515,7 +9803,10 @@
   },
   "kb_manwon": 125000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1120671587,
+  "model_diff_pct": 2.3,
+  "diff_basis": "추천"
  },
  "2025타경52418[1]|2026-11-23": {
   "source": "리치고",
@@ -9733,7 +10024,10 @@
    "actual_pct_of_sise": 84.6,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 186437456,
+  "model_diff_pct": -5.9,
+  "diff_basis": "추천"
  },
  "2025타경52781[1]|2026-11-23": {
   "source": "리치고",
@@ -9806,7 +10100,10 @@
    "actual_pct_of_sise": 75.7,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 605678563,
+  "model_diff_pct": -14.0,
+  "diff_basis": "추천"
  },
  "2025타경53276[1]|2026-11-23": {
   "source": "리치고",
@@ -9849,7 +10146,10 @@
    "actual_pct_of_sise": 101.2,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 877159570,
+  "model_diff_pct": 7.2,
+  "diff_basis": "추천"
  },
  "2025타경53415[1]|2026-11-16": {
   "source": "리치고",
@@ -9920,7 +10220,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 79248070,
+  "model_diff_pct": -2.8,
+  "diff_basis": "추천"
  },
  "2025타경71670[1]|2026-10-31": {
   "key": "2025타경71670[1]",
@@ -10123,7 +10426,10 @@
   "trade_manwon": 12950,
   "kb_manwon": 13500,
   "kb_date": "2026-10",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 102839008,
+  "model_diff_pct": -6.4,
+  "diff_basis": "추천"
  },
  "2025타경71670[1]|2026-11-01": {
   "key": "2025타경71670[1]",
@@ -10326,7 +10632,10 @@
   "trade_manwon": 12950,
   "kb_manwon": 13500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 102839008,
+  "model_diff_pct": -6.4,
+  "diff_basis": "추천"
  },
  "2025타경71670[1]|2026-11-02": {
   "key": "2025타경71670[1]",
@@ -10530,7 +10839,10 @@
   "trade_manwon": 12950,
   "kb_manwon": 13500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 102839008,
+  "model_diff_pct": -6.4,
+  "diff_basis": "추천"
  },
  "2025타경71670[1]|2026-11-03": {
   "key": "2025타경71670[1]",
@@ -10735,7 +11047,10 @@
   "trade_manwon": 12950,
   "kb_manwon": 13500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 102859008,
+  "model_diff_pct": -6.4,
+  "diff_basis": "추천"
  },
  "2025타경71670[1]|2026-11-04": {
   "key": "2025타경71670[1]",
@@ -10940,7 +11255,10 @@
   "trade_manwon": 12950,
   "kb_manwon": 13500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 102859008,
+  "model_diff_pct": -6.4,
+  "diff_basis": "추천"
  },
  "2025타경71712[1]|2026-11-12": {
   "source": "리치고",
@@ -10983,7 +11301,10 @@
   },
   "kb_manwon": 85000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 744517989,
+  "model_diff_pct": 6.8,
+  "diff_basis": "추천"
  },
  "2025타경71760[1]|2026-11-19": {
   "source": "리치고",
@@ -11056,7 +11377,10 @@
   },
   "kb_manwon": 111000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1054002187,
+  "model_diff_pct": -2.3,
+  "diff_basis": "추천"
  },
  "2025타경72113[1]|2026-11-11": {
   "source": "리치고",
@@ -11099,7 +11423,10 @@
   },
   "kb_manwon": 53500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 459674880,
+  "model_diff_pct": 9.8,
+  "diff_basis": "추천"
  },
  "2025타경72126[1]|2026-11-11": {
   "source": "리치고",
@@ -11142,7 +11469,10 @@
   },
   "kb_manwon": 43000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 387773316,
+  "model_diff_pct": -1.0,
+  "diff_basis": "추천"
  },
  "2025타경72130[1]|2026-11-19": {
   "source": "리치고",
@@ -11215,7 +11545,10 @@
   },
   "kb_manwon": 59000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 518409508,
+  "model_diff_pct": 2.6,
+  "diff_basis": "추천"
  },
  "2025타경72200[1]|2026-11-11": {
   "source": "리치고",
@@ -11258,7 +11591,10 @@
   },
   "kb_manwon": 106000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 947258198,
+  "model_diff_pct": 0.5,
+  "diff_basis": "추천"
  },
  "2025타경72282[1]|2026-11-12": {
   "source": "리치고",
@@ -11449,7 +11785,10 @@
   },
   "kb_manwon": 40250,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 272159322,
+  "model_diff_pct": -17.9,
+  "diff_basis": "추천"
  },
  "2025타경72444[1]|2026-11-12": {
   "source": "리치고",
@@ -11522,7 +11861,10 @@
    "actual_pct_of_sise": 91.3,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 711521545,
+  "model_diff_pct": 5.3,
+  "diff_basis": "추천"
  },
  "2025타경72473[1]|2026-11-05": {
   "key": "2025타경72473[1]",
@@ -11727,7 +12069,10 @@
   "trade_manwon": 43140,
   "kb_manwon": 44000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 358692528,
+  "model_diff_pct": 4.2,
+  "diff_basis": "추천"
  },
  "2025타경72514[1]|2026-11-18": {
   "source": "리치고",
@@ -11816,7 +12161,7 @@
   "actual_manwon": 41390,
   "bidders": 23,
   "second_manwon": 41378,
-  "diff_pct": 2.1,
+  "diff_pct": 2.0,
   "band": "60% 초과",
   "closest": {
    "label": "8명 60%",
@@ -11992,7 +12337,10 @@
   "trade_manwon": 46710,
   "kb_manwon": 48000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 405587007,
+  "model_diff_pct": 2.1,
+  "diff_basis": "추천"
  },
  "2025타경72646[1]|2026-11-10": {
   "source": "리치고",
@@ -12227,7 +12575,10 @@
   "trade_manwon": 24920,
   "kb_manwon": 26000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 218004498,
+  "model_diff_pct": -4.6,
+  "diff_basis": "추천"
  },
  "2025타경72726[1]|2026-11-05": {
   "key": "2025타경72726[1]",
@@ -12432,7 +12783,10 @@
   "trade_manwon": 31410,
   "kb_manwon": 32500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 272152398,
+  "model_diff_pct": -4.0,
+  "diff_basis": "추천"
  },
  "2025타경72777[1]|2026-11-17": {
   "source": "리치고",
@@ -12586,7 +12940,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 118616280,
+  "model_diff_pct": -1.5,
+  "diff_basis": "추천"
  },
  "2025타경8595[1]|2026-11-04": {
   "key": "2025타경8595[1]",
@@ -12627,7 +12984,10 @@
   "trade_manwon": null,
   "kb_manwon": 12800,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 101569714,
+  "model_diff_pct": 8.7,
+  "diff_basis": "추천"
  },
  "2025타경8822[1]|2026-11-05": {
   "key": "2025타경8822[1]",
@@ -12690,7 +13050,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 193752381,
+  "model_diff_pct": 12.9,
+  "diff_basis": "추천"
  },
  "2025타경8882[1]|2026-11-03": {
   "key": "2025타경8882[1]",
@@ -12731,7 +13094,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 193212381,
+  "model_diff_pct": 13.2,
+  "diff_basis": "추천"
  },
  "2025타경8988[1]|2026-11-05": {
   "key": "2025타경8988[1]",
@@ -12800,7 +13166,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 199589620,
+  "model_diff_pct": 9.5,
+  "diff_basis": "추천"
  },
  "2025타경9629[1]|2026-11-04": {
   "key": "2025타경9629[1]",
@@ -12841,7 +13210,10 @@
   "trade_manwon": null,
   "kb_manwon": 15750,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 143118579,
+  "model_diff_pct": 8.3,
+  "diff_basis": "추천"
  },
  "2025타경9640[1]|2026-11-04": {
   "key": "2025타경9640[1]",
@@ -12882,7 +13254,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 270771775,
+  "model_diff_pct": 13.1,
+  "diff_basis": "추천"
  },
  "2025타경9819[1]|2026-11-05": {
   "key": "2025타경9819[1]",
@@ -12951,7 +13326,10 @@
   "trade_manwon": null,
   "kb_manwon": 14300,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 141006873,
+  "model_diff_pct": 5.0,
+  "diff_basis": "추천"
  },
  "2026타경100031[1]|2026-11-17": {
   "source": "리치고",
@@ -12994,7 +13372,10 @@
   },
   "kb_manwon": 68500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 613145614,
+  "model_diff_pct": -7.1,
+  "diff_basis": "추천"
  },
  "2026타경100080[1]|2026-11-19": {
   "source": "법원",
@@ -13154,7 +13535,10 @@
   },
   "kb_manwon": 124000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1132199382,
+  "model_diff_pct": -5.5,
+  "diff_basis": "추천"
  },
  "2026타경100393[1]|2026-11-10": {
   "source": "리치고",
@@ -13285,7 +13669,10 @@
   },
   "kb_manwon": 13700,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 98179321,
+  "model_diff_pct": -3.0,
+  "diff_basis": "추천"
  },
  "2026타경100438[1]|2026-11-05": {
   "source": "리치고",
@@ -13357,7 +13744,10 @@
   },
   "kb_manwon": 330000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 2816597885,
+  "model_diff_pct": -5.6,
+  "diff_basis": "추천"
  },
  "2026타경100530[2]|2026-11-10": {
   "source": "리치고",
@@ -13669,7 +14059,10 @@
   },
   "kb_manwon": 127500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1221558469,
+  "model_diff_pct": -9.3,
+  "diff_basis": "추천"
  },
  "2026타경10323[1]|2026-11-03": {
   "key": "2026타경10323[1]",
@@ -13707,7 +14100,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 101259249,
+  "model_diff_pct": 2.1,
+  "diff_basis": "추천"
  },
  "2026타경10323[1]|2026-11-04": {
   "key": "2026타경10323[1]",
@@ -13748,7 +14144,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 101109249,
+  "model_diff_pct": 2.2,
+  "diff_basis": "추천"
  },
  "2026타경10907[1]|2026-11-03": {
   "key": "2026타경10907[1]",
@@ -13907,7 +14306,10 @@
    "actual_pct_of_sise": 96.0,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1354859503,
+  "model_diff_pct": -1.5,
+  "diff_basis": "추천"
  },
  "2026타경176[1]|2026-11-04": {
   "key": "2026타경176[1]",
@@ -14170,7 +14572,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 683385738,
+  "model_diff_pct": 7.0,
+  "diff_basis": "추천"
  },
  "2026타경20035[1]|2026-11-19": {
   "source": "리치고",
@@ -14242,7 +14647,10 @@
   },
   "kb_manwon": 66000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 590052962,
+  "model_diff_pct": 2.9,
+  "diff_basis": "추천"
  },
  "2026타경20239[1]|2026-11-10": {
   "source": "리치고",
@@ -14507,7 +14915,10 @@
   "trade_manwon": 21350,
   "kb_manwon": 21750,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 180644661,
+  "model_diff_pct": 4.0,
+  "diff_basis": "추천"
  },
  "2026타경20392[1]|2026-11-10": {
   "key": "2026타경20392[1]",
@@ -14549,7 +14960,10 @@
   },
   "kb_manwon": 61500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 593863986,
+  "model_diff_pct": 7.9,
+  "diff_basis": "추천"
  },
  "2026타경20723[1]|2026-11-04": {
   "key": "2026타경20723[1]",
@@ -14754,7 +15168,10 @@
   "trade_manwon": 30780,
   "kb_manwon": 33000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 266496012,
+  "model_diff_pct": 4.2,
+  "diff_basis": "추천"
  },
  "2026타경20738[1]|2026-11-04": {
   "key": "2026타경20738[1]",
@@ -14959,7 +15376,10 @@
   "trade_manwon": 64960,
   "kb_manwon": 71000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 584654392,
+  "model_diff_pct": 10.7,
+  "diff_basis": "추천"
  },
  "2026타경20745[1]|2026-11-04": {
   "key": "2026타경20745[1]",
@@ -15192,7 +15612,10 @@
   "trade_manwon": 90080,
   "kb_manwon": 93000,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 825332524,
+  "model_diff_pct": 5.6,
+  "diff_basis": "추천"
  },
  "2026타경20838[1]|2026-11-10": {
   "source": "리치고",
@@ -15321,7 +15744,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 236506012,
+  "model_diff_pct": 11.7,
+  "diff_basis": "추천"
  },
  "2026타경3189[1]|2026-11-17": {
   "source": "리치고",
@@ -15364,7 +15790,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 239623367,
+  "model_diff_pct": 17.5,
+  "diff_basis": "추천"
  },
  "2026타경3318[1]|2026-11-11": {
   "source": "리치고",
@@ -15497,7 +15926,10 @@
    "actual_pct_of_sise": 86.2,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 202584375,
+  "model_diff_pct": -4.8,
+  "diff_basis": "추천"
  },
  "2026타경3522[1]|2026-11-12": {
   "source": "리치고",
@@ -15570,7 +16002,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 231339565,
+  "model_diff_pct": 2.3,
+  "diff_basis": "추천"
  },
  "2026타경3600[1]|2026-11-05": {
   "key": "2026타경3600[1]",
@@ -15699,7 +16134,10 @@
    "actual_pct_of_sise": 151.0,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 133127489,
+  "model_diff_pct": 13.4,
+  "diff_basis": "추천"
  },
  "2026타경3716[1]|2026-11-05": {
   "key": "2026타경3716[1]",
@@ -15770,7 +16208,10 @@
    "actual_pct_of_sise": 88.9,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 839673215,
+  "model_diff_pct": -2.7,
+  "diff_basis": "추천"
  },
  "2026타경3800[1]|2026-11-12": {
   "source": "리치고",
@@ -16051,7 +16492,10 @@
    "actual_pct_of_sise": 80.3,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 139411509,
+  "model_diff_pct": 5.3,
+  "diff_basis": "추천"
  },
  "2026타경3[1]|2026-11-19": {
   "source": "리치고",
@@ -16085,7 +16529,7 @@
   "actual_manwon": 14679,
   "bidders": 2,
   "second_manwon": 13855,
-  "diff_pct": 4.9,
+  "diff_pct": 4.8,
   "band": "60% 초과",
   "closest": {
    "label": "3명 55%",
@@ -16094,7 +16538,10 @@
    "actual_pct_of_sise": 80.3,
    "sise_basis": "리치고"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 140001509,
+  "model_diff_pct": 4.9,
+  "diff_basis": "추천"
  },
  "2026타경4002[1]|2026-11-17": {
   "source": "리치고",
@@ -16167,7 +16614,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 182448958,
+  "model_diff_pct": -2.0,
+  "diff_basis": "추천"
  },
  "2026타경4078[1]|2026-11-05": {
   "key": "2026타경4078[1]",
@@ -16208,7 +16658,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 69879629,
+  "model_diff_pct": -8.1,
+  "diff_basis": "추천"
  },
  "2026타경4096[1]|2026-11-12": {
   "source": "법원",
@@ -16431,7 +16884,10 @@
    "actual_pct_of_sise": 90.9,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 692706809,
+  "model_diff_pct": -0.2,
+  "diff_basis": "추천"
  },
  "2026타경4310[1]|2026-11-26": {
   "source": "리치고",
@@ -16739,7 +17195,10 @@
    "actual_pct_of_sise": 93.2,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1285727934,
+  "model_diff_pct": 1.9,
+  "diff_basis": "추천"
  },
  "2026타경4814[1]|2026-11-17": {
   "source": "리치고",
@@ -16812,7 +17271,10 @@
    "actual_pct_of_sise": 86.3,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 2954339586,
+  "model_diff_pct": -2.5,
+  "diff_basis": "추천"
  },
  "2026타경4895[1]|2026-11-17": {
   "source": "리치고",
@@ -16915,7 +17377,10 @@
   },
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1165106105,
+  "model_diff_pct": -0.1,
+  "diff_basis": "추천"
  },
  "2026타경50043[1]|2026-11-10": {
   "source": "리치고",
@@ -17048,7 +17513,10 @@
    "actual_pct_of_sise": 89.2,
    "sise_basis": "M"
   },
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1051326585,
+  "model_diff_pct": -1.4,
+  "diff_basis": "추천"
  },
  "2026타경5010[1]|2026-11-03": {
   "key": "2026타경5010[1]",
@@ -17383,7 +17851,10 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null,
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 149864266,
+  "model_diff_pct": 5.5,
+  "diff_basis": "추천"
  },
  "2026타경50243[1]|2026-11-16": {
   "source": "리치고",
@@ -18201,7 +18672,10 @@
   "trade_manwon": 175040,
   "kb_manwon": 177500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1768073319,
+  "model_diff_pct": 1.4,
+  "diff_basis": "추천"
  },
  "2026타경52[1]|2026-11-04": {
   "key": "2026타경52[1]",
@@ -18406,7 +18880,10 @@
   "trade_manwon": 175040,
   "kb_manwon": 177500,
   "kb_date": "2026-11",
-  "band_basis": "▶"
+  "band_basis": "▶",
+  "rec_won": 1776843319,
+  "model_diff_pct": 0.9,
+  "diff_basis": "추천"
  },
  "2026타경5300[1]|2026-11-12": {
   "source": "리치고",
