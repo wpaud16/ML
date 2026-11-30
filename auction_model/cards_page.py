@@ -772,7 +772,7 @@ def scorecard(rows, cat, tracked=None):
             md_ = lambda xs: sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2
             out.append(f'<div class="g s">KB 시세 대비 중앙값({len(mk)}건) · 실제 낙찰가 {md_([a / k for a, k, p in mk]) * 100:.1f}% · 추천가 {md_([p / k for a, k, p in mk]) * 100:.1f}%</div>')
     # 2026-11-11 물건마다 두 행(종합 / 인원 줄) → 2026-11-29 A안으로 한 행 (종합 = ▶ 줄 50%)
-    t = ['<table class="sc"><col style="width:25%"><col style="width:12%"><col style="width:20%"><col style="width:15%"><col style="width:17%"><col style="width:11%">',
+    t = ['<table class="sc"><col style="width:23%"><col style="width:11%"><col style="width:26%"><col style="width:13%"><col style="width:16%"><col style="width:11%">',
          '<tr><th>물건</th><th>기준</th><th>추천가<br><span class="sub">1원 단위</span></th><th>차이</th><th>실제<br><span class="sub">낙찰</span></th><th>인원<br><span class="sub">실제</span></th></tr>']
 
     def pc(x, s, tr, kb=None):   # 시세 대비 % (M · 실 · KB 각 한 줄, KB 는 2026-11-17)
@@ -802,7 +802,7 @@ def scorecard(rows, cat, tracked=None):
         # 2026-11-29 A안: ▶ 예상 인원 줄 50% = 추천가 → 물건마다 한 줄 (기준 칸 = 예상 인원 구간)
         tg = E(row_label(r['category'], lab, bb)) if lab else '추천가'
         bd_ = f'<div class="sub">{E(r["band"])}</div>' if sold_ and r.get('band') else ''
-        won_ = f'<div class="sub">{rw:,}원</div>' if rw else ''
+        won_ = f'<div class="sub won">{rw:,}원</div>' if rw else ''
         lines = [(tg, f'<b>{p50:.2f}</b>{star}' + won_ + pc(p50m, sise, tr_, kb_), dcell(d1) + bd_)]
         act = (f'<b class="big">{r["actual_manwon"] / 1e4:.2f}</b>' + pc(r['actual_manwon'], sise, tr_, kb_)) if sold_ else f'<span class="sub">{E(r.get("status") or "결과대기")}</span>'
         if r.get('source') == '법원': act += '<div class="sub">(법원 확인)</div>'
@@ -883,6 +883,7 @@ table.sc td.nm{text-align:left;padding-left:6px}
 table.sc td.nm a{font-weight:bold;color:#8AB4F8;text-decoration:none}
 table.sc .tg{display:inline-block;font-size:10.5px;color:#ddd;background:#2b2b2b;border-radius:4px;padding:1px 5px;white-space:nowrap}
 table.sc .big{font-size:14.5px}
+table.sc .won{white-space:nowrap;overflow-wrap:normal;font-size:10.5px;letter-spacing:-.2px}
 .foot{color:var(--mut);font-size:12px;margin-top:24px;line-height:1.7}
 .foot summary{cursor:pointer;padding:8px 10px;border:1px dashed var(--line,#ccc);border-radius:8px;font-weight:600}
 .foot .footb{margin-top:8px}.lz{padding:16px 0}
