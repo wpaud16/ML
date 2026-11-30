@@ -964,11 +964,11 @@ function openP(){tmp={cats:F.cats.slice(),gus:F.gus.slice()};var a=D.getElementB
  CATS.forEach(function(c){chip(a,c[0],c[1],SRC.filter(function(x){return x.c==c[0]&&x.d>=TD;}).length,tmp.cats);});
  grp(b,'서울',GUS.filter(function(g){return !isGG(g);}));grp(b,'경기',GUS.filter(isGG));
  ['lo','hi'].forEach(function(k){var v=F[k];D.getElementById('f'+k+'_e').value=v===''?'':Math.floor(+v+1e-9);
-  D.getElementById('f'+k+'_c').value=v===''?'':Math.round((+v-Math.floor(+v+1e-9))*10);});
+  var cc=v===''?0:Math.round((+v-Math.floor(+v+1e-9))*10);D.getElementById('f'+k+'_c').value=cc?cc:'';});
  ['amin','amax'].forEach(function(k){D.getElementById('f'+k).value=F[k];});
  D.getElementById('fpanel').hidden=false;setH();}
 /* 2026-11-30 사용자 요청: 금액은 'N억 M천' 으로 입력 → 억 단위 소수(3억 4천 = 3.4) */
-function eokOf(k){var e=D.getElementById('f'+k+'_e').value.trim(),c=D.getElementById('f'+k+'_c').value.trim();if(e===''&&c==='')return '';
+function eokOf(k){var e=D.getElementById('f'+k+'_e').value.trim(),c=D.getElementById('f'+k+'_c').value.trim();if(e===''&&(c===''||+c===0))return '';
  var v=(+e||0)+Math.min(9,Math.max(0,+c||0))/10;return String(Math.round(v*10)/10);}
 function eokTxt(v){if(v==='')return '';var e=Math.floor(+v+1e-9),c=Math.round((+v-e)*10);return (e?e+'억':'')+(c?(e?' ':'')+c+'천':'')||'0';}
 function inR(v,lo,hi){if(lo===''&&hi==='')return true;if(isNaN(v))return true;return (lo===''||v>=+lo)&&(hi===''||v<=+hi);}   /* 값이 없는 카드는 거르지 않음 */
