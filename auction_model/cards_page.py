@@ -61,7 +61,7 @@ def keep(v):
     if (v.get('safety') or {}).get('grade', '보통') not in ('안전', '보통'): return False
     if not v.get('bid_by_prob_eok'): return False
     reg = v.get('region') or ''
-    if v.get('category') == '아파트' and (v.get('area') or 0) < 50: return False   # 2026-11-13 사용자 요청: 아파트 전용 50㎡ 이상만
+    # 2026-11-13 '아파트 전용 50㎡ 이상만' → 2026-11-30 사용자 요청으로 해제 (투자용: 평형 조건 없음)
     if '남양주' in reg: return False   # 2026-11-12 사용자 요청: 남양주 제외, 구리만 유지
     if v.get('category') == '아파트' and '구리' in reg:
         s8 = v.get('station8')
