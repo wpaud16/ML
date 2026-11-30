@@ -195,13 +195,16 @@ REC_Q = (45, 50, 55)
 
 def _rec_one(won, key, q):
     import math, zlib
-    step = 1_000_000 if won >= 1e8 else 100_000 if won >= 1e7 else 10_000
-    tail = step // 100 + zlib.crc32(f'{key}|{q}'.encode()) % (step // 10 - step // 100)
-    return int(math.ceil(won / step) * step + tail)
+    unit = 10_000 if won >= 1e7 else 1_000
+    big = 1_000_000 if won >= 9.5e7 else 100_000 if won >= 9.5e6 else 10_000   # 1억·1천만 바로 아래도 넘기게
+    base = math.ceil(won / unit) * unit
+    if base % big and big - base % big <= big * 0.05: base = math.ceil(base / big) * big
+    tail = unit // 10 + zlib.crc32(f'{key}|{q}'.encode()) % (unit - unit // 10)
+    return int(base + tail)
 
 
 # 2026-11-30 사용자 결정: 예측이 날마다 조금(±0.1%) 흔들려도 100만원 올림 경계를 넘으면 추천가가 100만원 뛰는 노이즈
-# (삼부 823,048,798 → 824,048,798, 실제 예측 변화 +35만원) → 이전 추천가의 오늘 낙찰확률이 목표(45·50·55%) ±1%p 안이면 그대로 유지.
+# (삼부 823,048,798 → 824,048,798, 실제 예측 변화 +35만원) → 위처럼 1만원 단위(선형) + 이전 추천가의 오늘 낙찰확률이 목표(45·50·55%) ±1%p 안이면 그대로 유지.
 REC_HOLD_PP = 1.0
 REC_HOLD_PATH = os.path.join(HERE, 'predictions', 'rec_hold.json')
 _HOLD = None
