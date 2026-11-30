@@ -195,12 +195,24 @@ REC_Q = (45, 50, 55)
 
 def _rec_one(won, key, q):
     import math, zlib
-    unit = 10_000 if won >= 1e7 else 1_000
-    big = 1_000_000 if won >= 9.5e7 else 100_000 if won >= 9.5e6 else 10_000   # 1억·1천만 바로 아래도 넘기게
-    base = math.ceil(won / unit) * unit
-    if base % big and big - base % big <= big * 0.05: base = math.ceil(base / big) * big
-    tail = unit // 10 + zlib.crc32(f'{key}|{q}'.encode()) % (unit - unit // 10)
-    return int(base + tail)
+    step = 1_000_000 if won >= 1e8 else 100_000 if won >= 1e7 else 10_000
+    tail = step // 100 + zlib.crc32(f'{key}|{q}'.encode()) % (step // 10 - step // 100)
+    return int(math.ceil(won / step) * step + tail)
+
+
+# 2026-11-30 사용자 결정: 예측이 날마다 조금(±0.1%) 흔들려도 100만원 올림 경계를 넘으면 추천가가 100만원 뛰는 노이즈
+# (삼부 823,048,798 → 824,048,798, 실제 예측 변화 +35만원) → 이전 추천가의 오늘 낙찰확률이 목표(45·50·55%) ±1%p 안이면 그대로 유지.
+REC_HOLD_PP = 1.0
+REC_HOLD_PATH = os.path.join(HERE, 'predictions', 'rec_hold.json')
+_HOLD = None
+
+
+def _hold():
+    global _HOLD
+    if _HOLD is None:
+        try: _HOLD = dict(old=json.load(open(REC_HOLD_PATH, encoding='utf-8')), new={})
+        except Exception: _HOLD = dict(old={}, new={})
+    return _HOLD
 
 
 def _prob_at(prices, won):
@@ -214,22 +226,35 @@ def _prob_at(prices, won):
     return min(qb + (qb - qa) * (won - b) / (b - a), qb + 5)
 
 
-def rec_bids(prices_manwon, key):
-    """{'40%': 만원, ...} → {q: (원, 확률% 또는 None)}"""
+def rec_bids(prices_manwon, key, bd=None):
+    """{'40%': 만원, ...} → {q: (원, 확률% 또는 None)}. bd(매각기일)를 주면 이전 추천가 유지(REC_HOLD_PP) 적용."""
     pr = {k: v * 1e4 for k, v in (prices_manwon or {}).items() if v}
     out = {}
+    hk = f'{key}|{bd}' if bd else None
+    old = (_hold()['old'].get(hk) or {}) if hk else {}
     for q in REC_Q:
         if f'{q}%' not in pr: continue
-        w = _rec_one(pr[f'{q}%'], key, q); out[q] = (w, _prob_at(pr, w))
+        w = _rec_one(pr[f'{q}%'], key, q); p = _prob_at(pr, w)
+        o = old.get(str(q))
+        if o and o != w:
+            po = _prob_at(pr, o)
+            if po is not None and abs(po - q) <= REC_HOLD_PP: w, p = o, po
+        out[q] = (w, p)
+    if hk and out: _hold()['new'][hk] = {str(q): w for q, (w, _) in out.items()}
     return out
+
+
+def save_rec_hold():
+    h = _hold()
+    if h['new']: json.dump(dict(sorted(h['new'].items())), open(REC_HOLD_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 
 FAIL_HI = 50   # 2026-11-26 사용자 요청: 이번 회차 유찰 확률 50%↑이면 추천 칸에 유찰 예상 표시 (처음 70% → 같은 날 50%로)
 
 
-def rec_row(prices_manwon, key, ncol, sise_won=None, fail_pct=None):
+def rec_row(prices_manwon, key, ncol, sise_won=None, fail_pct=None, bd=None):
     """표 맨 아래 병합 행: 🏷 추천(1원 단위) | 기본 50% 금액 · 확률 · 시세 대비 / 보수 45% · 적극 55%."""
-    r = rec_bids(prices_manwon, key)
+    r = rec_bids(prices_manwon, key, bd)
     if 50 not in r: return ''
     warn = (f'<div class="failx">⚠ 유찰 예상 · 이번 회차 유찰 확률 {fail_pct}% — 다음 회차까지 기다려 보는 것도 방법</div>'
             if fail_pct is not None and fail_pct >= FAIL_HI else '')
@@ -309,7 +334,7 @@ def bidder_table(v, seoul):
     bs = base_sise(v)
     f = v.get('fail') or {}
     t.append(rec_row(v.get('bid_by_prob_manwon'), v.get('key', ''), len(probs), bs * 1e8 if bs else None,
-                     None if f.get('error') else f.get('prob_pct')))   # 2026-11-25 / 유찰 예상 2026-11-26
+                     None if f.get('error') else f.get('prob_pct'), bd=v.get('bidding_date')))   # 2026-11-25 / 유찰 예상 2026-11-26 / 유지 2026-11-30
     t.append('</table>')
     note = '단위 억 · 아래 % = 모델 시세' + (f' {base_sise(v):.2f}억' if base_sise(v) else '') + ' 대비 · ' + (
         f'▶ 예상 인원(약 {n}명) 50% = 추천가, 다른 줄은 인원 차이만큼 이동' if anch else '종합 = 인원 가정 없는 전체 예측(성적표 기준)') + (f' · ※ ▶는 예상 인원(약 {n}명)이 속한 구간' if ex else '') + (' · ▷는 예상 범위가 걸친 구간' if ex and nr else '') + ' · 모델 오차 약 ±6% · 확률 ±5%p'
@@ -1022,7 +1047,7 @@ def other_card(v):
         # 2026-11-25: 낙찰확률별 입찰가를 표로 + 맨 아래 1원 단위 추천 병합 행 (아파트 카드와 같은 모양)
         tb = ('<table><tr><th></th>' + ''.join(f'<th>{k}</th>' for k in bp) + '</tr><tr><td class="lab">입찰가</td>'
               + ''.join(f'<td class="{"hi" if k == "50%" else ""}">{mw(bp[k])}<br><span class="sub">+{(bp[k] / 1e4 / low - 1) * 100:.0f}%</span></td>' for k in bp)
-              + '</tr>' + rec_row(bp, v['key'], len(bp), fail_pct=pr.get('fail_pct')) + '</table><span class="g s">아래 % = 최저가 대비</span><br>') if bp else ''
+              + '</tr>' + rec_row(bp, v['key'], len(bp), fail_pct=pr.get('fail_pct'), bd=v.get('bidding_date')) + '</table><span class="g s">아래 % = 최저가 대비</span><br>') if bp else ''
         L.append(f'<div class="sec">🎯 예상 낙찰가(50%) <b>{mw(pr["p50_manwon"])}</b> <span class="g">(최저 대비 +{(p50 / low - 1) * 100:.0f}%'
                  + (f' · 감정 {p50 / appr * 100:.0f}%' if appr else '') + ')</span>' + tb
                  + (('<span class="s g">입찰가별 낙찰확률: ' + ' · '.join(f'{mw(g["bid_manwon"])} {g["prob"]}%' for g in pr['prob_by_bid']) + '</span><br>') if pr.get('prob_by_bid') else '')
@@ -1205,3 +1230,4 @@ if __name__ == '__main__':
     src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'predictions', 'latest.json')
     dst = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'page', 'index.html')
     build(src, dst)
+    if len(sys.argv) <= 2: save_rec_hold()   # 실제 페이지를 만들 때만 추천가 유지 기록 (미리보기 실행은 기록 안 함)
