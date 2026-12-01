@@ -1,0 +1,153 @@
+{
+ "date": "12월 2일 (수)",
+ "tmin": "1",
+ "tmax": "12",
+ "sky": "🌦 이슬비",
+ "sub": "일교차 11°",
+ "rain_title": "☔ 오늘 비 — 약한 비",
+ "rain": [
+  [
+   "시작",
+   "밤 22시"
+  ],
+  [
+   "그침",
+   "밤 23시쯤"
+  ],
+  [
+   "예상 강수량",
+   "약 0.2mm (강동구)"
+  ],
+  [
+   "예상 수준",
+   "약한 비 → 우산 챙기기"
+  ]
+ ],
+ "level": "약한 비",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 1,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 3,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 9,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 12,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 9,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": 8,
+   "icon": "⛅",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 1°, 낮 12°.</b> 일교차 11° — <b>벗기 쉬운 겉옷</b>으로 레이어드하세요. 밤부터 비 — <b>우산</b> 챙기세요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "카키 필드재킷",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "헤비 크루넥 티 · 오프화이트",
+     "color": "#F1EFE8",
+     "role": "top"
+    },
+    {
+     "name": "필드 재킷 · 카키",
+     "color": "#7B7553",
+     "role": "outer"
+    },
+    {
+     "name": "스트레이트 데님 · 인디고",
+     "color": "#34425E",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "재킷은 허리 스트링 살짝 조여서. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "khaki field jacket off white t-shirt indigo jeans men fall outfit smart casual"
+  },
+  {
+   "title": "차콜 가디건 레이어드",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 티 · 화이트",
+     "color": "#ECEBE6",
+     "role": "top"
+    },
+    {
+     "name": "니트 가디건 · 차콜",
+     "color": "#45474B",
+     "role": "outer"
+    },
+    {
+     "name": "와이드 슬랙스 · 블랙",
+     "color": "#242424",
+     "role": "bottom"
+    },
+    {
+     "name": "로퍼 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "가디건 단추 모두 풀고 티가 보이게. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "charcoal cardigan white t-shirt black trousers men fall outfit clean"
+  },
+  {
+   "title": "스웻 후드 + 코치재킷",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "후드 스웻셔츠 · 그레이",
+     "color": "#A9A9A6",
+     "role": "top"
+    },
+    {
+     "name": "코치 재킷 · 네이비",
+     "color": "#2B3247",
+     "role": "outer"
+    },
+    {
+     "name": "스트레이트 데님 · 블랙",
+     "color": "#2F3134",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "후드는 재킷 밖으로 깔끔하게 꺼내기. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "navy coach jacket grey hoodie black jeans men fall outfit minimal"
+  }
+ ]
+}
