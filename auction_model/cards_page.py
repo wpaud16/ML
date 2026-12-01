@@ -593,8 +593,12 @@ def cfg_gus():
         rc = json.load(open(os.path.join(HERE, 'search_regions.json'), encoding='utf-8'))
     except Exception:
         return []
-    gs = [sgg for sd, sgg in rc.get('apt') or []] + [g for k in ('ot', 'shop', 'bldg') for g in rc.get(k) or []]
-    return list(dict.fromkeys(gs))
+    # 2026-12-01: 종류별 (캘린더 조건을 종류마다 따로) — 상가·건물·오피스텔은 설정이 없으면 서울 전체
+    import search_cfg
+    out = {'apt': [sgg for sd, sgg in rc.get('apt') or []]}
+    for k, cat in (('ot', '오피스텔'), ('shop', '상가'), ('bldg', '건물')):
+        out[k] = search_cfg.gus(cat, rc)
+    return out
 
 
 def unit_text(v):
@@ -944,6 +948,9 @@ table.sc .won{white-space:nowrap;overflow-wrap:normal;font-size:10.5px;letter-sp
 .fchips button{border:1px dashed var(--bd);background:var(--bg);color:var(--fg);border-radius:14px;padding:3px 10px;font-size:13px;cursor:pointer}
 .fchips button.on{border-style:solid;border-color:#1a73e8;color:#1a73e8;font-weight:bold}
 .fchips button i{font-style:normal;opacity:.6;font-size:11px;margin-left:3px}
+.fchips button.ftab{border-style:solid;opacity:.75} .fchips button.ftab.vis{opacity:1;color:#1a73e8}
+.fchips button.ftab.on{background:#1a73e8;border-color:#1a73e8;color:#fff;opacity:1;font-weight:bold}
+.fon{display:block;font-size:13px;margin:8px 0 2px;font-weight:bold} #fbody.off{opacity:.4;pointer-events:none}
 .fact{display:flex;gap:8px;margin-top:10px} #fok{border-color:#1a73e8;background:#1a73e8;color:#fff}
 .fempty{color:var(--mut);padding:10px 0}
 .cal{margin:4px 0 16px}
@@ -1017,31 +1024,49 @@ window.addEventListener('hashchange',function(){go(location.hash.slice(1),true);
 var CATS=[['apt','🏢 아파트'],['ot','🏬 오피스텔'],['shop','🏪 상가'],['bldg','🏙 건물']];
 var TD=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
 function p2(n){return ('0'+n).slice(-2);}
-var F={cats:['apt','ot'],gus:[]};try{var s=JSON.parse(load('myf')||'null');if(s&&s.cats)F=s;}catch(e){}
-/* 2026-11-30 사용자 요청: 최저가(억)·전용면적(㎡) 범위 필터 — 빈 칸 = 제한 없음 */
-['lo','hi','amin','amax'].forEach(function(k){if(F[k]==null)F[k]='';});
-var SRC=[],gcnt={},GUS=[],tmp=null;
+/* 2026-12-01 사용자 요청: 조건을 종류(아파트·오피스텔·상가·건물)별로 따로 — F.c[종류] = {on, gus, lo, hi, amin, amax}
+   (2026-11-30: 최저가(억)·전용면적(㎡) 범위, 빈 칸 = 제한 없음). 예전 저장 형식({cats, gus, lo, …})은 종류마다 같은 값으로 옮김 */
+function blank(on){return {on:on,gus:[],lo:'',hi:'',amin:'',amax:''};}
+function cp(o){return {on:!!o.on,gus:(o.gus||[]).slice(),lo:o.lo==null?'':o.lo,hi:o.hi==null?'':o.hi,amin:o.amin==null?'':o.amin,amax:o.amax==null?'':o.amax};}
+var F={v:2,c:{}};CATS.forEach(function(c){F.c[c[0]]=blank(c[0]=='apt'||c[0]=='ot');});
+try{var s=JSON.parse(load('myf')||'null');
+ if(s&&s.v==2&&s.c)CATS.forEach(function(c){if(s.c[c[0]])F.c[c[0]]=cp(s.c[c[0]]);});
+ else if(s&&s.cats)CATS.forEach(function(c){var k=c[0];F.c[k]=cp({on:!s.cats.length||s.cats.indexOf(k)>=0,gus:s.gus,lo:s.lo,hi:s.hi,amin:s.amin,amax:s.amax});});}catch(e){}
+var SRC=[],GC={},tmp=null,ACT='apt';
+function gusOf(k){return Object.keys(GC[k]||{}).sort();}
 function scan(){SRC=[];CATS.forEach(function(c){$$('#'+c[0]+'-soon .card,#'+c[0]+'-later .card,#past-'+c[0]+' .card,#'+c[0]+'-nt .card,#'+c[0]+'-um .card').forEach(function(e){SRC.push({c:c[0],lab:c[1],e:e,d:e.getAttribute('data-d')||'',g:e.getAttribute('data-gu')||'',nt:!!e.closest('#'+c[0]+'-nt'),um:!!e.closest('#'+c[0]+'-um'),
  lw:parseFloat(e.getAttribute('data-low')),ar:parseFloat(e.getAttribute('data-area'))});});});   /* 2026-11-24: 실거래 없음(참고)도, 2026-11-30: 예측 없음(단지 못 찾음)도 캘린더에 */
-gcnt={};SRC.forEach(function(x){if(x.g&&x.d>=TD)gcnt[x.g]=(gcnt[x.g]||0)+1;});F.gus.forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});
-(window.CFG_GUS||[]).forEach(function(g){if(!(g in gcnt))gcnt[g]=0;});   /* 2026-11-30: 검색 설정 지역은 물건이 없어도 목록에 */GUS=Object.keys(gcnt).sort();}
+GC={};CATS.forEach(function(c){GC[c[0]]={};});SRC.forEach(function(x){if(x.g&&x.d>=TD)GC[x.c][x.g]=(GC[x.c][x.g]||0)+1;});
+ var CG=window.CFG_GUS||{};   /* 2026-11-30: 검색 설정 지역은 물건이 없어도 목록에 (2026-12-01: 종류별) */
+ CATS.forEach(function(c){var k=c[0];(CG[k]||[]).concat(F.c[k].gus).forEach(function(g){if(!(g in GC[k]))GC[k][g]=0;});});}
 scan();
 function isGG(g){return g.indexOf('시')>=0||g.indexOf('군')==g.length-1;}   /* 경기 = '성남시 수정구'·'과천시' 등, 서울 = '강남구' */
 function chip(box,val,lab,n,sel){var b=D.createElement('button');b.type='button';b.innerHTML=lab+(n!=null?'<i>'+n+'</i>':'');b.setAttribute('data-v',val);
  b.classList.toggle('on',sel.indexOf(val)>=0);b.onclick=function(){var i=sel.indexOf(val);if(i>=0)sel.splice(i,1);else sel.push(val);b.classList.toggle('on',i<0);};box.appendChild(b);}
-function grp(box,lab,gs){if(!gs.length)return;var h=D.createElement('div');h.className='fsub';h.innerHTML='<b>'+lab+'</b> ';
+function grp(box,lab,gs,sel,cnt){if(!gs.length)return;var h=D.createElement('div');h.className='fsub';h.innerHTML='<b>'+lab+'</b> ';
  var all=D.createElement('a');all.href='#';all.textContent='전체 선택/해제';h.appendChild(all);box.appendChild(h);
- var w=D.createElement('div');w.className='fchips';box.appendChild(w);gs.forEach(function(g){chip(w,g,g,gcnt[g],tmp.gus);});
- all.onclick=function(e){e.preventDefault();var on=gs.every(function(g){return tmp.gus.indexOf(g)>=0;});
-  gs.forEach(function(g){var i=tmp.gus.indexOf(g);if(on&&i>=0)tmp.gus.splice(i,1);if(!on&&i<0)tmp.gus.push(g);});
+ var w=D.createElement('div');w.className='fchips';box.appendChild(w);gs.forEach(function(g){chip(w,g,g,cnt[g],sel);});
+ all.onclick=function(e){e.preventDefault();var on=gs.every(function(g){return sel.indexOf(g)>=0;});
+  gs.forEach(function(g){var i=sel.indexOf(g);if(on&&i>=0)sel.splice(i,1);if(!on&&i<0)sel.push(g);});
   w.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',!on);});};}
-function openP(){tmp={cats:F.cats.slice(),gus:F.gus.slice()};var a=D.getElementById('fcat'),b=D.getElementById('fgu');a.innerHTML='';b.innerHTML='';
- CATS.forEach(function(c){chip(a,c[0],c[1],SRC.filter(function(x){return x.c==c[0]&&x.d>=TD;}).length,tmp.cats);});
- grp(b,'서울',GUS.filter(function(g){return !isGG(g);}));grp(b,'경기',GUS.filter(isGG));
- ['lo','hi'].forEach(function(k){var v=F[k];D.getElementById('f'+k+'_e').value=v===''?'':Math.floor(+v+1e-9);
+/* 2026-12-01: 종류 칸을 누르면 그 종류의 조건(보기 여부·지역·최저가·면적)을 따로 고침 — 다른 종류로 넘어갈 때 입력값은 그 종류에 저장 */
+function stash(){if(!tmp)return;var o=tmp[ACT];o.lo=eokOf('lo');o.hi=eokOf('hi');
+ ['amin','amax'].forEach(function(k){var v=D.getElementById('f'+k).value.trim();o[k]=(v===''||isNaN(+v))?'':String(+v);});}
+function tabs(){var a=D.getElementById('fcat');a.innerHTML='';
+ CATS.forEach(function(c){var k=c[0],n=SRC.filter(function(x){return x.c==k&&x.d>=TD;}).length,b=D.createElement('button');b.type='button';
+  b.className='ftab'+(k==ACT?' on':'')+(tmp[k].on?' vis':'');b.innerHTML=(tmp[k].on?'✓ ':'')+c[1]+'<i>'+n+'</i>';
+  b.onclick=function(){stash();ACT=k;paint();};a.appendChild(b);});}
+function paint(){tabs();var o=tmp[ACT],lab=CATS.filter(function(c){return c[0]==ACT;})[0][1];
+ D.getElementById('fon').checked=o.on;D.getElementById('fonl').textContent=lab+' 캘린더에 보기';
+ var b=D.getElementById('fgu');b.innerHTML='';var gs=gusOf(ACT);
+ grp(b,'서울',gs.filter(function(g){return !isGG(g);}),o.gus,GC[ACT]);grp(b,'경기',gs.filter(isGG),o.gus,GC[ACT]);
+ ['lo','hi'].forEach(function(k){var v=o[k];D.getElementById('f'+k+'_e').value=v===''?'':Math.floor(+v+1e-9);
   var cc=v===''?0:Math.round((+v-Math.floor(+v+1e-9))*10);D.getElementById('f'+k+'_c').value=cc?cc:'';});
- ['amin','amax'].forEach(function(k){D.getElementById('f'+k).value=F[k];});
- D.getElementById('fpanel').hidden=false;setH();}
+ ['amin','amax'].forEach(function(k){D.getElementById('f'+k).value=o[k];});
+ D.getElementById('fbody').classList.toggle('off',!o.on);setH();}
+function openP(){tmp={};CATS.forEach(function(c){tmp[c[0]]=cp(F.c[c[0]]);});
+ if(!tmp[ACT].on){var f=CATS.filter(function(c){return tmp[c[0]].on;})[0];if(f)ACT=f[0];}
+ D.getElementById('fpanel').hidden=false;paint();}
 /* 2026-11-30 사용자 요청: 금액은 'N억 M천' 으로 입력 → 억 단위 소수(3억 4천 = 3.4) */
 function eokOf(k){var e=D.getElementById('f'+k+'_e').value.trim(),c=D.getElementById('f'+k+'_c').value.trim();if(e===''&&(c===''||+c===0))return '';
  var v=(+e||0)+Math.min(9,Math.max(0,+c||0))/10;return String(Math.round(v*10)/10);}
@@ -1098,26 +1123,25 @@ function openDay(){var o=D.createElement('div');o.className='cal-open';var xs=BY
  if(!xs.length){var p=D.createElement('div');p.className='fempty';p.textContent='이 날은 조건에 맞는 경매가 없어요';o.appendChild(p);}
  xs.forEach(function(x){var r=D.createElement('div');r.className='cal-sum';r.innerHTML=sumOf(x);var k=x.e.cloneNode(true);k.removeAttribute('id');k.hidden=true;
   r.onclick=function(){k.hidden=!k.hidden;r.classList.toggle('on',!k.hidden);setH();};o.appendChild(r);o.appendChild(k);});return o;}
-function build(){var xs=SRC.filter(function(x){return (!F.cats.length||F.cats.indexOf(x.c)>=0)&&(!F.gus.length||F.gus.indexOf(x.g)>=0)
-  &&inR(x.lw,F.lo,F.hi)&&inR(x.ar,F.amin,F.amax);});
+function pass(x){var o=F.c[x.c];return !!o&&o.on&&(!o.gus.length||o.gus.indexOf(x.g)>=0)&&inR(x.lw,o.lo,o.hi)&&inR(x.ar,o.amin,o.amax);}
+function condTxt(o){var gs=o.gus.length?(o.gus.length>2?o.gus.slice(0,2).join('·')+' 외 '+(o.gus.length-2):o.gus.join('·')):'';
+ return [gs,(o.lo!==''||o.hi!=='')?eokTxt(o.lo)+'~'+eokTxt(o.hi):'',rngTxt(o.amin,o.amax,'㎡')].filter(Boolean).join(' · ');}
+function build(){var xs=SRC.filter(pass);
  xs.sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:0;});BY={};xs.forEach(function(x){if(x.d)(BY[x.d]=BY[x.d]||[]).push(x);});
  if(!SEL||!BY[SEL]){var up=Object.keys(BY).filter(function(d){return d>=TD;}).sort();SEL=BY[TD]?TD:(up[0]||TD);}
  YM=[+SEL.slice(0,4),+SEL.slice(5,7)-1];cal();
  xs=xs.filter(function(x){return x.d>=TD;});
- var nm=CATS.filter(function(c){return F.cats.indexOf(c[0])>=0;}).map(function(c){return c[1].split(' ')[1];});
- var gs=F.gus.length?(F.gus.length>3?F.gus.slice(0,3).join('·')+' 외 '+(F.gus.length-3)+'곳':F.gus.join('·')):'모든 지역';
- var rr=[(F.lo!==''||F.hi!=='')?eokTxt(F.lo)+'~'+eokTxt(F.hi):'',rngTxt(F.amin,F.amax,'㎡')].filter(Boolean);
- D.getElementById('fsum').textContent=(nm.length?nm.join('·'):'모든 종류')+' · '+gs+(rr.length?' · 최저가·면적 '+rr.join(' · '):'')+' · 다가오는 '+xs.length+'건';
+ var on=CATS.filter(function(c){return F.c[c[0]].on;}).map(function(c){var t=condTxt(F.c[c[0]]);return c[1].split(' ')[1]+(t?'('+t+')':'');});
+ D.getElementById('fsum').textContent=(on.length?on.join(' · '):'고른 종류 없음')+' · 다가오는 '+xs.length+'건';
  var tb=D.querySelector('.tab[data-main="my"]');if(tb){var b=tb.querySelector('b');if(!b){b=D.createElement('b');tb.appendChild(D.createTextNode(' '));tb.appendChild(b);}b.textContent=xs.length;}
  save('myf',JSON.stringify(F));setH();}
 D.getElementById('fbtn').onclick=function(){var p=D.getElementById('fpanel');if(!p.hidden){p.hidden=true;setH();}else openP();};
 D.getElementById('fcancel').onclick=function(){D.getElementById('fpanel').hidden=true;setH();};
-D.getElementById('fok').onclick=function(){F.cats=tmp.cats;F.gus=tmp.gus;
- F.lo=eokOf('lo');F.hi=eokOf('hi');
- ['amin','amax'].forEach(function(k){var v=D.getElementById('f'+k).value.trim();F[k]=(v===''||isNaN(+v))?'':String(+v);});
+D.getElementById('fok').onclick=function(){stash();F.c=tmp;tmp=null;
  D.getElementById('fpanel').hidden=true;build();window.scrollTo(0,0);};
+D.getElementById('fon').onchange=function(){tmp[ACT].on=this.checked;tabs();D.getElementById('fbody').classList.toggle('off',!this.checked);};
 D.getElementById('rclr').onclick=function(e){e.preventDefault();['lo_e','lo_c','hi_e','hi_c','amin','amax'].forEach(function(k){D.getElementById('f'+k).value='';});};
-D.getElementById('gclr').onclick=function(e){e.preventDefault();tmp.gus.length=0;$$('#fgu button').forEach(function(b){b.classList.remove('on');});};build();
+D.getElementById('gclr').onclick=function(e){e.preventDefault();tmp[ACT].gus.length=0;$$('#fgu button').forEach(function(b){b.classList.remove('on');});};build();
 /* 2026-11-22: 첫 화면은 항상 캘린더 (주소에 #이 있으면 그 칸) */
 /* 2026-11-30 사용자 요청(속도): 상가·건물(그 이후)·기일 지남 칸은 parts/*.html 로 떼어 첫 화면 뒤에 불러옴 */
 var LZP=null;
@@ -1348,7 +1372,8 @@ def build(src, dst):
     nav.insert(0, ('my', '📅 캘린더', None))
     parts.insert(0, '<h2 class="mainh" id="my" data-main="my">📅 캘린더</h2><section class="pane" id="my-list" data-main="my">'
                     '<div class="fbar"><span id="fsum" class="s"></span><button type="button" id="fbtn">⚙️ 조건 바꾸기</button></div>'
-                    '<div id="fpanel" hidden><div class="fl">종류 <span class="g">(안 고르면 전체)</span></div><div class="fchips" id="fcat"></div>'
+                    '<div id="fpanel" hidden><div class="fl">종류별 조건 <span class="g">(종류를 누르면 그 종류만 따로 설정 · ✓ = 캘린더에 보임)</span></div><div class="fchips" id="fcat"></div>'
+                    '<label class="fon"><input type="checkbox" id="fon"> <span id="fonl"></span></label><div id="fbody">'
                     '<div class="fl">지역 <span class="g">(안 고르면 전체)</span> <a href="#" id="gclr">모두 해제</a></div><div id="fgu"></div>'
                     '<div class="fl">최저입찰가 · 전용면적 <span class="g">(빈 칸 = 제한 없음)</span> <a href="#" id="rclr">지우기</a></div>'
                     '<div class="frng">최저가 <input id="flo_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="0">억 '
@@ -1356,7 +1381,7 @@ def build(src, dst):
                     '<input id="fhi_e" class="eo" type="number" inputmode="numeric" step="1" min="0" placeholder="-">억 '
                     '<input id="fhi_c" class="ch" type="number" inputmode="numeric" step="1" min="0" max="9" placeholder="0">천</div>'
                     '<div class="frng">전용 <input id="famin" type="number" inputmode="decimal" step="1" min="0" placeholder="하한"> ~ '
-                    '<input id="famax" type="number" inputmode="decimal" step="1" min="0" placeholder="상한"> ㎡</div>'
+                    '<input id="famax" type="number" inputmode="decimal" step="1" min="0" placeholder="상한"> ㎡</div></div>'
                     '<div class="fact"><button type="button" id="fok">적용</button><button type="button" id="fcancel">닫기</button></div></div>'
                     '<div class="cal" id="cal"></div></section>')
     res = results_14d(today, RS, tracked)
