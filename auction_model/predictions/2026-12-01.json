@@ -16174,7 +16174,17 @@
     ]
    },
    "payback": null,
-   "kb": null
+   "kb": {
+    "kb_id": 31988,
+    "kb_name": "다성이즈빌(388-7)",
+    "kb_area": 17.91,
+    "manwon": 16000,
+    "eok": 1.6,
+    "low": 15000,
+    "high": 17000,
+    "date": "2026-11-27",
+    "basis": "현재"
+   }
   },
   "2024타경61978[1]": {
    "key": "2024타경61978[1]",
@@ -40628,18 +40638,14 @@
    },
    "m_sise": {
     "mkt": 4.983,
-    "trade_w": 4.983,
-    "n12": 472,
-    "neff": 80.3,
-    "w": 1.0,
-    "no_trade": false,
+    "trade_w": 4.626,
     "n12": 46,
+    "neff": 14.89,
     "w": 0.485,
+    "no_trade": false,
     "floor_bin": "중층",
     "fprem": 1.0,
     "richgo_floor": 4.998,
-    "trade_w": 4.626,
-    "neff": 14.89,
     "disp": 0.123,
     "last_trade": {
      "date": "2026-11-24",
