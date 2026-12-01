@@ -223,6 +223,17 @@ def s_hist():
             log(f'상가·건물 모델 재학습 실패(무시): {e}')
 
 
+def s_court():
+    """법원경매정보 물건 목록 (2026-12-01 사용자 요청: 법원 기준) → predictions/court_list.json. 실패해도 예측은 리치고 기준으로 계속."""
+    if ARGS.test:
+        log('테스트 → 법원 목록 생략'); return
+    try:
+        run([sys.executable, 'court_list.py', '--budget-min', os.environ.get('COURT_LIST_BUDGET_MIN', '35')],
+            cwd=os.path.join(REPO, 'auction_model'), timeout=45 * 60)
+    except Exception as e:
+        log(f'법원 목록 수집 실패(리치고 기준으로 계속): {e}')
+
+
 def pred_day():
     # auction_predict.yml 과 같은 규칙: 18시 이후는 다음 날
     return (dt.datetime.now(KST) + dt.timedelta(hours=6)).date().isoformat()
@@ -362,7 +373,7 @@ def s_events_now():
 
 
 JOBS = {
-    'night': [('events', s_events_bg), ('prize', s_prize_bg), ('collect', s_collect), ('predict', s_predict), ('views', s_views), ('halls', s_halls), ('results', s_results), ('page', s_page), ('push', s_push_auction), ('hist', s_hist)],
+    'night': [('events', s_events_bg), ('prize', s_prize_bg), ('collect', s_collect), ('court', s_court), ('predict', s_predict), ('views', s_views), ('halls', s_halls), ('results', s_results), ('page', s_page), ('push', s_push_auction), ('hist', s_hist)],
     'outfit': [('outfit', s_outfit)],
     'brief': [('brief', s_brief)],
 }

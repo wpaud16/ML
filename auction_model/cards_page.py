@@ -470,10 +470,26 @@ def hall_lines(key, bd):
     return out
 
 
-def hall_compact(key, bd):
-    """압축 카드용 (2026-11-25): ([시간, 담당계, 법정, ☎전화], [정정·변경 공고 경고 줄]). 기일이 다르면 ([], [])."""
+def basis_tag(v):
+    """' · ⚖ 법원 기준' (기일·최저가·유찰·용도를 법원경매정보 목록 값으로 맞춤) / ' · 법원 공고 전' (2주 밖, 리치고 값) — 2026-12-01."""
+    if v.get('basis') == '법원': return ' · <span style="color:#3FB950">⚖ 법원 기준</span>'
+    bd = v.get('bidding_date') or ''
+    lim = (datetime.now(KST) + timedelta(days=13)).strftime('%Y-%m-%d')
+    return ' · <span class="g">법원 공고 전</span>' if bd > lim else ''
+
+
+def hall_compact(key, bd, v=None):
+    """압축 카드용 (2026-11-25): ([시간, 담당계, 법정, ☎전화], [정정·변경 공고 경고 줄]). 기일이 다르면 ([], []).
+    2026-12-01: 매각공고 수집(halls)이 없으면 법원 물건 목록(court_list) 값으로."""
     h = HALLS.get(key)
-    if not h or h.get('date') != bd: return [], []
+    if not h or h.get('date') != bd:
+        c = (v or {}).get('court_list') or {}
+        if (v or {}).get('basis') == '법원' and c.get('dept'):
+            t = c.get('time') or ''
+            t = f'{t[:2]}:{t[2:4]}' if re.fullmatch(r'\d{4}', t) else t
+            tel = re.sub(r'\(.*?\)', '', c.get('tel') or '').strip()
+            return [t, c.get('dept') or '', c.get('place') or '', f'☎ {tel}' if tel else ''], []
+        return [], []
     tel = re.sub(r'\(구내.*?\)', '', h.get('tel') or '').strip()
     notes = [f'<span class="warn">📢 법원 {E(n.get("kind") or "")} 공고: {E(n.get("text") or "")}</span>' for n in h.get('notes') or []]
     return [h.get('time') or '', h.get('jdbn') or '', h.get('place') or '', f'☎ {tel}' if tel else ''], notes
@@ -621,7 +637,8 @@ def card(v, today, cid=None, res=None):
     L = [f'<div class="t">{new}{E(v.get("danji_name") or "")}{hh} · 전용 {v.get("area")}㎡ · 🛡 {grade}</div>',
          f'<div class="g s">{E(gu)} · {E(case)} · {E(v.get("court") or "")}' + (f' · {E(ut)}' if ut else '') + '</div>']
     bd = v.get('bidding_date') or ''
-    hl, hn = hall_compact(key, bd)
+    hl, hn = hall_compact(key, bd, v)
+    L[-1] = L[-1][:-len('</div>')] + basis_tag(v) + '</div>'
     L.append(kv('📅', (f'<b>{md(bd)}{(" " + E(hl[0])) if hl and hl[0] else ""}</b> · <span class="dday" data-d="{bd}"></span>' if bd else '매각기일 미정')
                 + (' · ' + ' · '.join(E(x) for x in hl[1:] if x) if hl and any(hl[1:]) else '')))
     L += hn
@@ -1145,8 +1162,8 @@ def other_card(v):
     appr, low = (v.get('appr_manwon') or 0) / 1e4, (v.get('low_manwon') or 0) / 1e4
     head = ' · '.join(x for x in [f"{v['area']:.1f}㎡" if v.get('area') else '', (v.get('region') or '').replace('서울 ', ''), v['key'].replace('[1]', '')] if x)
     pr = v.get('pred') or {}
-    hl, hn = hall_compact(v['key'], bd)   # 2026-11-25 압축: 📅 일정·법정 / 💰 감정·최저·보증금·유찰
-    L = [f'<div class="t">{E(addr)} <span class="hh">{E(head)}</span></div>',
+    hl, hn = hall_compact(v['key'], bd, v)   # 2026-11-25 압축: 📅 일정·법정 / 💰 감정·최저·보증금·유찰
+    L = [f'<div class="t">{E(addr)} <span class="hh">{E(head)}</span></div>' + (f'<div class="g s">{basis_tag(v).lstrip(" ·")}</div>' if basis_tag(v) else ''),
          kv('📅', f'<b>{day_label(bd)}{(" " + E(hl[0])) if hl and hl[0] else ""}</b> <span class="dday" data-d="{E(bd)}"></span>'
             + ''.join(f' · {E(x)}' for x in (hl[1:] if hl else []) if x) + (f' <span class="g s">· {E(v["court"])}</span>' if v.get('court') else '')),
          *hn,
@@ -1360,6 +1377,8 @@ def build(src, dst):
     nav = [navhtml]
     gen = d.get('generated_at', '')[:16].replace('T', ' ')
     foot = ('표시 기준: 권리 위험·주의 물건과 모델 예측이 없는 물건은 숨김 · 1년 실거래 없는 아파트는 \'실거래 없음(참고)\'에 따로<br>'
+            '⚖ 법원 기준 = 매각기일 2주 안 물건은 기일·감정가·최저가·유찰·용도·담당계를 법원경매정보 물건 목록 값으로 맞추고, 법원 매각공고에 없는 물건(변경·연기·취하 등)은 숨김 · '
+            '2주 밖 물건은 법원 공고 전이라 리치고 값 (2026-12-01~)<br>'
             f'검색 지역: {E(region_text())}<br>'
             '🛡 안전 = 법원 매각물건명세서로 인수 금액 0원 확인 · 보통 = 리치고 기준 권리 문제 없음(명세서 미확인) · 주의·위험은 숨김<br>'
             '🎯 모델 시세(아파트) = 리치고 시세와 국토부 실거래(최근 12개월, 최근일수록 가중, 층 보정)를 거래 수·흩어진 정도에 따라 섞은 값 — 입찰가와 % 의 기준<br>'

@@ -62,6 +62,14 @@ jobs:
           python-version: '3.12'
       - name: Install
         run: pip install -q numpy pandas scikit-learn lightgbm   # lightgbm: acc_model.py (2026-11-15)
+      # 2026-12-01 사용자 요청: 법원 기준 + 노트북이 꺼져도 Actions 에서. 실패(해외 IP 차단 등)하면 리치고 기준으로 계속
+      - name: 법원 물건 목록 (법원경매정보)
+        working-directory: auction_model
+        continue-on-error: true
+        timeout-minutes: 45
+        run: |
+          pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
+          python court_list.py --budget-min 35
       - name: Predict
         working-directory: auction_model
         env:

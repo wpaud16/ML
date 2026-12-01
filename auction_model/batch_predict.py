@@ -18,6 +18,7 @@ sys.path.insert(0, HERE)
 import auction_predictor as ap
 import search_cfg   # 종류별 최저가 범위 (2026-11-18)
 import kakao_addr   # 단지 못 찾은 아파트: 이름·역 (2026-11-30)
+import court_sync   # 법원경매정보 목록 기준 (2026-12-01)
 
 KST = timezone(timedelta(hours=9))
 REGIONS = [('서울', '강남구'), ('서울', '서초구'), ('서울', '강동구'), ('서울', '광진구'), ('서울', '송파구'),
@@ -477,7 +478,7 @@ def put_stations(v, sts):
             v[k] = dict(name=sx[0][1], distance_m=sx[0][0], walk_min=int(-(-sx[0][0] * 1.3 // 80)))
 
 
-def officetel_items(items, skipped, failed, cache, now, workers=8):
+def officetel_items(items, skipped, failed, cache, now, workers=8, C=None):
     from concurrent.futures import ThreadPoolExecutor
     import officetel_model as om
     odf = om.load_train(); ocfg = json.load(open(om.CFG))
@@ -511,6 +512,13 @@ def officetel_items(items, skipped, failed, cache, now, workers=8):
                     fails=it.get('numberOfFailures'), bidding_date=(it.get('biddingDate') or '')[:10], area=it.get('buildingTotalArea'))
         if not it.get('appraisedPrice') or not it.get('lowestSellingPrice'):
             return 'skip', dict(base, reason='가격정보없음')
+        how_c, cr = court_sync.check(C, key, '오피스텔', base['region'], base['bidding_date'], it.get('caseSite'))   # 법원 기준 (2026-12-01)
+        if how_c == 'drop':
+            return 'cdrop', dict(base, reason=cr)
+        if how_c == 'court':
+            court_sync.apply_facts(base, cr); ap.OVER[it['id']] = court_sync.over_of(cr)
+            it = dict(it, appraisedPrice=cr['appr'] or it['appraisedPrice'], lowestSellingPrice=cr['low'] or it['lowestSellingPrice'],
+                      numberOfFailures=cr['fails'], biddingDate=cr['date'] or it.get('biddingDate'))
         if not search_cfg.price_ok('오피스텔', it['lowestSellingPrice'], _rc):
             return 'skip', dict(base, reason='최저가 범위 밖')
         try:
@@ -551,12 +559,14 @@ def officetel_items(items, skipped, failed, cache, now, workers=8):
             return 'fail', dict(base, reason=f'예측 실패: {e}')
         except Exception as e:
             return 'fail', dict(base, reason=f'예측 실패: {type(e).__name__}: {e}')
+    n_drop = 0
     with ThreadPoolExecutor(workers) as ex:
         for kind, r in ex.map(work, todo):
             if kind == 'ok': items[r['key']] = r
-            elif kind == 'skip': skipped.append(r)
+            elif kind in ('skip', 'cdrop'): skipped.append(r); n_drop += kind == 'cdrop'
             else: failed.append(r)
     json.dump({k: v for k, v in neg.items() if v >= week_ago}, open(neg_path, 'w'), ensure_ascii=False)
+    return n_drop
 
 
 RECENT_K, RECENT_DAYS, RECENT_CAP = 15, 60, 0.05
@@ -618,6 +628,7 @@ def main():
     cfg['sgg_adj'] = {g: round(float((cfg.get('sgg_adj') or {}).get(g, 0.0) + radj.get(g, 0.0)), 5) for g in set(cfg.get('sgg_adj') or {}) | set(radj)}
     print('최근 성적표 지역 보정:', {g: f'{v * 100:+.1f}%' for g, v in sorted(radj.items(), key=lambda x: -abs(x[1]))[:8]})
     df = ap.load_train()
+    C = court_sync.load(now); n_cdrop = 0   # 법원경매정보 목록 (court_list.py, 2026-12-01)
     items, skipped, failed, errors = {}, [], [], []
     seen = set()
     for sd, sgg in REGIONS:
@@ -635,6 +646,14 @@ def main():
                         appr_manwon=int(it['appraisedPrice'] / 1e4), low_manwon=int(it['lowestSellingPrice'] / 1e4),
                         fails=it.get('numberOfFailures'), bidding_date=(it.get('biddingDate') or '')[:10],
                         area=it.get('buildingTotalArea'))
+            # 2026-12-01 사용자 요청: 법원경매정보 목록 기준 (기일·최저가·감정가·유찰·용도), 법원 공고 없는 물건은 뺌
+            how_c, cr = court_sync.check(C, key, '아파트', base['region'], base['bidding_date'], it.get('caseSite'))
+            if how_c == 'drop':
+                skipped.append(dict(base, reason=cr)); n_cdrop += 1; continue
+            if how_c == 'court':
+                court_sync.apply_facts(base, cr); ap.OVER[it['id']] = court_sync.over_of(cr)
+                it = dict(it, appraisedPrice=cr['appr'] or it['appraisedPrice'], lowestSellingPrice=cr['low'] or it['lowestSellingPrice'],
+                          numberOfFailures=cr['fails'], biddingDate=cr['date'] or it.get('biddingDate'))
             if 'typeDetails' in it and '아파트' not in (it.get('typeDetails') or []) and it.get('itemType') != '아파트':
                 skipped.append(dict(base, reason='아파트 아님')); continue
             if (it.get('buildingTotalArea') or 0) < MIN_AREA:
@@ -705,7 +724,7 @@ def main():
             except Exception as e:
                 failed.append(dict(base, danji_id=dj, reason=f'예측 실패: {type(e).__name__}: {e}'))
     try:
-        officetel_items(items, skipped, failed, cache, now)
+        n_cdrop += officetel_items(items, skipped, failed, cache, now, C=C)
     except Exception as e:
         errors.append(f'오피스텔 단계 실패: {type(e).__name__}: {e}')
     # 임차인 자료(사용자 PC가 법원 매각물건명세서에서 읽어 올림)로 보증금 인수 여부 다시 판정 (2026-11-03)
@@ -744,7 +763,8 @@ def main():
                filters=dict(min_area=None, max_low_manwon=None),
                counts=dict(predicted=len(items), skipped=len(skipped), failed=len(failed),
                            by_category={c: sum(v.get('category') == c for v in items.values()) for c in ('아파트', '오피스텔')}),
-               errors=errors, items=items, failed=failed, skipped=skipped)
+               errors=errors, items=items, failed=failed, skipped=skipped,
+               court_sync=court_sync.summary(C, items, n_cdrop))
     os.makedirs(OUT_DIR, exist_ok=True)
     try:
         out['recent_results'] = update_results(str(day))

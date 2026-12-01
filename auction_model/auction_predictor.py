@@ -265,7 +265,39 @@ def _ot_estimate(d, ot_id, area):
 ACC_S_COLS = ['s_tr12', 's_tr12f', 's_last', 's_last_age_m', 's_tr3', 's_n12', 's_neff', 's_disp', 's_q60']
 
 
+OVER = {}   # 2026-12-01 사용자 요청(법원 기준): {리치고 auction_id: dict(appr, low, fails, date)} — 법원경매정보 값으로 덮어쓰기 (court_sync.py)
+
+
+def apply_over(row, info, over, df):
+    """법원 값(감정가·최저가·유찰·기일)으로 입력 행을 고치고 그에 딸린 비율·시점 변수를 다시 계산."""
+    if not over: return row, info
+    r0 = row.iloc[0]
+    sd, sgg, emd = r0['sd'], r0['sgg'], r0['emd']
+    if over.get('appr'): row['appr'] = float(over['appr'])
+    if over.get('low'): row['low'] = float(over['low'])
+    if over.get('fails') is not None: row['fails'] = int(over['fails'])
+    T0 = row.date.iloc[0]; T = pd.Timestamp(over['date']) if over.get('date') else T0
+    if T != T0:
+        row['date'] = T
+        if pd.notna(r0.get('lag_m', np.nan)): row['lag_m'] = float(r0['lag_m']) + (T - T0).days / 30.4
+        row['heat'] = recent_heat(df, int(r0['seoul']), T)
+        row['rate'] = rate_at(T); row['rate_chg6'] = rate_at(T) - rate_at(T - pd.DateOffset(months=6))
+        row['tohu_r'] = int(bool(r0['tohu_r']) or bool(tohu_at(T, sd, sgg, emd)))
+        row['regulated'] = regulated_at(T, sd, sgg)
+    mkt = float(row.mkt.iloc[0])
+    row['r_appr_mkt'] = row.appr / mkt; row['r_low_mkt'] = row.low / mkt
+    row['loan_ratio'] = loan_ratio(T, sd, sgg, mkt)
+    info.update(appr_eok=round(float(row.appr.iloc[0]) / 1e8, 3), low_eok=round(float(row.low.iloc[0]) / 1e8, 3),
+                fails=int(row.fails.iloc[0]), bidding_date=str(T.date()), appr_vs_sise=round(float(row.r_appr_mkt.iloc[0]), 3), court_basis=True)
+    return row, info
+
+
 def target_row(danji, auction_id, df, kind='danji'):
+    row, info = _target_row(danji, auction_id, df, kind)
+    return apply_over(row, info, OVER.get(auction_id), df)
+
+
+def _target_row(danji, auction_id, df, kind='danji'):
     raw = fetch(f'https://m.richgo.ai/realty/{kind}/' + danji)
     i = raw.find('__NEXT_DATA__'); j = raw.find('>', i); k = raw.find('</script>', j)
     d = json.loads(raw[j + 1:k])['props']['pageProps']['data']
@@ -597,7 +629,7 @@ def nodanji_row(pg, df, area=None):
                 m_sise=dict(mkt=round(mkt / 1e8, 3), trade_w=round(mkt / 1e8, 3), n12=ts['n12'], neff=ts['neff'], w=1.0,
                             no_trade=False, last_trade=ts['last_trade'], note='리치고 단지 없음 → 국토부 실거래만'),
                 no_trade_12m=False)
-    return pd.DataFrame([row]), info
+    return apply_over(pd.DataFrame([row]), info, OVER.get(pg.get('auctionId')), df)
 
 
 def predict_dict(danji, auction_id, df=None, cfg=None, prebuilt=None):

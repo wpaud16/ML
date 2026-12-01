@@ -22,6 +22,7 @@ from batch_predict import get, next_data, auction_detail, sold_already, sold_rec
 from villa_log import GU as SEOUL_GU  # noqa: E402   서울 25개 구 전체 (오피스텔 GUI 지역과 별개)
 import search_cfg  # noqa: E402
 import other_model  # noqa: E402
+import court_sync  # noqa: E402   법원경매정보 목록 기준 (2026-12-01)
 
 KST = timezone(timedelta(hours=9))
 OUT = os.path.join(HERE, 'predictions', 'others.json')
@@ -159,7 +160,8 @@ def main():
     counts = dict(listed=0, wrong_type=0, other_region=0, over_budget=0, no_station=0, far=0, sold=0, rights=0, shown=0)
     # 2026-11-18: 상가·건물 지역·최저가 범위는 search_regions.json (경매 지역 GUI)
     rc = search_cfg.load()
-    cat_gu = {c: set(search_cfg.gus(c, rc)) for c in ENABLED}
+    C = court_sync.load(now)   # 법원경매정보 목록 (court_list.py, 2026-12-01)
+    cat_gu ={c: set(search_cfg.gus(c, rc)) for c in ENABLED}
     all_gu = [g for g in SEOUL_GU if any(g in s for s in cat_gu.values())]
     with ThreadPoolExecutor(6) as ex:
         for items, err in ex.map(list_items, [(g, t) for g in all_gu for t in SEARCH]):
@@ -173,6 +175,15 @@ def main():
                     counts['wrong_type'] += 1; continue
                 if it['_gu'] not in cat_gu[cat]:
                     counts['other_region'] += 1; continue
+                # 2026-12-01 사용자 요청: 법원경매정보 목록 기준 (기일·최저가·감정가·유찰), 법원 공고 없는 물건은 뺌
+                key = f"{it['caseName']}[{it.get('itemNumber') or 1}]"
+                how_c, cr = court_sync.check(C, key, cat, f"서울 {it['_gu']}", (it.get('biddingDate') or '')[:10], it.get('caseSite'))
+                if how_c == 'drop':
+                    counts['court_drop'] = counts.get('court_drop', 0) + 1; continue
+                if how_c == 'court':
+                    it = dict(it, appraisedPrice=cr['appr'] or it['appraisedPrice'], lowestSellingPrice=cr['low'] or it['lowestSellingPrice'],
+                              numberOfFailures=cr['fails'], biddingDate=cr['date'] or it.get('biddingDate'), caseSite=cr['court'] or it.get('caseSite'),
+                              _court=cr)
                 if not search_cfg.price_ok(cat, it['lowestSellingPrice'], rc):
                     counts['over_budget'] += 1; continue
                 cand.append((cat, it))
@@ -207,6 +218,8 @@ def main():
                     fails=it.get('numberOfFailures'), bidding_date=(it.get('biddingDate') or '')[:10],
                     area=it.get('buildingTotalArea'), land_area=it.get('groundTotalArea'), court=it.get('caseSite'),
                     stations=st, station=st[0])
+        if it.get('_court'):
+            base['basis'] = '법원'; base['court_list'] = court_sync.facts(it['_court'])['court_list']
         try:
             pg = auction_detail(it['id']) or {}
         except Exception:
