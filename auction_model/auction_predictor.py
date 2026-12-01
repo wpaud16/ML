@@ -600,14 +600,17 @@ def nodanji_row(pg, df, area=None):
     jb = jm.group(1) if jm else kk.get('jibun')
     if not jm and kk.get('emd'): emd = kk['emd']
     nm = nm or kk.get('name') or ''
-    ts = molit.trade_only(sd, sgg, emd, jb, area, addr, name=nm) if area else None
-    if not ts and kk.get('name') and kk['name'] != nm and area:
-        ts = molit.trade_only(sd, sgg, emd, jb, area, addr, name=kk['name'])
-    if not ts and pg.get('appraisedPrice'):   # 2026-11-30: 실거래도 없으면 감정가(시군구 지수 보정)로 대략 예측 (면적 없어도)
-        # 감정 시점: 경매 개시(registrationDate) 무렵 감정 → 그 달 기준
-        ts = molit.appr_sise(sd, sgg, pg['appraisedPrice'], (pg.get('registrationDate') or '')[:10] or None)
+    # 2026-12-01 사용자 요청: 감정가만 말고 상관 높은 근거(같은 면적 실거래·같은 건물 다른 평형·같은 동 비슷한 단지)를 섞음 (molit.alt_sise)
+    cy = pg.get('constructYear')   # 리치고: 준공 후 햇수
+    by0 = (T.year - int(cy)) if cy not in (None, '') and str(cy).isdigit() and int(cy) < 80 else None
+    reg_d = (pg.get('registrationDate') or '')[:10] or None   # 감정 시점 ≈ 경매 개시
+    ts = None
+    for nm_try in [nm] + ([kk['name']] if kk.get('name') and kk['name'] != nm else []):
+        ts = molit.alt_sise(sd, sgg, emd, jb, nm_try, area, by0, pg.get('appraisedPrice'), reg_d, addr)
+        if ts and ts.get('n_same'): break
     if not ts:
-        raise SystemExit(json.dumps({'error': '리치고 단지 없음 · 같은 지번 국토부 실거래 없음'}, ensure_ascii=False))
+        raise SystemExit(json.dumps({'error': '리치고 단지 없음 · 국토부 실거래·감정가 없음'}, ensure_ascii=False))
+    ts.setdefault('n12', ts.get('n_same', 0))
     mkt = ts['mkt']; tr = ts['trend']; reg = pg.get('registrationDate')
     row = dict(appr=pg['appraisedPrice'], low=pg['lowestSellingPrice'], fails=pg.get('numberOfFailures') or 0,
                area=area or np.nan, mkt=mkt, sd=sd, sgg=sgg, emd=emd, seoul=int(sd == '서울'), age=pg.get('constructYear'),
@@ -625,9 +628,10 @@ def nodanji_row(pg, df, area=None):
                 appr_eok=round(row['appr'] / 1e8, 3), low_eok=round(row['low'] / 1e8, 3), fails=row['fails'], bidding_date=str(T.date()),
                 richgo_sise_eok=None, model_sise_eok=round(mkt / 1e8, 3), appr_vs_sise=round(row['r_appr_mkt'], 3),
                 nodanji=dict(basis=ts['basis'], n12=ts['n12'], neff=ts['neff'], disp=ts['disp'], floor_bin=ts['floor_bin'],
-                             last_trade=ts['last_trade'], note=ts.get('note'), appr_based=ts['n12'] == 0, appr_factor=ts.get('appr_factor')),
+                             last_trade=ts['last_trade'], note=ts.get('note'), appr_based=bool(ts.get('rough')), appr_factor=ts.get('appr_factor'),
+                             comp=ts.get('comp'), appr_sise_eok=ts.get('appr_sise')),
                 m_sise=dict(mkt=round(mkt / 1e8, 3), trade_w=round(mkt / 1e8, 3), n12=ts['n12'], neff=ts['neff'], w=1.0,
-                            no_trade=False, last_trade=ts['last_trade'], note='리치고 단지 없음 → 국토부 실거래만'),
+                            no_trade=False, last_trade=ts['last_trade'], note='리치고 단지 없음 → ' + ts['basis']),
                 no_trade_12m=False)
     return apply_over(pd.DataFrame([row]), info, OVER.get(pg.get('auctionId')), df)
 

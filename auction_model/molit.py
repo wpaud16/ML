@@ -207,6 +207,89 @@ def appr_sise(sd, sgg, appr_won, appr_date, today=None):
                 disp=None, floor_bin=None, fprem=1.0, last_trade=None, feat=dict(s_n12=0), trend=trend, note=None, appr_factor=round(f, 4))
 
 
+SIZE_B = -0.305   # ㎡당 가격 ∝ 면적^b (같은 단지·같은 달 거래, 2024-07 이전 85,063건 — dev/nodanji_bt.py)
+# 섞기 가중치 (dev/nodanji_mix.py: 2025-01 이전 자료로 정하고 이후 자료로 검증). log(시세) = log(A) + Σ w·(log 근거 − log A) + c
+MIX_W = {('C', 'D'): dict(C=0.705, D=0.078, c=-0.047), ('C',): dict(C=0.757, c=-0.062), ('D',): dict(D=0.287, c=-0.083)}
+
+
+def alt_sise(sd, sgg, emd, jibun, name, area, build_year, appr_won, appr_date, address, today=None):
+    """리치고 단지가 없는 아파트 시세 (2026-12-01 사용자 요청: 감정가만 말고 상관 높은 근거로, 백테스트 dev/nodanji_*.py).
+    근거: B 같은 건물·같은 면적(±1㎡) 3년 안 실거래 / C 같은 건물 다른 평형(면적 차이 보정) / D 같은 동 비슷한 단지(준공 ±5년, 면적 ±25%)
+          / A 감정가(시군구 지수 보정).
+    B 가 10건 이상이면 B, 4~9건이면 B 80%·나머지 20%, 1~3건이면 B 10%·나머지 90% (기하 평균).
+    나머지 = C·D·A 를 MIX_W 로 섞은 값, C·D 가 없으면 A 그대로.
+    백테스트(2025~ 792건, 단지 정보 없음 가정) 낙찰가 평균 오차 6.13→5.93%, 같은 면적 1~3건 7.90→6.68%, 같은 면적 없음 11.18→9.00%."""
+    t0 = pd.Timestamp(today or date.today())
+    A = appr_sise(sd, sgg, appr_won, appr_date, today) if appr_won else None
+    try:
+        m = load_sgg(sd, sgg, today=today)
+        try: lg = load_long(sd, sgg, today)
+        except Exception: lg = None
+        allm = pd.concat([x for x in (lg, m) if x is not None and len(x)], ignore_index=True) if m is not None else None
+    except Exception:
+        allm = None
+    comp, note = {}, []
+    if allm is not None and len(allm) and emd and area:
+        allm = allm[(allm.d <= t0) & (allm.d >= t0 - pd.DateOffset(months=36))]
+        ix = allm.groupby('p').ppa.median().sort_index()
+        ix = ix.reindex(pd.period_range(ix.index.min(), ix.index.max(), freq='M')).interpolate(limit_direction='both').rolling(3, min_periods=1).median()
+        I = float(ix.iloc[-1])
+        same = allm.umdNm.map(lambda u: u == emd or emd in str(u).split())
+        nn = _norm_nm(name)
+        if jibun:
+            own = allm[same & (allm.jb == jibun)]
+        elif nn and len(nn) >= 2:
+            own = allm[same & allm.aptNm.map(lambda a: (lambda b: len(b) >= 2 and (nn in b or b in nn))(_norm_nm(a)))]
+        else:
+            own = allm.iloc[:0]
+
+        def at_area(t):
+            return t.price.values * np.array([I / float(ix.get(p, I)) for p in t.p]) * (area / t.area.values) ** (1 + SIZE_B)
+        ex = own[(own.area - area).abs() <= 1.0]
+        if len(ex):
+            tr = trade_only(sd, sgg, emd, jibun, area, address, today=today, name=name)
+            if tr and str(tr.get('basis', '')).startswith('같은 면적'):
+                comp['B'] = float(tr['mkt']); comp['B_n'] = int(len(ex)); comp['_tr'] = tr
+        oth = own[((own.area - area).abs() > 1.0) & (own.area / area).between(0.6, 1 / 0.6)]   # 면적 0.6~1.67배, 2건 이상 (백테스트 7.6→7.1%)
+        if len(oth) >= 2:
+            comp['C'] = float(np.median(at_area(oth))); comp['C_n'] = int(len(oth))
+        by0 = build_year
+        if not by0 and len(own):
+            by0 = pd.to_numeric(own.buildYear, errors='coerce').median()
+        if by0 and not pd.isna(by0):
+            o = allm[same & ~allm.aptSeq.isin(set(own.aptSeq))]
+            o = o[((o.area - area).abs() / area <= 0.25) & ((pd.to_numeric(o.buildYear, errors='coerce') - float(by0)).abs() <= 5)]
+            for mo in (12, 36):
+                t = o[o.d >= t0 - pd.DateOffset(months=mo)]
+                if len(t) >= 3:
+                    per = t.assign(v=at_area(t)).groupby('aptSeq').v.median()
+                    comp['D'] = float(per.median()); comp['D_k'] = int(len(per)); comp['D_n'] = int(len(t)); break
+    if A is None and not comp:
+        return None
+    if A is None:   # 감정가가 없으면 있는 근거 중앙값
+        vals = [comp[k] for k in ('B', 'C', 'D') if k in comp]
+        A = dict(mkt=float(np.median(vals)), trend=dict(mom3=np.nan, mom6=np.nan, mom12=np.nan, dd24=np.nan), appr_factor=None, basis='')
+    la = np.log(A['mkt'])
+    key = tuple(k for k in ('C', 'D') if k in comp)
+    if key:
+        w = MIX_W[key]; P = float(np.exp(la + w['c'] + sum(w[k] * (np.log(comp[k]) - la) for k in key)))
+    else:
+        P = float(A['mkt'])   # 감정가뿐: 치우침 보정 안 함 (최근 시장에선 보정이 과함 — 백테스트)
+    n = comp.get('B_n', 0)
+    a = 1.0 if n >= 10 else 0.8 if n >= 4 else 0.1 if n >= 1 else 0.0
+    mkt = float(np.exp(a * np.log(comp['B']) + (1 - a) * np.log(P))) if n else P
+    parts = []
+    if n: parts.append(f'같은 면적 실거래 {n}건' + ('' if a == 1 else f'({int(a * 100)}%)'))
+    if 'C' in comp: parts.append(f"같은 건물 다른 평형 {comp['C_n']}건")
+    if 'D' in comp: parts.append(f"같은 동 비슷한 단지 {comp['D_k']}곳")
+    if a < 1: parts.append('감정가')
+    tr = comp.get('_tr')
+    return dict(mkt=mkt, basis=' + '.join(parts), rough=n < 4, n_same=n, comp={k: (round(v / 1e8, 3) if k in ('B', 'C', 'D') else v) for k, v in comp.items() if k != '_tr'},
+                appr_sise=round(A['mkt'] / 1e8, 3), trend=(tr or {}).get('trend') or A.get('trend'), feat=(tr or {}).get('feat') or dict(s_n12=0),
+                last_trade=(tr or {}).get('last_trade'), neff=(tr or {}).get('neff', 0.0), disp=(tr or {}).get('disp'), floor_bin=(tr or {}).get('floor_bin'),
+                note=(tr or {}).get('note'), appr_factor=A.get('appr_factor'))
+
+
 def _norm_nm(s):
     return re.sub(r'(아파트|apt|APT|\s|\(.*?\)|제?\d+동$)', '', str(s or ''))
 

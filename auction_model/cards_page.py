@@ -674,9 +674,11 @@ def card(v, today, cid=None, res=None):
     gw = gap_short(v)
     if gw: L.append(f'<span class="warn s">{gw}</span>')
     nd = v.get('nodanji')
-    if nd and nd.get('appr_based'):   # 실거래도 없음 → 감정가 기준 대략 예측 (2026-11-30)
-        L.append(f'<span class="warn s">⚠ 대략 예측 — 리치고 단지·같은 건물 실거래가 없어 법원 감정가를 시세로 씀'
-                 f'({E(nd.get("basis") or "")}) · 감정가가 시세와 다르면 그만큼 틀림, 오차 ±10% 이상 가능 · 주변 시세 직접 확인</span>')
+    if nd and nd.get('appr_based'):   # 같은 면적 실거래 3건 이하 → 여러 근거를 섞은 대략 예측 (2026-11-30 감정가 → 2026-12-01 섞기)
+        only_appr = (nd.get('basis') or '') in ('', '감정가')
+        L.append(f'<span class="warn s">⚠ 대략 예측 — 리치고 단지·같은 면적 실거래가 부족해 '
+                 + ('법원 감정가(시군구 시세 보정)를 시세로 씀' if only_appr else f'근거를 섞어 시세 추정: {E(nd.get("basis") or "")}')
+                 + ' · 백테스트 평균 오차 약 ' + ('8~9%' if only_appr else '7~9%') + ' (일반 물건 약 4.7%) · 주변 시세 직접 확인</span>')
     elif nd:   # 2026-11-30: 리치고 단지 없음 → 국토부 실거래로만 시세
         lt = nd.get('last_trade') or {}
         low_w = ' · 시세가 최저가보다 낮게 잡힘 — 실거래가 오래됐거나 층·동 차이일 수 있어요' if (v.get('model_sise_eok') or 0) < (v.get('low_manwon') or 0) / 1e4 else ''
