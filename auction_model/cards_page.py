@@ -974,7 +974,8 @@ table.sc .won{white-space:nowrap;overflow-wrap:normal;font-size:10.5px;letter-sp
 .cal-open h4{margin:0 0 6px;font-size:15px}
 .cal-sum{display:flex;align-items:center;gap:8px;padding:10px 2px;border-top:1px solid rgba(128,128,128,.25);cursor:pointer;font-size:15px}
 .cal-open h4+.cal-sum{border-top:0}
-.cal-sum .ic{font-size:16px}
+.cal-sum .ic{font-size:11.5px;font-weight:bold;padding:2px 6px;border-radius:6px;white-space:nowrap;flex:none;align-self:center;border:1px solid}
+.cal-sum .ic.apt{color:#1a73e8} .cal-sum .ic.ot{color:#8e44ad} .cal-sum .ic.shop{color:#d35400} .cal-sum .ic.bldg{color:#16a085}
 .cal-sum .nm{flex:1;min-width:0;overflow-wrap:break-word;word-break:keep-all;line-height:1.35}
 .cal-sum .sb{display:block;color:var(--mut);font-size:12px;font-weight:normal}
 .cal-sum .pr{font-size:13px;white-space:nowrap;text-align:right}
@@ -1090,7 +1091,7 @@ function sumOf(x){var c=x.e,t=c.querySelector('.t'),tx=c.textContent,nm='',tags=
  else if(rx)R='<b>'+esc(rx[1])+'</b><small>'+(PE||'결과')+'</small>';
  else R=(p5?'예상 <b>'+p5+'억</b>':lo?'최저 <b>'+lo[1]+'</b>':'')
   +'<small>'+[p5&&lo?'최저 '+lo[1]:'',pc?'시세 '+pc[1]+'%':pa?'감정 '+pa[1]+'%':''].filter(Boolean).join(' · ')+'</small>';
- return '<span class="ic">'+x.lab.split(' ')[0]+'</span><span class="nm">'+(c.querySelector('.new')?'<i class="nw">N</i>':'')+esc(nm)
+ return '<span class="ic '+x.c+'">'+x.lab.split(' ')[1]+'</span><span class="nm">'+(c.querySelector('.new')?'<i class="nw">N</i>':'')+esc(nm)
   +(cs?'<span class="sb">'+esc(cs)+'</span>':'')+'<span class="sb">'+esc(sub)+'</span></span><span class="pr">'+R+'</span><span class="ar">▾</span>';}
 function cal(){var box=D.getElementById('cal');box.innerHTML='';var y=YM[0],m=YM[1],cur=y+'-'+p2(m+1),tm=TD.slice(0,7),ks=Object.keys(BY).sort();
  /* ‹ › 는 바로 앞·뒤 달로 이동 (물건 있는 달만 건너뛰면 11월 ‹ 가 1월로 튐), 물건이 있는 첫 달~마지막 달 범위 안에서만 */
