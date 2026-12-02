@@ -45,5 +45,32 @@
   "apt_mape_after": 5.26,
   "bid_mape_after": 3.81,
   "ot_mape_after": 6.46
+ },
+ {
+  "date": "2026-12-02",
+  "apt_since": "2026-11-24",
+  "ot_since": "2026-11-24",
+  "apt_pages": 1235,
+  "ot_pages": 849,
+  "apt_found": 20,
+  "apt_added": 14,
+  "ot_found": 30,
+  "ot_added": 11,
+  "collect_min": 6.3,
+  "apt_mape_before": 5.2,
+  "bid_mape_before": 3.81,
+  "ot_mape_before": 6.43,
+  "acc_mape_new": 4.33,
+  "acc_mape_precise": 3.09,
+  "fail_rounds_added": {
+   "apt": 0,
+   "ot": 10
+  },
+  "fail_ot_acc": 82.8,
+  "apt_n_train": 1491,
+  "ot_n_train": 820,
+  "apt_mape_after": 5.09,
+  "bid_mape_after": 3.79,
+  "ot_mape_after": 6.37
  }
 ]
