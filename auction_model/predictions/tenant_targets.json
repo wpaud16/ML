@@ -1,7 +1,142 @@
 {
- "date": "2026-12-02",
- "n": 882,
+ "date": "2026-12-03",
+ "n": 948,
  "items": [
+  {
+   "key": "2008타경25092[10]",
+   "case": "2008타경25092",
+   "item_no": 10,
+   "court": "서울중앙지방법원",
+   "auction_id": "C91NYVDU",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[11]",
+   "case": "2008타경25092",
+   "item_no": 11,
+   "court": "서울중앙지방법원",
+   "auction_id": "C32MHZGW",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[12]",
+   "case": "2008타경25092",
+   "item_no": 12,
+   "court": "서울중앙지방법원",
+   "auction_id": "C61NGXNZ",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[13]",
+   "case": "2008타경25092",
+   "item_no": 13,
+   "court": "서울중앙지방법원",
+   "auction_id": "C88QHHLK",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[14]",
+   "case": "2008타경25092",
+   "item_no": 14,
+   "court": "서울중앙지방법원",
+   "auction_id": "C92KHZVH",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[15]",
+   "case": "2008타경25092",
+   "item_no": 15,
+   "court": "서울중앙지방법원",
+   "auction_id": "C28FSXXN",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[1]",
+   "case": "2008타경25092",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C77QYIDA",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[2]",
+   "case": "2008타경25092",
+   "item_no": 2,
+   "court": "서울중앙지방법원",
+   "auction_id": "C05EPXRQ",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[3]",
+   "case": "2008타경25092",
+   "item_no": 3,
+   "court": "서울중앙지방법원",
+   "auction_id": "C38IJNLF",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[4]",
+   "case": "2008타경25092",
+   "item_no": 4,
+   "court": "서울중앙지방법원",
+   "auction_id": "C29QOFJY",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[5]",
+   "case": "2008타경25092",
+   "item_no": 5,
+   "court": "서울중앙지방법원",
+   "auction_id": "C04LFBFR",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[6]",
+   "case": "2008타경25092",
+   "item_no": 6,
+   "court": "서울중앙지방법원",
+   "auction_id": "C81HCPCJ",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[7]",
+   "case": "2008타경25092",
+   "item_no": 7,
+   "court": "서울중앙지방법원",
+   "auction_id": "C64EVVBR",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[8]",
+   "case": "2008타경25092",
+   "item_no": 8,
+   "court": "서울중앙지방법원",
+   "auction_id": "C51PCDNJ",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
+   "key": "2008타경25092[9]",
+   "case": "2008타경25092",
+   "item_no": 9,
+   "court": "서울중앙지방법원",
+   "auction_id": "C57VJWBT",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
   {
    "key": "2023타경113359[1]",
    "case": "2023타경113359",
@@ -125,7 +260,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C65LDBXO",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -197,7 +332,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C97ZKHHG",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -208,6 +343,15 @@
    "auction_id": "C21KRTJH",
    "bidding_date": "2026-12-03",
    "category": "오피스텔"
+  },
+  {
+   "key": "2024타경132781[1]",
+   "case": "2024타경132781",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C61SZPJM",
+   "bidding_date": "2026-12-16",
+   "category": "아파트"
   },
   {
    "key": "2024타경139034[1]",
@@ -233,7 +377,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C70UNJFM",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-27",
    "category": "아파트"
   },
   {
@@ -593,7 +737,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C84DJETR",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -622,15 +766,6 @@
    "auction_id": "C63VUISB",
    "bidding_date": "2026-12-07",
    "category": "오피스텔"
-  },
-  {
-   "key": "2024타경87791[1]",
-   "case": "2024타경87791",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C02KHVRW",
-   "bidding_date": "2026-12-02",
-   "category": "아파트"
   },
   {
    "key": "2024타경90407[1]",
@@ -665,7 +800,7 @@
    "item_no": 1,
    "court": "수원지방법원",
    "auction_id": "C84WUANQ",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-12",
    "category": "아파트"
   },
   {
@@ -836,7 +971,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C71YPOFK",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-27",
    "category": "오피스텔"
   },
   {
@@ -899,7 +1034,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C43XSOKA",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -1002,6 +1137,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2025타경104246[1]",
+   "case": "2025타경104246",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C93EEFHO",
+   "bidding_date": "2027-01-06",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경104255[1]",
    "case": "2025타경104255",
    "item_no": 1,
@@ -1016,7 +1160,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C17QTBNK",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -1088,7 +1232,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C83XIEGF",
-   "bidding_date": "",
+   "bidding_date": "2026-12-22",
    "category": "오피스텔"
   },
   {
@@ -1106,16 +1250,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C40VIUOP",
-   "bidding_date": "2026-12-02",
-   "category": "오피스텔"
-  },
-  {
-   "key": "2025타경104525[1]",
-   "case": "2025타경104525",
-   "item_no": 1,
-   "court": "서울중앙지방법원",
-   "auction_id": "C53SHCCP",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -1233,15 +1368,6 @@
    "court": "서울중앙지방법원",
    "auction_id": "C34BTETS",
    "bidding_date": "2026-12-09",
-   "category": "오피스텔"
-  },
-  {
-   "key": "2025타경10615[1]",
-   "case": "2025타경10615",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C96EEBDV",
-   "bidding_date": "2026-12-08",
    "category": "오피스텔"
   },
   {
@@ -1371,6 +1497,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2025타경11723[1]",
+   "case": "2025타경11723",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C30VVGCY",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경11824[1]",
    "case": "2025타경11824",
    "item_no": 1,
@@ -1412,7 +1547,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C39BFBVQ",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-20",
    "category": "오피스텔"
   },
   {
@@ -1484,7 +1619,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C23DPYWA",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -1601,7 +1736,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C29FVUZK",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-20",
    "category": "아파트"
   },
   {
@@ -1619,8 +1754,17 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C10SLJYN",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "오피스텔"
+  },
+  {
+   "key": "2025타경12977[1]",
+   "case": "2025타경12977",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C85XKZOG",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
   },
   {
    "key": "2025타경13049[1]",
@@ -1664,7 +1808,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C92PDUXD",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -1781,7 +1925,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C33LEDDH",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -1799,7 +1943,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C42QPWDC",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-12",
    "category": "아파트"
   },
   {
@@ -1821,6 +1965,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2025타경13661[1]",
+   "case": "2025타경13661",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C40FLTDM",
+   "bidding_date": "2027-01-13",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경13694[1]",
    "case": "2025타경13694",
    "item_no": 1,
@@ -1830,12 +1983,21 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경13714[1]",
+   "case": "2025타경13714",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C77ODTKW",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경13751[1]",
    "case": "2025타경13751",
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C90CWSNL",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -1898,8 +2060,17 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C45FMWJU",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
+  },
+  {
+   "key": "2025타경13833[1]",
+   "case": "2025타경13833",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C54XCPKX",
+   "bidding_date": "2027-01-13",
+   "category": "아파트"
   },
   {
    "key": "2025타경13841[1]",
@@ -1908,6 +2079,15 @@
    "court": "서울남부지방법원",
    "auction_id": "C02QFXVO",
    "bidding_date": "2026-12-08",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2025타경13864[1]",
+   "case": "2025타경13864",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C67DIVHS",
+   "bidding_date": "2026-12-15",
    "category": "오피스텔"
   },
   {
@@ -1920,12 +2100,48 @@
    "category": "오피스텔"
   },
   {
+   "key": "2025타경13868[1]",
+   "case": "2025타경13868",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C50PEDZA",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경13875[1]",
+   "case": "2025타경13875",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C23VMYBA",
+   "bidding_date": "2027-01-27",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2025타경13875[2]",
+   "case": "2025타경13875",
+   "item_no": 2,
+   "court": "서울남부지방법원",
+   "auction_id": "C77MCRND",
+   "bidding_date": "2027-01-27",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2025타경13875[3]",
+   "case": "2025타경13875",
+   "item_no": 3,
+   "court": "서울남부지방법원",
+   "auction_id": "C73TRCSO",
+   "bidding_date": "2027-01-27",
+   "category": "오피스텔"
+  },
+  {
    "key": "2025타경13903[1]",
    "case": "2025타경13903",
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C34QBOED",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-12",
    "category": "아파트"
   },
   {
@@ -1970,7 +2186,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C08LGEVU",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -2163,6 +2379,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2025타경14248[1]",
+   "case": "2025타경14248",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C37TTPCL",
+   "bidding_date": "2027-01-27",
+   "category": "오피스텔"
+  },
+  {
    "key": "2025타경1568[1]",
    "case": "2025타경1568",
    "item_no": 1,
@@ -2187,6 +2412,15 @@
    "court": "수원지방법원",
    "auction_id": "C64HFYIM",
    "bidding_date": "2026-12-11",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경1659[1]",
+   "case": "2025타경1659",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C13YYTON",
+   "bidding_date": "2026-12-16",
    "category": "아파트"
   },
   {
@@ -2226,6 +2460,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경1739[1]",
+   "case": "2025타경1739",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C01ZDRML",
+   "bidding_date": "2026-12-16",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경1743[1]",
    "case": "2025타경1743",
    "item_no": 1,
@@ -2240,7 +2483,7 @@
    "item_no": 1,
    "court": "수원지방법원",
    "auction_id": "C51WJJEX",
-   "bidding_date": "",
+   "bidding_date": "2027-01-11",
    "category": "아파트"
   },
   {
@@ -2271,6 +2514,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경2743[2]",
+   "case": "2025타경2743",
+   "item_no": 2,
+   "court": "서울북부지방법원",
+   "auction_id": "C36KHLGT",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경2782[1]",
    "case": "2025타경2782",
    "item_no": 1,
@@ -2295,6 +2547,24 @@
    "court": "서울북부지방법원",
    "auction_id": "C46LNVUW",
    "bidding_date": "2026-12-15",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경3654[1]",
+   "case": "2025타경3654",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C93QHDNV",
+   "bidding_date": "2027-01-06",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경3661[1]",
+   "case": "2025타경3661",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C52FPLVJ",
+   "bidding_date": "2027-01-12",
    "category": "아파트"
   },
   {
@@ -2325,12 +2595,12 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경3807[1]",
-   "case": "2025타경3807",
+   "key": "2025타경3784[1]",
+   "case": "2025타경3784",
    "item_no": 1,
    "court": "서울북부지방법원",
-   "auction_id": "C29WEFPH",
-   "bidding_date": "2026-12-15",
+   "auction_id": "C26PCMPR",
+   "bidding_date": "2027-01-20",
    "category": "아파트"
   },
   {
@@ -2352,12 +2622,57 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경3845[1]",
+   "case": "2025타경3845",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C85WMRXE",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경3852[1]",
+   "case": "2025타경3852",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C90FZXEN",
+   "bidding_date": "2027-01-13",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경385[1]",
    "case": "2025타경385",
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C21JGHNM",
    "bidding_date": "2027-01-18",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경3876[1]",
+   "case": "2025타경3876",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C79RWIRE",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경3937[1]",
+   "case": "2025타경3937",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C58LEMWS",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경3968[1]",
+   "case": "2025타경3968",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C02QGBCS",
+   "bidding_date": "2027-01-20",
    "category": "아파트"
   },
   {
@@ -2379,6 +2694,24 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경4022[1]",
+   "case": "2025타경4022",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C58KLNQE",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4053[1]",
+   "case": "2025타경4053",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C57LMNDG",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경406[1]",
    "case": "2025타경406",
    "item_no": 1,
@@ -2386,15 +2719,6 @@
    "auction_id": "C55SZJQG",
    "bidding_date": "2027-01-11",
    "category": "오피스텔"
-  },
-  {
-   "key": "2025타경4077[1]",
-   "case": "2025타경4077",
-   "item_no": 1,
-   "court": "서울북부지방법원",
-   "auction_id": "C63XNILO",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
   },
   {
    "key": "2025타경4084[1]",
@@ -2406,6 +2730,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경4114[1]",
+   "case": "2025타경4114",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C90VITJX",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경4115[1]",
    "case": "2025타경4115",
    "item_no": 1,
@@ -2413,6 +2746,15 @@
    "auction_id": "C99MTYGH",
    "bidding_date": "2027-01-06",
    "category": "오피스텔"
+  },
+  {
+   "key": "2025타경4145[1]",
+   "case": "2025타경4145",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C45YEXBQ",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
   },
   {
    "key": "2025타경4176[1]",
@@ -2430,6 +2772,33 @@
    "court": "서울북부지방법원",
    "auction_id": "C95LRHJO",
    "bidding_date": "2027-01-05",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4206[1]",
+   "case": "2025타경4206",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C28CSDNH",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4213[1]",
+   "case": "2025타경4213",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C28OMRLH",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4237[1]",
+   "case": "2025타경4237",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C08JTBQE",
+   "bidding_date": "2027-01-20",
    "category": "아파트"
   },
   {
@@ -2460,6 +2829,24 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경4299[1]",
+   "case": "2025타경4299",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C64CGGVE",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4305[1]",
+   "case": "2025타경4305",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C52ZZIWF",
+   "bidding_date": "2027-01-13",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경430[1]",
    "case": "2025타경430",
    "item_no": 1,
@@ -2467,6 +2854,15 @@
    "auction_id": "C10VQDGG",
    "bidding_date": "2026-12-09",
    "category": "오피스텔"
+  },
+  {
+   "key": "2025타경4329[1]",
+   "case": "2025타경4329",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C72TURMR",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
   },
   {
    "key": "2025타경4350[1]",
@@ -2514,12 +2910,12 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경4527[1]",
-   "case": "2025타경4527",
+   "key": "2025타경4473[1]",
+   "case": "2025타경4473",
    "item_no": 1,
    "court": "서울북부지방법원",
-   "auction_id": "C22NLERC",
-   "bidding_date": "2026-12-15",
+   "auction_id": "C01HLFKL",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -2550,12 +2946,12 @@
    "category": "오피스텔"
   },
   {
-   "key": "2025타경4619[1]",
-   "case": "2025타경4619",
+   "key": "2025타경4596[1]",
+   "case": "2025타경4596",
    "item_no": 1,
    "court": "서울북부지방법원",
-   "auction_id": "C48EMAOM",
-   "bidding_date": "2026-12-15",
+   "auction_id": "C56LAMRY",
+   "bidding_date": "2027-01-20",
    "category": "아파트"
   },
   {
@@ -2577,6 +2973,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경4657[1]",
+   "case": "2025타경4657",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C61OMAZI",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경4685[1]",
    "case": "2025타경4685",
    "item_no": 1,
@@ -2584,15 +2989,6 @@
    "auction_id": "C02FXKPE",
    "bidding_date": "2026-12-15",
    "category": "오피스텔"
-  },
-  {
-   "key": "2025타경4701[1]",
-   "case": "2025타경4701",
-   "item_no": 1,
-   "court": "서울북부지방법원",
-   "auction_id": "C35VSUMO",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
   },
   {
    "key": "2025타경4718[1]",
@@ -2613,12 +3009,12 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경4794[1]",
-   "case": "2025타경4794",
+   "key": "2025타경4749[1]",
+   "case": "2025타경4749",
    "item_no": 1,
    "court": "서울북부지방법원",
-   "auction_id": "C89QFEQA",
-   "bidding_date": "2026-12-15",
+   "auction_id": "C05AEBAS",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -2627,7 +3023,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C72LTHHO",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -2637,6 +3033,15 @@
    "court": "서울북부지방법원",
    "auction_id": "C24FKIPL",
    "bidding_date": "2027-01-05",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4848[1]",
+   "case": "2025타경4848",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C90LSYOT",
+   "bidding_date": "2027-01-13",
    "category": "아파트"
   },
   {
@@ -2658,15 +3063,6 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경4886[1]",
-   "case": "2025타경4886",
-   "item_no": 1,
-   "court": "서울북부지방법원",
-   "auction_id": "C16ROWWG",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
    "key": "2025타경4909[1]",
    "case": "2025타경4909",
    "item_no": 1,
@@ -2685,6 +3081,24 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경4923[1]",
+   "case": "2025타경4923",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C49OAOLR",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경4954[1]",
+   "case": "2025타경4954",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C17CLAAF",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경5001[1]",
    "case": "2025타경5001",
    "item_no": 1,
@@ -2700,6 +3114,24 @@
    "court": "서울서부지방법원",
    "auction_id": "C80AFZCD",
    "bidding_date": "2026-12-22",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경5018[1]",
+   "case": "2025타경5018",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C60PABOK",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경5025[1]",
+   "case": "2025타경5025",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C77EWJRN",
+   "bidding_date": "2027-01-13",
    "category": "아파트"
   },
   {
@@ -4062,6 +4494,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경5117[1]",
+   "case": "2025타경5117",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C42VOWTA",
+   "bidding_date": "2027-01-13",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경51183[1]",
    "case": "2025타경51183",
    "item_no": 1,
@@ -4116,15 +4557,6 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경51363[1]",
-   "case": "2025타경51363",
-   "item_no": 1,
-   "court": "서울서부지방법원",
-   "auction_id": "C30QNGGP",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
    "key": "2025타경51375[1]",
    "case": "2025타경51375",
    "item_no": 1,
@@ -4175,7 +4607,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C44JIWNC",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4193,7 +4625,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C81WCFIY",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4256,7 +4688,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C95ADVKP",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4292,7 +4724,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C37PNKGW",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4328,7 +4760,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C17HBDLY",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -4422,15 +4854,6 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경52187[1]",
-   "case": "2025타경52187",
-   "item_no": 1,
-   "court": "서울서부지방법원",
-   "auction_id": "C40GQURI",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
    "key": "2025타경52197[1]",
    "case": "2025타경52197",
    "item_no": 1,
@@ -4465,6 +4888,15 @@
    "auction_id": "C57WZBTE",
    "bidding_date": "2026-12-08",
    "category": "오피스텔"
+  },
+  {
+   "key": "2025타경5223[1]",
+   "case": "2025타경5223",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C29EZRSD",
+   "bidding_date": "",
+   "category": "아파트"
   },
   {
    "key": "2025타경52258[1]",
@@ -4598,7 +5030,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C57KYBTK",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4609,15 +5041,6 @@
    "auction_id": "C67JLWZB",
    "bidding_date": "2027-01-04",
    "category": "아파트"
-  },
-  {
-   "key": "2025타경52394[1]",
-   "case": "2025타경52394",
-   "item_no": 1,
-   "court": "서울서부지방법원",
-   "auction_id": "C84HDTSZ",
-   "bidding_date": "2026-12-15",
-   "category": "오피스텔"
   },
   {
    "key": "2025타경52408[1]",
@@ -4697,7 +5120,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C02VTJRZ",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4715,7 +5138,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C44QLIZR",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -4787,7 +5210,7 @@
    "item_no": 1,
    "court": "성남지원",
    "auction_id": "C81EBBBM",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -4823,7 +5246,7 @@
    "item_no": 1,
    "court": "성남지원",
    "auction_id": "C14EVYHG",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -4854,6 +5277,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경55072[1]",
+   "case": "2025타경55072",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C54XYEHP",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경5520[1]",
    "case": "2025타경5520",
    "item_no": 1,
@@ -4881,12 +5313,30 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경5551[1]",
+   "case": "2025타경5551",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C21DNFQT",
+   "bidding_date": "2027-01-12",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경55565[1]",
    "case": "2025타경55565",
    "item_no": 1,
    "court": "수원지방법원",
    "auction_id": "C83GOVRL",
    "bidding_date": "2027-01-08",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경5582[1]",
+   "case": "2025타경5582",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C06ZNTEX",
+   "bidding_date": "2027-01-20",
    "category": "아파트"
   },
   {
@@ -4998,6 +5448,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경58037[1]",
+   "case": "2025타경58037",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C61TPXET",
+   "bidding_date": "2026-12-16",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경58209[1]",
    "case": "2025타경58209",
    "item_no": 1,
@@ -5013,6 +5472,15 @@
    "court": "수원지방법원",
    "auction_id": "C22MKQVH",
    "bidding_date": "2026-12-08",
+   "category": "아파트"
+  },
+  {
+   "key": "2025타경58415[1]",
+   "case": "2025타경58415",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C84UJGBI",
+   "bidding_date": "2026-12-16",
    "category": "아파트"
   },
   {
@@ -5088,6 +5556,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경72420[1]",
+   "case": "2025타경72420",
+   "item_no": 1,
+   "court": "남양주지원",
+   "auction_id": "C79XIQPU",
+   "bidding_date": "2026-12-16",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경72740[1]",
    "case": "2025타경72740",
    "item_no": 1,
@@ -5138,7 +5615,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C20OCKVZ",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5210,7 +5687,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C21KRDLN",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -5221,6 +5698,15 @@
    "auction_id": "C15QEXBW",
    "bidding_date": "2026-12-10",
    "category": "오피스텔"
+  },
+  {
+   "key": "2026타경100076[1]",
+   "case": "2026타경100076",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C70WCYQE",
+   "bidding_date": "",
+   "category": "아파트"
   },
   {
    "key": "2026타경100080[1]",
@@ -5264,7 +5750,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C59YVXRN",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5318,7 +5804,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C13VWSOO",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -5372,7 +5858,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C58COGEB",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -5403,13 +5889,13 @@
    "category": "오피스텔"
   },
   {
-   "key": "2026타경100470[1]",
-   "case": "2026타경100470",
+   "key": "2026타경100483[1]",
+   "case": "2026타경100483",
    "item_no": 1,
    "court": "서울중앙지방법원",
-   "auction_id": "C01PGSFB",
-   "bidding_date": "2026-12-02",
-   "category": "오피스텔"
+   "auction_id": "C38FOZBQ",
+   "bidding_date": "",
+   "category": "아파트"
   },
   {
    "key": "2026타경100495[1]",
@@ -5419,15 +5905,6 @@
    "auction_id": "C66VADYY",
    "bidding_date": "2026-12-09",
    "category": "아파트"
-  },
-  {
-   "key": "2026타경100526[1]",
-   "case": "2026타경100526",
-   "item_no": 1,
-   "court": "서울중앙지방법원",
-   "auction_id": "C97YMWDO",
-   "bidding_date": "2026-12-02",
-   "category": "오피스텔"
   },
   {
    "key": "2026타경100614[1]",
@@ -5445,6 +5922,24 @@
    "court": "서울중앙지방법원",
    "auction_id": "C59CXAVV",
    "bidding_date": "2026-12-10",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경100663[1]",
+   "case": "2026타경100663",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C94ZGTYE",
+   "bidding_date": "2026-12-22",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2026타경100684[1]",
+   "case": "2026타경100684",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C79BEBPD",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5473,6 +5968,15 @@
    "auction_id": "C31NLTGT",
    "bidding_date": "2026-12-22",
    "category": "오피스텔"
+  },
+  {
+   "key": "2026타경100843[1]",
+   "case": "2026타경100843",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C65ZEHSB",
+   "bidding_date": "2026-12-15",
+   "category": "아파트"
   },
   {
    "key": "2026타경100871[1]",
@@ -5507,7 +6011,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C60QGGVD",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5525,7 +6029,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C88CODOS",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-20",
    "category": "오피스텔"
   },
   {
@@ -5570,7 +6074,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C11FOHIY",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -5651,7 +6155,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C45AHMWM",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5687,7 +6191,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C01UDAAB",
-   "bidding_date": "",
+   "bidding_date": "2026-12-15",
    "category": "오피스텔"
   },
   {
@@ -5696,7 +6200,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C16GWITN",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5741,7 +6245,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C97NUQUZ",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5750,7 +6254,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C81NHBCI",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5761,6 +6265,15 @@
    "auction_id": "C71SROYN",
    "bidding_date": "2026-12-08",
    "category": "오피스텔"
+  },
+  {
+   "key": "2026타경10415[1]",
+   "case": "2026타경10415",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C75IQJET",
+   "bidding_date": "2027-01-20",
+   "category": "아파트"
   },
   {
    "key": "2026타경10454[1]",
@@ -5786,17 +6299,8 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C95RRBCZ",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-20",
    "category": "오피스텔"
-  },
-  {
-   "key": "2026타경10506[1]",
-   "case": "2026타경10506",
-   "item_no": 1,
-   "court": "서울북부지방법원",
-   "auction_id": "C78FXMYQ",
-   "bidding_date": "",
-   "category": "아파트"
   },
   {
    "key": "2026타경10525[1]",
@@ -5822,7 +6326,25 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C47DAYVO",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경106[1]",
+   "case": "2026타경106",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C64MNWDL",
+   "bidding_date": "2026-12-16",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경10763[1]",
+   "case": "2026타경10763",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C36CVLOU",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5885,7 +6407,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C05JWXFF",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5894,7 +6416,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C98SSEVT",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -5916,22 +6438,22 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경179[1]",
+   "case": "2026타경179",
+   "item_no": 1,
+   "court": "서울중앙지방법원",
+   "auction_id": "C36NGWHQ",
+   "bidding_date": "2026-12-15",
+   "category": "아파트"
+  },
+  {
    "key": "2026타경181[1]",
    "case": "2026타경181",
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C57XYBAJ",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
-  },
-  {
-   "key": "2026타경20[1]",
-   "case": "2026타경20",
-   "item_no": 1,
-   "court": "서울중앙지방법원",
-   "auction_id": "C98LNGIU",
-   "bidding_date": "2026-12-02",
-   "category": "오피스텔"
   },
   {
    "key": "2026타경22[1]",
@@ -5995,6 +6517,15 @@
    "auction_id": "C76MYBZC",
    "bidding_date": "2027-01-19",
    "category": "아파트"
+  },
+  {
+   "key": "2026타경3154[1]",
+   "case": "2026타경3154",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C42OVDEV",
+   "bidding_date": "2027-01-27",
+   "category": "오피스텔"
   },
   {
    "key": "2026타경3159[1]",
@@ -6074,7 +6605,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C21MXQUI",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-27",
    "category": "오피스텔"
   },
   {
@@ -6083,7 +6614,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C92FEYIV",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -6119,7 +6650,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C13NMLXZ",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -6129,15 +6660,6 @@
    "court": "서울남부지방법원",
    "auction_id": "C23IQSKY",
    "bidding_date": "2027-01-19",
-   "category": "오피스텔"
-  },
-  {
-   "key": "2026타경3443[1]",
-   "case": "2026타경3443",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C79HGZJO",
-   "bidding_date": "2026-12-02",
    "category": "오피스텔"
   },
   {
@@ -6173,7 +6695,7 @@
    "item_no": 1,
    "court": "수원지방법원",
    "auction_id": "C33KJBPQ",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -6191,7 +6713,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C78ZMSYL",
-   "bidding_date": "2026-12-01",
+   "bidding_date": "2027-01-27",
    "category": "아파트"
   },
   {
@@ -6245,7 +6767,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C63THANK",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "오피스텔"
   },
   {
@@ -6438,15 +6960,6 @@
    "category": "오피스텔"
   },
   {
-   "key": "2026타경3943[1]",
-   "case": "2026타경3943",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C68LGFBP",
-   "bidding_date": "2026-12-15",
-   "category": "오피스텔"
-  },
-  {
    "key": "2026타경3944[1]",
    "case": "2026타경3944",
    "item_no": 1,
@@ -6591,6 +7104,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2026타경4179[1]",
+   "case": "2026타경4179",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C72EAXOL",
+   "bidding_date": "2026-12-15",
+   "category": "오피스텔"
+  },
+  {
    "key": "2026타경4180[1]",
    "case": "2026타경4180",
    "item_no": 1,
@@ -6615,15 +7137,6 @@
    "court": "서울남부지방법원",
    "auction_id": "C53UCIBH",
    "bidding_date": "2027-01-19",
-   "category": "오피스텔"
-  },
-  {
-   "key": "2026타경4227[1]",
-   "case": "2026타경4227",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C12JUNHW",
-   "bidding_date": "2026-12-04",
    "category": "오피스텔"
   },
   {
@@ -6661,15 +7174,6 @@
    "auction_id": "C26XXPEQ",
    "bidding_date": "2026-12-08",
    "category": "아파트"
-  },
-  {
-   "key": "2026타경4323[1]",
-   "case": "2026타경4323",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C52WCXOZ",
-   "bidding_date": "2026-12-03",
-   "category": "오피스텔"
   },
   {
    "key": "2026타경4357[1]",
@@ -6825,15 +7329,6 @@
    "category": "오피스텔"
   },
   {
-   "key": "2026타경4630[1]",
-   "case": "2026타경4630",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C73MSCQO",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경4634[1]",
    "case": "2026타경4634",
    "item_no": 1,
@@ -6859,6 +7354,15 @@
    "auction_id": "C03FSAKX",
    "bidding_date": "2026-12-08",
    "category": "오피스텔"
+  },
+  {
+   "key": "2026타경4672[1]",
+   "case": "2026타경4672",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C84CUYZB",
+   "bidding_date": "2027-01-21",
+   "category": "아파트"
   },
   {
    "key": "2026타경4676[1]",
@@ -7059,15 +7563,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경50053[1]",
-   "case": "2026타경50053",
-   "item_no": 1,
-   "court": "서울서부지방법원",
-   "auction_id": "C07SQFCJ",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경50057[1]",
    "case": "2026타경50057",
    "item_no": 1,
@@ -7136,7 +7631,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C68UAZPX",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
   },
   {
@@ -7163,7 +7658,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C44YMYKM",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -7172,7 +7667,7 @@
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C62LHVJN",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -7230,22 +7725,22 @@
    "category": "오피스텔"
   },
   {
+   "key": "2026타경50204[1]",
+   "case": "2026타경50204",
+   "item_no": 1,
+   "court": "서울서부지방법원",
+   "auction_id": "C01SABNL",
+   "bidding_date": "2026-12-15",
+   "category": "아파트"
+  },
+  {
    "key": "2026타경50208[1]",
    "case": "2026타경50208",
    "item_no": 1,
    "court": "서울동부지방법원",
    "auction_id": "C10OGGJB",
-   "bidding_date": "",
+   "bidding_date": "2027-01-18",
    "category": "오피스텔"
-  },
-  {
-   "key": "2026타경50212[1]",
-   "case": "2026타경50212",
-   "item_no": 1,
-   "court": "서울서부지방법원",
-   "auction_id": "C32EZPGY",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
   },
   {
    "key": "2026타경50243[1]",
@@ -7320,6 +7815,15 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경50353[1]",
+   "case": "2026타경50353",
+   "item_no": 1,
+   "court": "서울서부지방법원",
+   "auction_id": "C83SDZPW",
+   "bidding_date": "2026-12-15",
+   "category": "아파트"
+  },
+  {
    "key": "2026타경50364[1]",
    "case": "2026타경50364",
    "item_no": 1,
@@ -7338,6 +7842,24 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경50398[1]",
+   "case": "2026타경50398",
+   "item_no": 1,
+   "court": "서울서부지방법원",
+   "auction_id": "C47EBBGJ",
+   "bidding_date": "2026-12-15",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경50434[1]",
+   "case": "2026타경50434",
+   "item_no": 1,
+   "court": "서울서부지방법원",
+   "auction_id": "C56MTLKG",
+   "bidding_date": "2026-12-15",
+   "category": "오피스텔"
+  },
+  {
    "key": "2026타경50447[1]",
    "case": "2026타경50447",
    "item_no": 1,
@@ -7353,6 +7875,15 @@
    "court": "서울서부지방법원",
    "auction_id": "C16DKSWS",
    "bidding_date": "2026-12-08",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경50462[1]",
+   "case": "2026타경50462",
+   "item_no": 1,
+   "court": "서울서부지방법원",
+   "auction_id": "C87XAMVP",
+   "bidding_date": "2026-12-15",
    "category": "아파트"
   },
   {
@@ -7389,6 +7920,15 @@
    "court": "서울서부지방법원",
    "auction_id": "C96FSABL",
    "bidding_date": "2026-12-08",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2026타경50583[1]",
+   "case": "2026타경50583",
+   "item_no": 1,
+   "court": "서울서부지방법원",
+   "auction_id": "C04RHCTW",
+   "bidding_date": "2026-12-15",
    "category": "오피스텔"
   },
   {
@@ -7482,21 +8022,21 @@
    "category": "오피스텔"
   },
   {
+   "key": "2026타경5068[1]",
+   "case": "2026타경5068",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C11EGOML",
+   "bidding_date": "2026-12-15",
+   "category": "오피스텔"
+  },
+  {
    "key": "2026타경50703[1]",
    "case": "2026타경50703",
    "item_no": 1,
    "court": "서울서부지방법원",
    "auction_id": "C55NVEUP",
    "bidding_date": "2026-12-08",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경50724[1]",
-   "case": "2026타경50724",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C61TXWYS",
-   "bidding_date": "2026-12-15",
    "category": "아파트"
   },
   {
@@ -7572,15 +8112,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경50882[1]",
-   "case": "2026타경50882",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C30JKEWU",
-   "bidding_date": "2026-12-04",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경50903[1]",
    "case": "2026타경50903",
    "item_no": 1,
@@ -7599,12 +8130,30 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경5106[1]",
+   "case": "2026타경5106",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C59YZERQ",
+   "bidding_date": "2026-12-15",
+   "category": "오피스텔"
+  },
+  {
    "key": "2026타경51213[1]",
    "case": "2026타경51213",
    "item_no": 1,
    "court": "성남지원",
    "auction_id": "C17TMSEF",
    "bidding_date": "2026-12-07",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경51317[1]",
+   "case": "2026타경51317",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C05FMOHB",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -7622,7 +8171,7 @@
    "item_no": 1,
    "court": "수원지방법원",
    "auction_id": "C20HOUGK",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -7649,8 +8198,17 @@
    "item_no": 1,
    "court": "수원지방법원",
    "auction_id": "C83OBSBR",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
+  },
+  {
+   "key": "2026타경5242[1]",
+   "case": "2026타경5242",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C68HDDYN",
+   "bidding_date": "2026-12-15",
+   "category": "오피스텔"
   },
   {
    "key": "2026타경5252[1]",
@@ -7695,6 +8253,15 @@
    "court": "서울남부지방법원",
    "auction_id": "C07EIYNR",
    "bidding_date": "2026-12-16",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2026타경5338[1]",
+   "case": "2026타경5338",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C05HTLQF",
+   "bidding_date": "2026-12-15",
    "category": "오피스텔"
   },
   {
@@ -7743,6 +8310,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2026타경5582[1]",
+   "case": "2026타경5582",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C24SEYMT",
+   "bidding_date": "2026-12-16",
+   "category": "오피스텔"
+  },
+  {
    "key": "2026타경5593[1]",
    "case": "2026타경5593",
    "item_no": 1,
@@ -7759,6 +8335,15 @@
    "auction_id": "C58SYAGL",
    "bidding_date": "2027-01-12",
    "category": "아파트"
+  },
+  {
+   "key": "2026타경5617[1]",
+   "case": "2026타경5617",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C94RJTDV",
+   "bidding_date": "2026-12-16",
+   "category": "오피스텔"
   },
   {
    "key": "2026타경5639[1]",
@@ -7820,7 +8405,7 @@
    "item_no": 1,
    "court": "서울중앙지방법원",
    "auction_id": "C34UMOAO",
-   "bidding_date": "2026-12-02",
+   "bidding_date": "",
    "category": "아파트"
   },
   {
@@ -7887,6 +8472,15 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경6386[1]",
+   "case": "2026타경6386",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C62SCLJM",
+   "bidding_date": "2026-12-16",
+   "category": "오피스텔"
+  },
+  {
    "key": "2026타경6391[1]",
    "case": "2026타경6391",
    "item_no": 1,
@@ -7914,21 +8508,12 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경6550[1]",
-   "case": "2026타경6550",
-   "item_no": 1,
-   "court": "서울남부지방법원",
-   "auction_id": "C41DOISH",
-   "bidding_date": "2026-12-10",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경68[1]",
    "case": "2026타경68",
    "item_no": 1,
    "court": "서울서부지방법원",
    "auction_id": "C37KYQCE",
-   "bidding_date": "",
+   "bidding_date": "2026-12-15",
    "category": "아파트"
   },
   {
@@ -7939,6 +8524,15 @@
    "auction_id": "C43PMSOC",
    "bidding_date": "2027-01-14",
    "category": "아파트"
+  },
+  {
+   "key": "2026타경93[1]",
+   "case": "2026타경93",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C27URAHK",
+   "bidding_date": "2026-12-16",
+   "category": "오피스텔"
   }
  ]
 }
