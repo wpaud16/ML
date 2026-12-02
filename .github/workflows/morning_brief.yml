@@ -32,6 +32,12 @@ jobs:
         run: |
           git fetch -q --depth=1 origin main
           if [ "${{ github.event_name }}" = "schedule" ] && git cat-file -e origin/main:brief/sent/$(TZ=Asia/Seoul date +%F).txt 2>/dev/null; then echo "이미 보냄"; echo "skip=1" >> $GITHUB_OUTPUT; fi
+          # 2026-12-02 사용자 요청: GitHub 예약이 15시간 넘게 밀려 새벽 02시에 그날 메일을 먼저 보낸 일 → 예약 실행은 그날 노트북 예약 시각(schedule.json) 전엔 안 보냄
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            T=$(git show origin/main:local_runner/schedule.json 2>/dev/null | python3 -c "import json,sys; print((json.loads(sys.stdin.buffer.read().decode('utf-8-sig')).get('brief') or {}).get('time') or '07:30')" 2>/dev/null || echo 07:30)
+            NOW=$(TZ=Asia/Seoul date +%H:%M)
+            if [[ "$NOW" < "$T" ]]; then echo "예약 시각 $T 전($NOW) → 안 보냄"; echo "skip=1" >> $GITHUB_OUTPUT; fi
+          fi
 
   brief:
     needs: check
