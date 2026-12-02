@@ -23,8 +23,20 @@ up/down 은 각각 2~4개, week 는 3~6개, themes 는 2~3개. 휴장이었다�
 
 
 def _parse(txt):
-    m = re.search(r'\{.*\}', txt or '', re.S)
-    return json.loads(m.group()) if m else None
+    """응답 속 첫 JSON 객체. (2026-12-03) 탐욕 정규식은 JSON 뒤에 '}' 가 들어간 설명이 붙으면
+    'Extra data' 오류로 해설이 통째로 빠졌음 → 여는 괄호마다 raw_decode 로 시도, 'kr' 있는 것 우선."""
+    txt = txt or ''
+    dec, first = json.JSONDecoder(), None
+    for m in re.finditer(r'\{', txt):
+        try:
+            obj, _ = dec.raw_decode(txt, m.start())
+        except ValueError:
+            continue
+        if isinstance(obj, dict):
+            if 'kr' in obj or 'us' in obj:
+                return obj
+            first = first or obj
+    return first
 
 
 def cli_json(prompt, timeout=900, tag='claude cli'):
@@ -70,8 +82,9 @@ def market_summary(today, numbers_text):
         if r.stop_reason == 'refusal':
             print('claude: refusal'); return None
         txt = ''.join(b.text for b in r.content if b.type == 'text')
-        m = re.search(r'\{.*\}', txt, re.S)
-        out = json.loads(m.group())
+        out = _parse(txt)
+        if not out:
+            raise ValueError('JSON 없음')
         print('claude ok:', r.model, r.usage.input_tokens, r.usage.output_tokens)
         return out
     except Exception as e:  # 크레딧 소진·한도 초과 등 — 해설만 비우고 계속

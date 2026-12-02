@@ -102,11 +102,27 @@ def git(*args, check=True):
     return run([GIT, *args], check=check, timeout=300)
 
 
+def fix_conflict():
+    """(2026-12-03) 겹친 작업(night 진행 중 outfit·brief 시작)의 pull --autostash 가 되돌리기 충돌을 남기면
+    이후 커밋이 전부 막혀 메일 발송 기록이 안 올라가고 Actions 가 한 번 더 보냄 → 충돌 파일은 노트북 쪽 값으로 정리."""
+    u = [f for f in git('diff', '--name-only', '--diff-filter=U', check=False)[1].splitlines() if f.strip()]
+    if not u:
+        return
+    log(f'충돌 파일 {len(u)}개 → 노트북 값으로 정리')
+    git('checkout', '--theirs', '--', *u, check=False)
+    git('reset', '-q', check=False)
+    top = git('stash', 'list', '-1', '--format=%gs', check=False)[1].strip()
+    if top == 'autostash':
+        git('stash', 'drop', '-q', check=False)
+
+
 def pull():
+    fix_conflict()
     for n in range(3):
         if git('pull', '--rebase', '--autostash', '-X', 'theirs', 'origin', 'main', check=False)[0] == 0:
             return
         git('rebase', '--abort', check=False)
+        fix_conflict()
         time.sleep(15)
     log('pull 실패 → 현재 사본으로 진행')
 
@@ -114,6 +130,7 @@ def pull():
 def push(paths, msg):
     if ARGS.test:
         log('테스트 → push 생략'); return
+    fix_conflict()
     git('add', '-A', '--', *paths, check=False)
     if git('diff', '--cached', '--quiet', check=False)[0] == 0:
         log('변경 없음 → 커밋 생략'); return
@@ -122,6 +139,7 @@ def push(paths, msg):
         if git('pull', '--rebase', '--autostash', '-X', 'theirs', 'origin', 'main', check=False)[0] == 0 and git('push', 'origin', 'HEAD:main', check=False)[0] == 0:
             log(f'push 완료 ({n})'); return
         git('rebase', '--abort', check=False)
+        fix_conflict()
         time.sleep(10)
     raise RuntimeError('push 실패 (5회)')
 
