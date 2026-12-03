@@ -157,7 +157,7 @@ def _fit(name, tr, T):
             if mtr.sum() >= 40:
                 sub[c] = Ridge(alpha=10.0).fit(Ztr[mtr], y[mtr], sample_weight=None if wt is None else wt[mtr])
         f = dict(kind=kind, cols=cols, med=med, sc=sc, cc=cc, km=km, ridge=Ridge(alpha=3.0).fit(Ztr, y, sample_weight=wt), sub=sub)
-    if len(_FIT) > 64:
+    if len(_FIT) > 2000:   # (2026-12-03) 64 → 2000: 기일이 30개 넘게 섞이면 4모델×기일 > 64 라 매번 비워져 물건마다 다시 학습(밤 배치 4시간 초과)
         _FIT.clear()
     _FIT[key] = f
     return f
@@ -502,6 +502,22 @@ def calibrate_bidders(start='2024-07-01'):
     print({k: len(v) for k, v in pools.items()}, 'mape', cfg['bidder_resid']['mape'], 'n', cfg['bidder_resid']['n'])
 
 
+_QFIT = {}   # (2026-12-03) 예상 입찰 인원 분위 모델 캐시 — 학습 자료·기일이 같으면 물건마다 같은 학습(3개)을 반복하던 것
+
+
+def _bid_quant(trb, T):
+    key = (len(trb), str(trb.date.max()), str(pd.Timestamp(T)), float(trb.bidders.sum()))
+    if key not in _QFIT:
+        X = prep(trb)[S4]; mdn = X.median()
+        wt = np.exp(-((pd.Timestamp(T) - trb.date).dt.days.values) / 365); y = np.log(trb.bidders.values)
+        qm = {k: HistGradientBoostingRegressor(loss='quantile', quantile=qq, max_iter=200, learning_rate=0.04, max_depth=3,
+                                               min_samples_leaf=25, random_state=0).fit(X.fillna(mdn), y, sample_weight=wt)
+              for k, qq in [('p25', .25), ('p50', .5), ('p75', .75)]}
+        if len(_QFIT) > 500: _QFIT.clear()
+        _QFIT[key] = (qm, mdn)
+    return _QFIT[key]
+
+
 def bidder_scenarios(df, row, T, low, mkt, adj=0.0, cfg=None, anchor_won=None):
     """입찰 인원별 낙찰확률 40~60% 입찰가 + 중앙값 + 예상 입찰 인원(25~75% 범위).
     anchor_won (2026-11-28 사용자 결정 A안): 종합 50% 가격(원). 예상 인원 정확한 값(예: 15명)의 50% 가격이 이 값이 되도록
@@ -529,13 +545,9 @@ def bidder_scenarios(df, row, T, low, mkt, adj=0.0, cfg=None, anchor_won=None):
             if len(pool) < 30: pool = br['all']
             by_prob[f'{n}명'] = {f'{q}%': round(price_at(pool, zc, q / 100) / 1e8, 2) for q in PROB_LEVELS}
             med[f'{n}명'] = round(max(low, mkt * np.exp(zc)) / 1e8, 2)
-        X = prep(trb)[S4]; mdn = X.median(); xr = prep(row)[S4].fillna(mdn)
-        wt = np.exp(-((pd.Timestamp(T) - trb.date).dt.days.values) / 365); y = np.log(trb.bidders.values)
-        est = {}
-        for k, qq in [('p25', .25), ('p50', .5), ('p75', .75)]:
-            m = HistGradientBoostingRegressor(loss='quantile', quantile=qq, max_iter=200, learning_rate=0.04, max_depth=3,
-                                              min_samples_leaf=25, random_state=0).fit(X.fillna(mdn), y, sample_weight=wt)
-            est[k] = max(1, int(round(float(np.exp(m.predict(xr)[0])))))
+        qm, mdn = _bid_quant(trb, T)
+        xr = prep(row)[S4].fillna(mdn)
+        est = {k: max(1, int(round(float(np.exp(m.predict(xr)[0]))))) for k, m in qm.items()}
         anchored = None
         if anchor_won:
             ne = est['p50']

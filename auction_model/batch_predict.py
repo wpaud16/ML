@@ -9,6 +9,10 @@
 """
 import nearby
 import json, os, re, sys, time, subprocess, urllib.parse
+import warnings   # (2026-12-03) 물건마다 같은 경고가 수만 줄 반복돼 밤 로그가 555MB → 결과와 무관한 경고는 끔
+warnings.filterwarnings('ignore', category=FutureWarning)
+warnings.filterwarnings('ignore', category=ResourceWarning)
+warnings.filterwarnings('ignore', message='.*sklearn.utils.parallel.delayed.*')
 from datetime import datetime, timezone, timedelta
 import numpy as np
 import pandas as pd
@@ -782,4 +786,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    # (2026-12-03) 랜덤포레스트(n_jobs=-1)가 한 줄 예측마다 스레드를 띄우면 sklearn 1.9 가 스레드마다 경고 필터를 초기화 →
+    # 경고가 수만 줄(로그 555MB) 쏟아지고 느려짐. 배치는 순서대로 실행 (결과는 같음: 나무별 난수는 실행 방식과 무관)
+    from joblib import parallel_config
+    with parallel_config(backend='sequential'):
+        main()
