@@ -3377,6 +3377,2148 @@
 "kb_name": "웅신미켈란의아침",
 "dist_m": 19,
 "sim": 1.0
+},
+"a5RfUPX": {
+"kb_id": 3869,
+"kb_name": "대림(4단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8RRDpy": {
+"kb_id": 20056,
+"kb_name": "이충부영(1,2,3단지)",
+"dist_m": 59,
+"sim": 1.0
+},
+"a6mxLMD": {
+"kb_id": 12749,
+"kb_name": "제이파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6glveV": {
+"kb_id": 1044083,
+"kb_name": "안성수창해뜨레(민간임대)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7dhSOW": {
+"kb_id": 15532,
+"kb_name": "금광포란재이너스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9hrfOb": {
+"kb_id": 37135,
+"kb_name": "민락엘레트",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2WtIYT": {
+"kb_id": 14037,
+"kb_name": "신도브래뉴",
+"dist_m": 267,
+"sim": 1.0
+},
+"a2qbJNW": {
+"kb_id": 36274,
+"kb_name": "동문",
+"dist_m": 68,
+"sim": 1.0
+},
+"a6rzjtW": {
+"kb_id": 4414,
+"kb_name": "호원가든",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8PCrsA": {
+"kb_id": 14277,
+"kb_name": "녹양힐스테이트",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7gtdnu": {
+"kb_id": 14037,
+"kb_name": "신도브래뉴",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5aYRnQ": {
+"kb_id": 33750,
+"kb_name": "의정부민락우미린더스카이",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3grwrY": {
+"kb_id": 345472,
+"kb_name": "고산수자인디에스티지(2단지)",
+"dist_m": 33,
+"sim": 1.0
+},
+"a6jVqWQ": {
+"kb_id": 13175,
+"kb_name": "극동스타클래스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5rddfH": {
+"kb_id": 4403,
+"kb_name": "건영",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5hkKSH": {
+"kb_id": 4400,
+"kb_name": "호원동삼익1차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7zmuWM": {
+"kb_id": 36428,
+"kb_name": "동원(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1klffY": {
+"kb_id": 12218,
+"kb_name": "주공그린빌(4단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0HexiP": {
+"kb_id": 4478,
+"kb_name": "송산주공(1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0vJYah": {
+"kb_id": 19975,
+"kb_name": "아크라티움(주상복합)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1XSyur": {
+"kb_id": 4436,
+"kb_name": "풍림",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0LSYqo": {
+"kb_id": 36605,
+"kb_name": "풍림,한국",
+"dist_m": 73,
+"sim": 1.0
+},
+"a7ZOtba": {
+"kb_id": 437816,
+"kb_name": "e편한세상신곡파크프라임",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8TOYdf": {
+"kb_id": 4402,
+"kb_name": "호원가든3차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4DUIPG": {
+"kb_id": 615709,
+"kb_name": "가능역하우스토리리버블리스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6AztKD": {
+"kb_id": 344349,
+"kb_name": "고산리슈빌포레",
+"dist_m": 1,
+"sim": 1.0
+},
+"a6vRAMk": {
+"kb_id": 4488,
+"kb_name": "현대",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3uULuC": {
+"kb_id": 4462,
+"kb_name": "추동",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7pwdwA": {
+"kb_id": 43635,
+"kb_name": "탑석센트럴자이",
+"dist_m": 167,
+"sim": 1.0
+},
+"a1fDCpR": {
+"kb_id": 42258,
+"kb_name": "고산디에트르에듀파크",
+"dist_m": 40,
+"sim": 1.0
+},
+"a3EBMyv": {
+"kb_id": 502555,
+"kb_name": "더샵리듬시티",
+"dist_m": 6,
+"sim": 1.0
+},
+"a3dkeeN": {
+"kb_id": 4461,
+"kb_name": "신곡은하수",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3Jknqc": {
+"kb_id": 4425,
+"kb_name": "한승",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3xlxjA": {
+"kb_id": 4015,
+"kb_name": "주공",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6sAxSW": {
+"kb_id": 4033,
+"kb_name": "극동",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7ZlvnY": {
+"kb_id": 43657,
+"kb_name": "더베이프리미엄",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9BzZiI": {
+"kb_id": 14743,
+"kb_name": "짜임(세창)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3wfjdQ": {
+"kb_id": 14881,
+"kb_name": "호계아크로리버",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2ERRGO": {
+"kb_id": 4761,
+"kb_name": "한가람(신라)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1ujHxJ": {
+"kb_id": 4079,
+"kb_name": "현대",
+"dist_m": 83,
+"sim": 1.0
+},
+"a6xfEDj": {
+"kb_id": 45200,
+"kb_name": "삼성원시티",
+"dist_m": 2,
+"sim": 1.0
+},
+"a7pxYbl": {
+"kb_id": 12390,
+"kb_name": "비산삼성래미안",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9eWHYH": {
+"kb_id": 4839,
+"kb_name": "그린타운(한신)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8BPEaK": {
+"kb_id": 12768,
+"kb_name": "역곡1동e편한세상(2차)",
+"dist_m": 0,
+"sim": 0.78
+},
+"a1DADUy": {
+"kb_id": 22009,
+"kb_name": "리첸시아중동",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0ynltq": {
+"kb_id": 4851,
+"kb_name": "중동대림",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9xVAiZ": {
+"kb_id": 3222,
+"kb_name": "두산",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5jOUmu": {
+"kb_id": 4857,
+"kb_name": "꿈동산(신안)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6GkFIE": {
+"kb_id": 36123,
+"kb_name": "고덕국제신도시포레스트자이",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8OPTDm": {
+"kb_id": 31163,
+"kb_name": "부천옥길자이",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1BWXFU": {
+"kb_id": 18005,
+"kb_name": "풍남",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8okGOB": {
+"kb_id": 3243,
+"kb_name": "신영",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5KdQSd": {
+"kb_id": 3259,
+"kb_name": "서원",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6bdMem": {
+"kb_id": 42364,
+"kb_name": "철산센트럴푸르지오",
+"dist_m": 5,
+"sim": 1.0
+},
+"a1IiIiw": {
+"kb_id": 44549,
+"kb_name": "대준블루온3(주상복합)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4hzrGG": {
+"kb_id": 28643,
+"kb_name": "평택용이금호어울림1단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0NNjrT": {
+"kb_id": 14494,
+"kb_name": "우림필유",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9ThDfj": {
+"kb_id": 5064,
+"kb_name": "현대",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8WyIhB": {
+"kb_id": 29497,
+"kb_name": "힐스테이트송담",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6dkkUQ": {
+"kb_id": 14496,
+"kb_name": "도곡마을1단지모아미래도",
+"dist_m": 0,
+"sim": 0.63
+},
+"a5LBkRy": {
+"kb_id": 5049,
+"kb_name": "동산",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3FwfLL": {
+"kb_id": 49007,
+"kb_name": "호반써밋고덕국제신도시에듀파크",
+"dist_m": 8,
+"sim": 1.0
+},
+"a3gSqzo": {
+"kb_id": 5000,
+"kb_name": "주공(평택군문1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6ioZRX": {
+"kb_id": 5077,
+"kb_name": "아주1차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9qYtcd": {
+"kb_id": 25597,
+"kb_name": "부영사랑으로1차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9DFNhK": {
+"kb_id": 25653,
+"kb_name": "서재자이",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6oNfik": {
+"kb_id": 4871,
+"kb_name": "에이스(2차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9HXmCP": {
+"kb_id": 14497,
+"kb_name": "도곡마을2단지모아미래도",
+"dist_m": 0,
+"sim": 0.63
+},
+"a2NLLWx": {
+"kb_id": 4999,
+"kb_name": "주공(평택군문2단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3ShWUl": {
+"kb_id": 46604,
+"kb_name": "이안힐시티타워2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1ywTSS": {
+"kb_id": 23908,
+"kb_name": "지산코아루",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4ZvZcE": {
+"kb_id": 28644,
+"kb_name": "평택용이금호어울림2단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7LDbUj": {
+"kb_id": 46675,
+"kb_name": "고덕국제신도시리슈빌레이크파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9TxgyL": {
+"kb_id": 33190,
+"kb_name": "평택효성해링턴플레이스2단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0wiMCT": {
+"kb_id": 12648,
+"kb_name": "명지미래힐(1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2uCSsK": {
+"kb_id": 21159,
+"kb_name": "이충e-편한세상",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4hmlLn": {
+"kb_id": 5059,
+"kb_name": "현대",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2QToua": {
+"kb_id": 5054,
+"kb_name": "영광",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7lnUmQ": {
+"kb_id": 27981,
+"kb_name": "이편한세상평택",
+"dist_m": 0,
+"sim": 0.86
+},
+"a5idiIl": {
+"kb_id": 24023,
+"kb_name": "청북풍림아이원",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9QvBrh": {
+"kb_id": 34555,
+"kb_name": "평택지제역동문디이스트4단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7kUlzo": {
+"kb_id": 31536,
+"kb_name": "힐스테이트평택",
+"dist_m": 1,
+"sim": 1.0
+},
+"a8pEpKd": {
+"kb_id": 5009,
+"kb_name": "태산",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4WDnNr": {
+"kb_id": 29387,
+"kb_name": "평택청북한양수자인",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3cmlKC": {
+"kb_id": 5005,
+"kb_name": "동아동백",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9bJnuI": {
+"kb_id": 13334,
+"kb_name": "이화마을건영캐스빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0qVKPt": {
+"kb_id": 5079,
+"kb_name": "제일.",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9HZatd": {
+"kb_id": 1060642,
+"kb_name": "평택고덕국제신도시디에트르리비에르",
+"dist_m": 1,
+"sim": 1.0
+},
+"a0TOyPg": {
+"kb_id": 33222,
+"kb_name": "평택센트럴자이3단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1CdtXr": {
+"kb_id": 36115,
+"kb_name": "고덕국제도시파라곤",
+"dist_m": 0,
+"sim": 0.95
+},
+"a8xDJhW": {
+"kb_id": 5069,
+"kb_name": "한일",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3tZtZH": {
+"kb_id": 5071,
+"kb_name": "라이프",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4iXkLb": {
+"kb_id": 5036,
+"kb_name": "우경",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6bcUUL": {
+"kb_id": 312930,
+"kb_name": "고덕국제신도시아너스",
+"dist_m": 46,
+"sim": 1.0
+},
+"a7PoMJa": {
+"kb_id": 378593,
+"kb_name": "평택역경남아너스빌디아트",
+"dist_m": 19,
+"sim": 1.0
+},
+"a8sEhkt": {
+"kb_id": 15179,
+"kb_name": "그린빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2jsvqL": {
+"kb_id": 13545,
+"kb_name": "평택장당우미이노스빌(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5KKkoy": {
+"kb_id": 5037,
+"kb_name": "태평",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7MOZQX": {
+"kb_id": 21943,
+"kb_name": "평택롯데캐슬",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5SMttz": {
+"kb_id": 13403,
+"kb_name": "동신아름마을",
+"dist_m": 0,
+"sim": 0.8
+},
+"a4qdMcE": {
+"kb_id": 45611,
+"kb_name": "고덕국제신도시파라곤에듀포레",
+"dist_m": 123,
+"sim": 1.0
+},
+"a1SmHXO": {
+"kb_id": 5007,
+"kb_name": "LG덕동",
+"dist_m": 0,
+"sim": 0.5
+},
+"a2rZDkC": {
+"kb_id": 30021,
+"kb_name": "평택소사벌중흥S-클래스에코시티",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1uUopm": {
+"kb_id": 26715,
+"kb_name": "동두천에코휴먼빌2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0YWtTv": {
+"kb_id": 22074,
+"kb_name": "지행역휴먼빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6Vlglt": {
+"kb_id": 20403,
+"kb_name": "부영(3단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2wenRt": {
+"kb_id": 20404,
+"kb_name": "부영(6단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0fIpDt": {
+"kb_id": 4882,
+"kb_name": "보산주공.",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4gRvSm": {
+"kb_id": 43593,
+"kb_name": "동두천센트레빌",
+"dist_m": 10,
+"sim": 1.0
+},
+"a6crmbY": {
+"kb_id": 23460,
+"kb_name": "부영(1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2MCdEU": {
+"kb_id": 3979,
+"kb_name": "본오2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2jKyNd": {
+"kb_id": 3972,
+"kb_name": "신우",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7dZjer": {
+"kb_id": 3973,
+"kb_name": "요진",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6Qcnjx": {
+"kb_id": 13532,
+"kb_name": "안산고잔6차푸르지오",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9zYuZj": {
+"kb_id": 3990,
+"kb_name": "현대",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5EkRgh": {
+"kb_id": 15155,
+"kb_name": "안산고잔9차푸르지오",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2WYOSQ": {
+"kb_id": 34576,
+"kb_name": "그랑시티자이(주거복합)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7mcwzM": {
+"kb_id": 22587,
+"kb_name": "송전마을세광엔리치타워",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4wKEpm": {
+"kb_id": 38250,
+"kb_name": "천년가리더스카이",
+"dist_m": 114,
+"sim": 1.0
+},
+"a2nCLEp": {
+"kb_id": 3960,
+"kb_name": "한양3차산호",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6CEMnK": {
+"kb_id": 25412,
+"kb_name": "윤창",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3kxjZt": {
+"kb_id": 34161,
+"kb_name": "디엠씨호반베르디움더포레2단지",
+"dist_m": 3,
+"sim": 0.8
+},
+"a0cuTno": {
+"kb_id": 13462,
+"kb_name": "내안애양우",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2UAeIj": {
+"kb_id": 2790,
+"kb_name": "달빛(2단지부영)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5jXiWX": {
+"kb_id": 378998,
+"kb_name": "도래울센트럴더힐",
+"dist_m": 1,
+"sim": 1.0
+},
+"a6mYZuG": {
+"kb_id": 2774,
+"kb_name": "윤창",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6IvJic": {
+"kb_id": 28098,
+"kb_name": "신원마을1단지우남퍼스트빌(A-1블록)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2MUGAW": {
+"kb_id": 12597,
+"kb_name": "토당동금강KCC",
+"dist_m": 0,
+"sim": 0.93
+},
+"a3rAIXa": {
+"kb_id": 20489,
+"kb_name": "숲속마을(8단지)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a9whCdE": {
+"kb_id": 4690,
+"kb_name": "강촌마을(라이프)",
+"dist_m": 0,
+"sim": 0.44
+},
+"a6CGhWo": {
+"kb_id": 16183,
+"kb_name": "위시티일산자이2단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3kGPZM": {
+"kb_id": 13394,
+"kb_name": "동문(3단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9OwgdU": {
+"kb_id": 28195,
+"kb_name": "일산요진와이시티",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4NGoQE": {
+"kb_id": 2630,
+"kb_name": "중산마을1단지두산",
+"dist_m": 0,
+"sim": 0.88
+},
+"a9JNaLg": {
+"kb_id": 16188,
+"kb_name": "위시티휴먼빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9xAzyC": {
+"kb_id": 4693,
+"kb_name": "백마마을(삼성)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a1lPKYu": {
+"kb_id": 297400,
+"kb_name": "백송(대우,벽산)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4zdlfx": {
+"kb_id": 12510,
+"kb_name": "청원네이쳐빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7BkbrQ": {
+"kb_id": 16184,
+"kb_name": "위시티일산자이4단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6djRhY": {
+"kb_id": 2635,
+"kb_name": "중산마을7단지코오롱",
+"dist_m": 0,
+"sim": 0.89
+},
+"a8nXEra": {
+"kb_id": 22573,
+"kb_name": "일산두산위브더제니스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6QIouy": {
+"kb_id": 2712,
+"kb_name": "동양라파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8AGIbh": {
+"kb_id": 2681,
+"kb_name": "큰마을대림(현대)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2fVrni": {
+"kb_id": 12052,
+"kb_name": "덕이동태영",
+"dist_m": 0,
+"sim": 0.89
+},
+"a4meVlj": {
+"kb_id": 2709,
+"kb_name": "킨텍스자이",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3LVZpi": {
+"kb_id": 2684,
+"kb_name": "탄현마을(3단지부영)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a4uknjb": {
+"kb_id": 12511,
+"kb_name": "일산동양",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3CgKCV": {
+"kb_id": 2682,
+"kb_name": "탄현마을(주은2차)",
+"dist_m": 0,
+"sim": 0.33
+},
+"a8hKoxd": {
+"kb_id": 2667,
+"kb_name": "삼성",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1TOsyy": {
+"kb_id": 2673,
+"kb_name": "탄현마을(삼익)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a9GwKBy": {
+"kb_id": 16189,
+"kb_name": "하이파크시티일산파밀리에2단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9IuCKd": {
+"kb_id": 22060,
+"kb_name": "하이파크시티일산아이파크1단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6zWTdW": {
+"kb_id": 2660,
+"kb_name": "미주(5차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4ZTZRp": {
+"kb_id": 3156,
+"kb_name": "덕소주공3단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4wvpxf": {
+"kb_id": 44437,
+"kb_name": "오남쌍용스윗닷홈지티(1단지)",
+"dist_m": 0,
+"sim": 0.72
+},
+"a0GHUxQ": {
+"kb_id": 14097,
+"kb_name": "호평마을우림필유",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6fJCfU": {
+"kb_id": 19978,
+"kb_name": "진접역신안인스빌",
+"dist_m": 134,
+"sim": 1.0
+},
+"a6oRwUu": {
+"kb_id": 13355,
+"kb_name": "평내마을중흥에스클래스(3단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7HxQIY": {
+"kb_id": 22456,
+"kb_name": "별내신도시대원칸타빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1wsOIN": {
+"kb_id": 3080,
+"kb_name": "한신그린(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2Spcph": {
+"kb_id": 16093,
+"kb_name": "남양주양지e-편한세상1단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2ZqDsW": {
+"kb_id": 3093,
+"kb_name": "마석건영",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2RagqV": {
+"kb_id": 3049,
+"kb_name": "라인그린",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1RFZig": {
+"kb_id": 3052,
+"kb_name": "효성타운",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7aELcY": {
+"kb_id": 15005,
+"kb_name": "원동e-편한세상2단지",
+"dist_m": 0,
+"sim": 0.76
+},
+"a1evXCu": {
+"kb_id": 4891,
+"kb_name": "오산운암1단지주공",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0ahNNr": {
+"kb_id": 4906,
+"kb_name": "삼익수청",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5WvWmH": {
+"kb_id": 30703,
+"kb_name": "오산시티자이2단지",
+"dist_m": 0,
+"sim": 0.9
+},
+"a1pnbkK": {
+"kb_id": 16004,
+"kb_name": "오산고현아이파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7aKoCm": {
+"kb_id": 4896,
+"kb_name": "한주",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5wjceI": {
+"kb_id": 24092,
+"kb_name": "세교센트럴파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6XBIbK": {
+"kb_id": 20073,
+"kb_name": "세교데시앙포레",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6dnbSR": {
+"kb_id": 3817,
+"kb_name": "삼호가든",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0ReRUv": {
+"kb_id": 3850,
+"kb_name": "진주마을풍림1차아이원",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0cqWde": {
+"kb_id": 22562,
+"kb_name": "고창마을한양수자인리버팰리스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8AWaYa": {
+"kb_id": 31333,
+"kb_name": "시흥배곧신도시이지더원2차에듀그린",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7ezIsC": {
+"kb_id": 3890,
+"kb_name": "화성",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1mZXTc": {
+"kb_id": 47947,
+"kb_name": "유승한내들퍼스트파크",
+"dist_m": 35,
+"sim": 1.0
+},
+"a1pVXEs": {
+"kb_id": 33179,
+"kb_name": "시흥배곧중흥에스-클래스",
+"dist_m": 0,
+"sim": 0.86
+},
+"a2hZHtU": {
+"kb_id": 3863,
+"kb_name": "한일",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1bXicq": {
+"kb_id": 3727,
+"kb_name": "극동",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0eSdhu": {
+"kb_id": 3881,
+"kb_name": "서해(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2tLfPC": {
+"kb_id": 33366,
+"kb_name": "시흥은계호반써밋플레이스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6yDRPc": {
+"kb_id": 32126,
+"kb_name": "은계센트럴타운",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4fVNTF": {
+"kb_id": 345376,
+"kb_name": "진말대우,우성",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3aIsYJ": {
+"kb_id": 12612,
+"kb_name": "청솔",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8aElsG": {
+"kb_id": 43439,
+"kb_name": "시흥시청역트리플포레",
+"dist_m": 28,
+"sim": 1.0
+},
+"a0WXyYe": {
+"kb_id": 34721,
+"kb_name": "호반써밋더숲",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2iWaxW": {
+"kb_id": 49138,
+"kb_name": "시화엠티브이호반써밋더퍼스트오션",
+"dist_m": 1,
+"sim": 0.77
+},
+"a4UVsCK": {
+"kb_id": 15070,
+"kb_name": "월곶4차풍림아이원",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7TFxdt": {
+"kb_id": 13305,
+"kb_name": "월곶3차풍림아이원",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4joxJR": {
+"kb_id": 3874,
+"kb_name": "모아",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5TvjsF": {
+"kb_id": 3771,
+"kb_name": "경신",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2nyzwa": {
+"kb_id": 3872,
+"kb_name": "동보",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7ANeAL": {
+"kb_id": 33791,
+"kb_name": "시흥배곧C1호반써밋플레이스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0elgTd": {
+"kb_id": 2931,
+"kb_name": "대흥",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4RYOxU": {
+"kb_id": 24485,
+"kb_name": "삼성마을(휴먼시아5단지)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a1igQHL": {
+"kb_id": 12805,
+"kb_name": "해모로",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1zVlis": {
+"kb_id": 4350,
+"kb_name": "원효",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5ccLYu": {
+"kb_id": 35084,
+"kb_name": "의왕백운해링턴플레이스3단지",
+"dist_m": 0,
+"sim": 0.86
+},
+"a2lgAao": {
+"kb_id": 35086,
+"kb_name": "의왕백운해링턴플레이스5단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7tIeqZ": {
+"kb_id": 4157,
+"kb_name": "진우",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4jtPOb": {
+"kb_id": 4165,
+"kb_name": "인정프린스(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9kosgQ": {
+"kb_id": 4171,
+"kb_name": "동아",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2LMNZY": {
+"kb_id": 4169,
+"kb_name": "인정멜로디",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5QywTB": {
+"kb_id": 14973,
+"kb_name": "라이프타워",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9isaOE": {
+"kb_id": 32123,
+"kb_name": "e편한세상용인한숲시티6단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4dUBDd": {
+"kb_id": 23005,
+"kb_name": "신동백롯데캐슬에코1단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0pwAHL": {
+"kb_id": 4290,
+"kb_name": "동성",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2auruc": {
+"kb_id": 12922,
+"kb_name": "초원마을성원상떼빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2wihzM": {
+"kb_id": 13010,
+"kb_name": "수원동마을쌍용스윗닷홈",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0akkoB": {
+"kb_id": 4333,
+"kb_name": "삼성쉐르빌구성역플랫폼시티",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0FsYMI": {
+"kb_id": 12892,
+"kb_name": "강남마을코오롱하늘채(5단지)",
+"dist_m": 0,
+"sim": 0.87
+},
+"a5zDDhG": {
+"kb_id": 12945,
+"kb_name": "자봉마을써니밸리",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1hzJbg": {
+"kb_id": 12086,
+"kb_name": "보라마을현대모닝사이드",
+"dist_m": 116,
+"sim": 1.0
+},
+"a9JOXci": {
+"kb_id": 12567,
+"kb_name": "강남마을한라비발디",
+"dist_m": 0,
+"sim": 0.86
+},
+"a1FVApL": {
+"kb_id": 15977,
+"kb_name": "공세호수마을공세성원상떼레이크뷰",
+"dist_m": 0,
+"sim": 0.93
+},
+"a6pUeOj": {
+"kb_id": 15978,
+"kb_name": "흥덕마을11단지경남아너스빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6uCRcZ": {
+"kb_id": 15285,
+"kb_name": "해든마을동문굿모닝힐",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7wiOac": {
+"kb_id": 12772,
+"kb_name": "강남마을자연앤(6단지)",
+"dist_m": 0,
+"sim": 0.82
+},
+"a2ZGydt": {
+"kb_id": 4293,
+"kb_name": "고매세원기흥",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9yzkxP": {
+"kb_id": 383946,
+"kb_name": "해오름마을3단지제일풍경채그랑베뉴2차",
+"dist_m": 20,
+"sim": 1.0
+},
+"a5WcjqK": {
+"kb_id": 46900,
+"kb_name": "e편한세상운정어반프라임",
+"dist_m": 29,
+"sim": 1.0
+},
+"a9gthAl": {
+"kb_id": 22228,
+"kb_name": "가람마을4단지한양수자인",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3upUJT": {
+"kb_id": 32313,
+"kb_name": "힐스테이트운정",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1JqvfF": {
+"kb_id": 4553,
+"kb_name": "해솔마을2단지월드메르디앙",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3oXuKY": {
+"kb_id": 25236,
+"kb_name": "한빛마을7단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9nMxGm": {
+"kb_id": 24481,
+"kb_name": "산내마을6단지한라비발디",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1VAnph": {
+"kb_id": 14019,
+"kb_name": "청석마을대원효성",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0qCyEv": {
+"kb_id": 22309,
+"kb_name": "가람마을10단지동양엔파트월드메르디앙",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9NEYke": {
+"kb_id": 45974,
+"kb_name": "운정신도시파크푸르지오",
+"dist_m": 33,
+"sim": 1.0
+},
+"a6pwaQN": {
+"kb_id": 352636,
+"kb_name": "파주운정신도시디에트르더클래스",
+"dist_m": 11,
+"sim": 1.0
+},
+"a3dwiRz": {
+"kb_id": 15267,
+"kb_name": "진흥소슬마을",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3RhQNX": {
+"kb_id": 29502,
+"kb_name": "파주한양수자인리버팰리스",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4KBZqN": {
+"kb_id": 4551,
+"kb_name": "산내마을8단지월드메르디앙",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3OgfKx": {
+"kb_id": 4552,
+"kb_name": "산내마을11단지현대아이파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1SyHfL": {
+"kb_id": 22189,
+"kb_name": "가람마을9단지남양휴튼",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9IpRbq": {
+"kb_id": 4535,
+"kb_name": "그린시티동문",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8EnGeC": {
+"kb_id": 22583,
+"kb_name": "동광모닝스카이",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1CVaFK": {
+"kb_id": 12973,
+"kb_name": "새꽃마을뜨란채",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3iVWqc": {
+"kb_id": 25209,
+"kb_name": "해솔마을7단지롯데캐슬",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3BTpFT": {
+"kb_id": 50505,
+"kb_name": "운정센트레빌",
+"dist_m": 6,
+"sim": 1.0
+},
+"a4DIYwD": {
+"kb_id": 4931,
+"kb_name": "현대(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1GZYrh": {
+"kb_id": 23270,
+"kb_name": "설봉2차푸르지오",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7OgRvC": {
+"kb_id": 23292,
+"kb_name": "주은다솜",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9mARGH": {
+"kb_id": 4968,
+"kb_name": "현대5차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2ulWxf": {
+"kb_id": 13757,
+"kb_name": "현진에버빌1차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3zYkjF": {
+"kb_id": 4942,
+"kb_name": "이천안흥주공",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5sttwY": {
+"kb_id": 29653,
+"kb_name": "이천설봉KCC스위첸",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3JVmSm": {
+"kb_id": 22497,
+"kb_name": "현대성우오스타4단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0hVLvk": {
+"kb_id": 4952,
+"kb_name": "대호3차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4QMZvu": {
+"kb_id": 5156,
+"kb_name": "삼성(쉐르빌)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4DJAlD": {
+"kb_id": 32793,
+"kb_name": "안성아양시티프라디움",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5Mdnsc": {
+"kb_id": 5148,
+"kb_name": "대우,경남",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3lyuVU": {
+"kb_id": 21178,
+"kb_name": "디자인시티블루밍",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0IYmxA": {
+"kb_id": 5155,
+"kb_name": "주은풍림",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2yAYXJ": {
+"kb_id": 32855,
+"kb_name": "안성당왕지구삼정그린코아더베스트",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2oNIWE": {
+"kb_id": 22398,
+"kb_name": "동광(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3UnByp": {
+"kb_id": 13350,
+"kb_name": "쌍용스윗닷홈",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8qPpUI": {
+"kb_id": 21468,
+"kb_name": "태산1차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5jGJXl": {
+"kb_id": 32731,
+"kb_name": "안성푸르지오",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0Leame": {
+"kb_id": 25871,
+"kb_name": "신라",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6QoxTo": {
+"kb_id": 22399,
+"kb_name": "안성중리동광2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8NXrsU": {
+"kb_id": 384591,
+"kb_name": "안성센트럴파밀리에",
+"dist_m": 13,
+"sim": 1.0
+},
+"a4TDvUq": {
+"kb_id": 39474,
+"kb_name": "안성공도우방아이유쉘",
+"dist_m": 15,
+"sim": 1.0
+},
+"a4NwbDf": {
+"kb_id": 28702,
+"kb_name": "안성롯데캐슬",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9tsOBQ": {
+"kb_id": 5153,
+"kb_name": "송정그린빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0TwCvi": {
+"kb_id": 5142,
+"kb_name": "아양주공(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8BhcZF": {
+"kb_id": 13342,
+"kb_name": "안성부영",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1cCHHa": {
+"kb_id": 490539,
+"kb_name": "e편한세상안성그랑루체",
+"dist_m": 28,
+"sim": 1.0
+},
+"a9tEjvO": {
+"kb_id": 2996,
+"kb_name": "전원마을(월드3단지)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a5aXXxP": {
+"kb_id": 322145,
+"kb_name": "김포마송1차대방엘리움센트럴파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8ChuCv": {
+"kb_id": 22585,
+"kb_name": "한강현대성우오스타",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6qBcIr": {
+"kb_id": 3014,
+"kb_name": "북변대우",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0yObyG": {
+"kb_id": 24985,
+"kb_name": "풍경마을한강한라비발디",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0tNxzC": {
+"kb_id": 21739,
+"kb_name": "풍무자이(1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1HOnWi": {
+"kb_id": 38971,
+"kb_name": "한강메트로자이3단지",
+"dist_m": 13,
+"sim": 1.0
+},
+"a2mbwkb": {
+"kb_id": 26163,
+"kb_name": "풍경마을래미안한강2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5nLkHd": {
+"kb_id": 22980,
+"kb_name": "한강힐스테이트",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5KupCY": {
+"kb_id": 15472,
+"kb_name": "수기마을힐스테이트1단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4PVzzq": {
+"kb_id": 23276,
+"kb_name": "중봉마을신안실크밸리(3차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7pvvQw": {
+"kb_id": 24437,
+"kb_name": "김포양촌금빛마을자연앤데시앙",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4loPJq": {
+"kb_id": 21913,
+"kb_name": "초당마을우남퍼스트빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2vfkJd": {
+"kb_id": 23156,
+"kb_name": "양곡더숲",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3sbCOg": {
+"kb_id": 21769,
+"kb_name": "풍무자이(2단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4fkqzI": {
+"kb_id": 2997,
+"kb_name": "전원마을(월드1단지)",
+"dist_m": 0,
+"sim": 0.36
+},
+"a8UyVAE": {
+"kb_id": 23155,
+"kb_name": "김포한강신원아침도시고다니마을",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5gKrfn": {
+"kb_id": 21768,
+"kb_name": "오스타파라곤1단지",
+"dist_m": 0,
+"sim": 0.78
+},
+"a7PzoJi": {
+"kb_id": 21714,
+"kb_name": "오스타파라곤3단지",
+"dist_m": 0,
+"sim": 0.78
+},
+"a6jpafa": {
+"kb_id": 34983,
+"kb_name": "호반베르디움더레이크2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0tMirm": {
+"kb_id": 26792,
+"kb_name": "은여울마을경남아너스빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9YObfa": {
+"kb_id": 26649,
+"kb_name": "한강신도시롯데캐슬",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2jOMnK": {
+"kb_id": 34984,
+"kb_name": "호반베르디움더레이크3차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8ZbRrn": {
+"kb_id": 15620,
+"kb_name": "고창마을반도유보라",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0TDtUz": {
+"kb_id": 21713,
+"kb_name": "오스타파라곤2단지",
+"dist_m": 0,
+"sim": 0.78
+},
+"a6jcGlU": {
+"kb_id": 3011,
+"kb_name": "풍무리삼용",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7fIMfK": {
+"kb_id": 15596,
+"kb_name": "초당마을우미린",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6vzddw": {
+"kb_id": 34828,
+"kb_name": "김포풍무꿈에그린더포레듀5단지",
+"dist_m": 0,
+"sim": 0.67
+},
+"a2PiOnl": {
+"kb_id": 39361,
+"kb_name": "호반베르디움더퍼스트",
+"dist_m": 18,
+"sim": 1.0
+},
+"a5wQzVF": {
+"kb_id": 525180,
+"kb_name": "한강센트럴블루힐",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1uZGrU": {
+"kb_id": 5119,
+"kb_name": "쌍용(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9jljqg": {
+"kb_id": 5121,
+"kb_name": "곤지암2차쌍용",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6uMgNb": {
+"kb_id": 5101,
+"kb_name": "동성1차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6NQmNV": {
+"kb_id": 5098,
+"kb_name": "쌍령현대(1차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0hefWg": {
+"kb_id": 12400,
+"kb_name": "양벌리세양청마루",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1bEIbT": {
+"kb_id": 30978,
+"kb_name": "힐스테이트태전(5지구C6블럭)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0ZiHqv": {
+"kb_id": 5110,
+"kb_name": "대주파크빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2FBfUn": {
+"kb_id": 50236,
+"kb_name": "초월역한라비발디",
+"dist_m": 74,
+"sim": 1.0
+},
+"a5FOYeG": {
+"kb_id": 13990,
+"kb_name": "동안마을(3단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1MnAtL": {
+"kb_id": 48487,
+"kb_name": "양주옥정유림노르웨이숲",
+"dist_m": 13,
+"sim": 1.0
+},
+"a5RVwry": {
+"kb_id": 5163,
+"kb_name": "양주한승",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2RzTOE": {
+"kb_id": 21694,
+"kb_name": "동화6차옥시죤",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2yQtkw": {
+"kb_id": 5175,
+"kb_name": "대교산과내",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4GZRgG": {
+"kb_id": 5184,
+"kb_name": "융보",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0iKZho": {
+"kb_id": 45778,
+"kb_name": "옥정중앙역중흥에스-클래스센텀시티3블록",
+"dist_m": 26,
+"sim": 1.0
+},
+"a4ZvgcR": {
+"kb_id": 49652,
+"kb_name": "양주옥정신도시한신더휴",
+"dist_m": 2,
+"sim": 1.0
+},
+"a4MuzKn": {
+"kb_id": 25877,
+"kb_name": "양주서희스타힐스2단지",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3khzzF": {
+"kb_id": 427817,
+"kb_name": "이편한세상덕정역더스카이",
+"dist_m": 0,
+"sim": 0.92
+},
+"a9XANMu": {
+"kb_id": 27189,
+"kb_name": "더레이크원",
+"dist_m": 2,
+"sim": 1.0
+},
+"a8hSIfW": {
+"kb_id": 18708,
+"kb_name": "금광",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2JXJfc": {
+"kb_id": 50009,
+"kb_name": "양주옥정신도시제일풍경채레이크시티1단지",
+"dist_m": 32,
+"sim": 1.0
+},
+"a8yasdb": {
+"kb_id": 5181,
+"kb_name": "청담마을(주공4단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7gJYpu": {
+"kb_id": 14099,
+"kb_name": "양주자이(6단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5kZocs": {
+"kb_id": 5173,
+"kb_name": "가야(2차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9hmTTy": {
+"kb_id": 22368,
+"kb_name": "산내들마을우남퍼스트빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6XdZdB": {
+"kb_id": 5171,
+"kb_name": "가야(3차)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0HvpNj": {
+"kb_id": 24492,
+"kb_name": "일성트루엘",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6vamuz": {
+"kb_id": 19385,
+"kb_name": "태봉마을주공(3단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1injVc": {
+"kb_id": 49602,
+"kb_name": "포천모아엘가리더스파크",
+"dist_m": 22,
+"sim": 1.0
+},
+"a4eNvoL": {
+"kb_id": 42434,
+"kb_name": "포천송우서희스타힐스",
+"dist_m": 52,
+"sim": 1.0
+},
+"a4nAVyS": {
+"kb_id": 16073,
+"kb_name": "이안여주강변",
+"dist_m": 0,
+"sim": 1.0
+},
+"a1ypmBW": {
+"kb_id": 49797,
+"kb_name": "여주역금호어울림베르티스",
+"dist_m": 37,
+"sim": 1.0
+},
+"a4qaZwN": {
+"kb_id": 14996,
+"kb_name": "동남",
+"dist_m": 0,
+"sim": 1.0
+},
+"a0QclPz": {
+"kb_id": 21470,
+"kb_name": "삼진",
+"dist_m": 0,
+"sim": 1.0
+},
+"a3YXjRH": {
+"kb_id": 15733,
+"kb_name": "양평미르젠",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2BMQfk": {
+"kb_id": 16115,
+"kb_name": "향남시범넓은들마을향남지웰2차",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8aFAvi": {
+"kb_id": 15784,
+"kb_name": "넓은들마을에일린의뜰",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5lXkqM": {
+"kb_id": 15785,
+"kb_name": "살구꽃마을화성파크드림",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9EZeoz": {
+"kb_id": 45014,
+"kb_name": "송산그린시티5차노블랜드리버파크",
+"dist_m": 24,
+"sim": 1.0
+},
+"a0JGjpu": {
+"kb_id": 15639,
+"kb_name": "살구꽃마을대방노블랜드",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6fVwTW": {
+"kb_id": 14086,
+"kb_name": "화성발안우림필유",
+"dist_m": 0,
+"sim": 1.0
+},
+"a8OPCsI": {
+"kb_id": 21653,
+"kb_name": "남양우림필유",
+"dist_m": 0,
+"sim": 1.0
+},
+"a6gkcUR": {
+"kb_id": 45910,
+"kb_name": "화성시청역센트럴파크스타힐스3단지",
+"dist_m": 1,
+"sim": 1.0
+},
+"a6stnEy": {
+"kb_id": 23069,
+"kb_name": "봉담휴먼빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5daJqO": {
+"kb_id": 15547,
+"kb_name": "휴먼시아동화마을(5단지)",
+"dist_m": 0,
+"sim": 0.84
+},
+"a4dUCoK": {
+"kb_id": 5237,
+"kb_name": "한신",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4aNxvO": {
+"kb_id": 15347,
+"kb_name": "호수마을동문굿모닝힐",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9Uhmjr": {
+"kb_id": 15507,
+"kb_name": "신창비바패밀리(1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a5oPUfC": {
+"kb_id": 38245,
+"kb_name": "e편한세상신봉담",
+"dist_m": 53,
+"sim": 1.0
+},
+"a0YSjeO": {
+"kb_id": 13113,
+"kb_name": "천산스카이빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7oWiNw": {
+"kb_id": 37599,
+"kb_name": "봉담한신더휴에듀파크",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4HrBxl": {
+"kb_id": 5257,
+"kb_name": "남수원현대",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4rylmz": {
+"kb_id": 5245,
+"kb_name": "남수원두산",
+"dist_m": 0,
+"sim": 1.0
+},
+"a2phTxR": {
+"kb_id": 13787,
+"kb_name": "월드메르디앙(1단지)",
+"dist_m": 0,
+"sim": 1.0
+},
+"a9NJamf": {
+"kb_id": 18662,
+"kb_name": "가람채",
+"dist_m": 0,
+"sim": 1.0
+},
+"a7LLQtv": {
+"kb_id": 26586,
+"kb_name": "백의아느칸빌",
+"dist_m": 0,
+"sim": 1.0
+},
+"a4kEHIo": {
+"kb_id": 312530,
+"kb_name": "가평센트럴파크더스카이(주상복합)",
+"dist_m": 22,
+"sim": 1.0
 }
 },
 "area": {
@@ -5717,6 +7859,1594 @@
 "30916|19.1": {
 "area_id": 29789,
 "kb_area": 19.06
+},
+"3869|117.2": {
+"area_id": 52828,
+"kb_area": 117.25
+},
+"20056|50.0": {
+"area_id": 19384,
+"kb_area": 49.98
+},
+"12749|66.2": {
+"area_id": 12543,
+"kb_area": 66.19
+},
+"1044083|81.2": {
+"area_id": 1578818,
+"kb_area": 81.24
+},
+"1044083|59.4": {
+"area_id": 1578816,
+"kb_area": 59.4
+},
+"1044083|59.6": {
+"area_id": 1578817,
+"kb_area": 59.59
+},
+"15532|84.6": {
+"area_id": 103398,
+"kb_area": 84.62
+},
+"37135|51.9": {
+"area_id": 35965,
+"kb_area": 51.91
+},
+"14037|84.7": {
+"area_id": 61750,
+"kb_area": 84.99
+},
+"36274|77.5": {
+"area_id": 191240,
+"kb_area": 77.52
+},
+"4414|85.0": {
+"area_id": 53316,
+"kb_area": 84.96
+},
+"14277|60.0": {
+"area_id": 14051,
+"kb_area": 59.98
+},
+"14037|85.0": {
+"area_id": 61750,
+"kb_area": 84.99
+},
+"33750|85.0": {
+"area_id": 32603,
+"kb_area": 84.99
+},
+"345472|84.9": {
+"area_id": 1215600,
+"kb_area": 84.9
+},
+"13175|84.8": {
+"area_id": 60990,
+"kb_area": 84.83
+},
+"4403|84.9": {
+"area_id": 96272,
+"kb_area": 84.9
+},
+"4400|59.6": {
+"area_id": 4258,
+"kb_area": 59.59
+},
+"36428|59.9": {
+"area_id": 80946,
+"kb_area": 59.94
+},
+"12218|59.1": {
+"area_id": 60171,
+"kb_area": 59.06
+},
+"4478|59.4": {
+"area_id": 96312,
+"kb_area": 59.42
+},
+"19975|144.4": {
+"area_id": 66785,
+"kb_area": 144.37
+},
+"4436|84.8": {
+"area_id": 53335,
+"kb_area": 84.83
+},
+"36605|49.7": {
+"area_id": 1243661,
+"kb_area": 49.68
+},
+"437816|84.9": {
+"area_id": 1284849,
+"kb_area": 84.94
+},
+"4402|60.0": {
+"area_id": 4260,
+"kb_area": 59.97
+},
+"615709|55.0": {
+"area_id": 1413432,
+"kb_area": 54.99
+},
+"344349|59.8": {
+"area_id": 1227794,
+"kb_area": 59.84
+},
+"4488|71.2": {
+"area_id": 4346,
+"kb_area": 71.18
+},
+"4462|49.1": {
+"area_id": 4320,
+"kb_area": 49.14
+},
+"12218|59.7": {
+"area_id": 101135,
+"kb_area": 59.72
+},
+"43635|106.0": {
+"area_id": 217698,
+"kb_area": 105.98
+},
+"42258|85.0": {
+"area_id": 148823,
+"kb_area": 84.96
+},
+"502555|84.9": {
+"area_id": 1393252,
+"kb_area": 84.91
+},
+"4461|134.7": {
+"area_id": 53356,
+"kb_area": 134.73
+},
+"37135|59.9": {
+"area_id": 118471,
+"kb_area": 59.93
+},
+"4425|60.0": {
+"area_id": 4283,
+"kb_area": 59.98
+},
+"4015|84.8": {
+"area_id": 96055,
+"kb_area": 84.84
+},
+"4033|84.7": {
+"area_id": 3895,
+"kb_area": 84.69
+},
+"43657|61.9": {
+"area_id": 42414,
+"kb_area": 61.88
+},
+"14743|85.0": {
+"area_id": 62369,
+"kb_area": 84.95
+},
+"14881|122.4": {
+"area_id": 102929,
+"kb_area": 122.39
+},
+"4761|45.8": {
+"area_id": 129889,
+"kb_area": 45.8
+},
+"4079|123.6": {
+"area_id": 96095,
+"kb_area": 123.6
+},
+"45200|58.0": {
+"area_id": 88596,
+"kb_area": 58.04
+},
+"12390|114.6": {
+"area_id": 156208,
+"kb_area": 114.6
+},
+"45200|56.9": {
+"area_id": 43944,
+"kb_area": 56.87
+},
+"4839|133.1": {
+"area_id": 53709,
+"kb_area": 133.12
+},
+"12768|109.2": {
+"area_id": 173243,
+"kb_area": 109.14
+},
+"22009|140.6": {
+"area_id": 108035,
+"kb_area": 140.61
+},
+"4851|59.8": {
+"area_id": 4705,
+"kb_area": 59.79
+},
+"3222|84.9": {
+"area_id": 52274,
+"kb_area": 84.92
+},
+"4857|134.8": {
+"area_id": 96575,
+"kb_area": 134.79
+},
+"36123|84.6": {
+"area_id": 34960,
+"kb_area": 84.62
+},
+"31163|96.1": {
+"area_id": 179313,
+"kb_area": 96.13
+},
+"18005|48.9": {
+"area_id": 17421,
+"kb_area": 48.87
+},
+"3243|51.0": {
+"area_id": 3110,
+"kb_area": 51.0
+},
+"3259|67.0": {
+"area_id": 95615,
+"kb_area": 66.96
+},
+"42364|85.0": {
+"area_id": 148878,
+"kb_area": 84.99
+},
+"44549|46.7": {
+"area_id": 149936,
+"kb_area": 46.7
+},
+"28643|85.0": {
+"area_id": 112516,
+"kb_area": 84.99
+},
+"44549|29.9": {
+"area_id": 43297,
+"kb_area": 29.84
+},
+"14494|85.0": {
+"area_id": 14264,
+"kb_area": 84.98
+},
+"5064|63.3": {
+"area_id": 4918,
+"kb_area": 63.29
+},
+"29497|85.0": {
+"area_id": 163414,
+"kb_area": 84.95
+},
+"14496|60.0": {
+"area_id": 14266,
+"kb_area": 59.97
+},
+"5049|59.4": {
+"area_id": 129984,
+"kb_area": 59.4
+},
+"49007|84.4": {
+"area_id": 126632,
+"kb_area": 84.43
+},
+"5000|49.4": {
+"area_id": 53853,
+"kb_area": 49.43
+},
+"5077|60.0": {
+"area_id": 96708,
+"kb_area": 59.95
+},
+"25597|60.0": {
+"area_id": 24528,
+"kb_area": 59.96
+},
+"25653|85.0": {
+"area_id": 218814,
+"kb_area": 84.95
+},
+"4871|84.7": {
+"area_id": 53741,
+"kb_area": 84.72
+},
+"14497|60.0": {
+"area_id": 14267,
+"kb_area": 59.97
+},
+"5064|85.0": {
+"area_id": 96702,
+"kb_area": 84.98
+},
+"4999|60.0": {
+"area_id": 53852,
+"kb_area": 59.96
+},
+"46604|56.5": {
+"area_id": 45335,
+"kb_area": 56.48
+},
+"23908|160.9": {
+"area_id": 109156,
+"kb_area": 160.9
+},
+"28644|85.0": {
+"area_id": 112517,
+"kb_area": 84.98
+},
+"46675|85.0": {
+"area_id": 45406,
+"kb_area": 84.99
+},
+"33190|84.8": {
+"area_id": 198531,
+"kb_area": 84.77
+},
+"12648|83.5": {
+"area_id": 12447,
+"kb_area": 83.45
+},
+"21159|101.9": {
+"area_id": 20456,
+"kb_area": 101.89
+},
+"44549|39.1": {
+"area_id": 88030,
+"kb_area": 39.11
+},
+"5059|84.6": {
+"area_id": 172062,
+"kb_area": 84.58
+},
+"5054|59.9": {
+"area_id": 53893,
+"kb_area": 59.94
+},
+"27981|85.0": {
+"area_id": 162739,
+"kb_area": 84.98
+},
+"5049|59.3": {
+"area_id": 53889,
+"kb_area": 59.28
+},
+"24023|84.8": {
+"area_id": 22983,
+"kb_area": 84.78
+},
+"34555|85.0": {
+"area_id": 190901,
+"kb_area": 84.97
+},
+"31536|73.5": {
+"area_id": 143379,
+"kb_area": 73.55
+},
+"5009|59.9": {
+"area_id": 4863,
+"kb_area": 59.91
+},
+"29387|85.0": {
+"area_id": 28282,
+"kb_area": 84.96
+},
+"34555|59.7": {
+"area_id": 116774,
+"kb_area": 59.71
+},
+"44549|42.1": {
+"area_id": 123552,
+"kb_area": 42.07
+},
+"5005|84.9": {
+"area_id": 53857,
+"kb_area": 84.9
+},
+"13334|85.0": {
+"area_id": 61129,
+"kb_area": 84.95
+},
+"5079|49.9": {
+"area_id": 4933,
+"kb_area": 49.94
+},
+"1060642|85.0": {
+"area_id": 1685183,
+"kb_area": 84.97
+},
+"20056|59.9": {
+"area_id": 106644,
+"kb_area": 59.94
+},
+"33222|72.6": {
+"area_id": 115834,
+"kb_area": 72.64
+},
+"36115|110.7": {
+"area_id": 117840,
+"kb_area": 110.68
+},
+"5069|59.3": {
+"area_id": 4923,
+"kb_area": 59.34
+},
+"5071|155.9": {
+"area_id": 96704,
+"kb_area": 155.94
+},
+"5036|84.6": {
+"area_id": 96684,
+"kb_area": 84.59
+},
+"312930|59.8": {
+"area_id": 1082908,
+"kb_area": 59.76
+},
+"378593|84.8": {
+"area_id": 1238632,
+"kb_area": 84.79
+},
+"15179|83.5": {
+"area_id": 14934,
+"kb_area": 83.49
+},
+"13545|84.9": {
+"area_id": 133409,
+"kb_area": 84.91
+},
+"5037|59.9": {
+"area_id": 4891,
+"kb_area": 59.91
+},
+"21943|118.3": {
+"area_id": 188010,
+"kb_area": 118.31
+},
+"13403|84.6": {
+"area_id": 13188,
+"kb_area": 84.63
+},
+"25653|84.9": {
+"area_id": 216941,
+"kb_area": 84.9
+},
+"45611|84.8": {
+"area_id": 44352,
+"kb_area": 84.79
+},
+"5007|101.6": {
+"area_id": 53859,
+"kb_area": 101.57
+},
+"30021|75.5": {
+"area_id": 28910,
+"kb_area": 75.52
+},
+"26715|85.0": {
+"area_id": 111165,
+"kb_area": 84.98
+},
+"22074|148.9": {
+"area_id": 108080,
+"kb_area": 148.93
+},
+"20403|85.0": {
+"area_id": 19721,
+"kb_area": 84.98
+},
+"20404|49.9": {
+"area_id": 19722,
+"kb_area": 49.84
+},
+"4882|39.7": {
+"area_id": 53751,
+"kb_area": 39.69
+},
+"43593|84.8": {
+"area_id": 149457,
+"kb_area": 84.81
+},
+"23460|85.0": {
+"area_id": 69727,
+"kb_area": 84.98
+},
+"3979|46.0": {
+"area_id": 3841,
+"kb_area": 46.05
+},
+"3972|151.7": {
+"area_id": 154313,
+"kb_area": 151.66
+},
+"3973|130.3": {
+"area_id": 154314,
+"kb_area": 130.29
+},
+"13532|141.9": {
+"area_id": 156571,
+"kb_area": 141.95
+},
+"3990|67.4": {
+"area_id": 52943,
+"kb_area": 67.38
+},
+"15155|101.9": {
+"area_id": 62739,
+"kb_area": 101.92
+},
+"34576|84.9": {
+"area_id": 190905,
+"kb_area": 84.9
+},
+"22587|107.9": {
+"area_id": 160585,
+"kb_area": 107.88
+},
+"38250|59.6": {
+"area_id": 37068,
+"kb_area": 59.65
+},
+"3960|42.6": {
+"area_id": 52916,
+"kb_area": 42.61
+},
+"25412|46.7": {
+"area_id": 24350,
+"kb_area": 46.71
+},
+"34161|70.9": {
+"area_id": 33013,
+"kb_area": 70.87
+},
+"13462|84.6": {
+"area_id": 13247,
+"kb_area": 84.59
+},
+"2790|59.6": {
+"area_id": 51899,
+"kb_area": 59.65
+},
+"378998|60.0": {
+"area_id": 1239303,
+"kb_area": 59.96
+},
+"2774|59.4": {
+"area_id": 2641,
+"kb_area": 59.4
+},
+"28098|65.0": {
+"area_id": 26999,
+"kb_area": 64.97
+},
+"12597|84.4": {
+"area_id": 60502,
+"kb_area": 84.37
+},
+"20489|59.7": {
+"area_id": 106939,
+"kb_area": 59.72
+},
+"4690|84.9": {
+"area_id": 129872,
+"kb_area": 84.93
+},
+"16183|163.2": {
+"area_id": 206895,
+"kb_area": 163.25
+},
+"13394|84.6": {
+"area_id": 13179,
+"kb_area": 84.61
+},
+"28195|90.3": {
+"area_id": 203814,
+"kb_area": 90.33
+},
+"2630|60.0": {
+"area_id": 51757,
+"kb_area": 59.97
+},
+"16188|117.2": {
+"area_id": 63676,
+"kb_area": 117.21
+},
+"4693|133.5": {
+"area_id": 53572,
+"kb_area": 133.47
+},
+"297400|69.3": {
+"area_id": 1213504,
+"kb_area": 69.33
+},
+"12510|79.9": {
+"area_id": 60425,
+"kb_area": 79.86
+},
+"16184|162.7": {
+"area_id": 174188,
+"kb_area": 162.7
+},
+"2635|135.0": {
+"area_id": 51762,
+"kb_area": 134.97
+},
+"22573|95.5": {
+"area_id": 138523,
+"kb_area": 95.5
+},
+"2712|129.9": {
+"area_id": 2579,
+"kb_area": 129.87
+},
+"2681|59.8": {
+"area_id": 2548,
+"kb_area": 59.82
+},
+"22573|59.9": {
+"area_id": 21768,
+"kb_area": 59.9
+},
+"12052|84.8": {
+"area_id": 11859,
+"kb_area": 84.79
+},
+"22573|120.8": {
+"area_id": 188176,
+"kb_area": 120.78
+},
+"2709|163.5": {
+"area_id": 95303,
+"kb_area": 163.45
+},
+"2684|46.6": {
+"area_id": 2551,
+"kb_area": 46.58
+},
+"22573|170.7": {
+"area_id": 207846,
+"kb_area": 170.72
+},
+"22573|94.4": {
+"area_id": 108422,
+"kb_area": 94.44
+},
+"12511|85.0": {
+"area_id": 60426,
+"kb_area": 84.97
+},
+"2681|84.7": {
+"area_id": 129149,
+"kb_area": 84.73
+},
+"2682|85.0": {
+"area_id": 51806,
+"kb_area": 84.95
+},
+"2667|84.8": {
+"area_id": 51793,
+"kb_area": 84.79
+},
+"22573|120.5": {
+"area_id": 160578,
+"kb_area": 120.48
+},
+"2673|60.0": {
+"area_id": 2540,
+"kb_area": 59.97
+},
+"16189|173.8": {
+"area_id": 195159,
+"kb_area": 173.77
+},
+"22060|127.9": {
+"area_id": 188046,
+"kb_area": 127.87
+},
+"2660|57.5": {
+"area_id": 51786,
+"kb_area": 57.5
+},
+"3156|60.0": {
+"area_id": 129329,
+"kb_area": 59.99
+},
+"44437|84.9": {
+"area_id": 43188,
+"kb_area": 84.87
+},
+"14097|85.0": {
+"area_id": 13871,
+"kb_area": 84.98
+},
+"16207|125.7": {
+"area_id": 186336,
+"kb_area": 125.72
+},
+"3106|85.0": {
+"area_id": 52180,
+"kb_area": 84.96
+},
+"19978|85.0": {
+"area_id": 66788,
+"kb_area": 84.98
+},
+"13355|121.8": {
+"area_id": 61147,
+"kb_area": 121.85
+},
+"22456|132.6": {
+"area_id": 160533,
+"kb_area": 132.57
+},
+"3080|85.0": {
+"area_id": 52157,
+"kb_area": 84.96
+},
+"16093|155.5": {
+"area_id": 157586,
+"kb_area": 155.49
+},
+"3093|59.8": {
+"area_id": 2960,
+"kb_area": 59.76
+},
+"3049|84.7": {
+"area_id": 52127,
+"kb_area": 84.68
+},
+"3052|84.8": {
+"area_id": 52130,
+"kb_area": 84.78
+},
+"15005|145.3": {
+"area_id": 218190,
+"kb_area": 145.28
+},
+"15005|85.0": {
+"area_id": 173758,
+"kb_area": 84.97
+},
+"15005|104.8": {
+"area_id": 206762,
+"kb_area": 104.83
+},
+"4891|84.8": {
+"area_id": 96600,
+"kb_area": 84.79
+},
+"4891|49.8": {
+"area_id": 129937,
+"kb_area": 49.76
+},
+"4906|84.7": {
+"area_id": 129940,
+"kb_area": 84.73
+},
+"30703|59.9": {
+"area_id": 29582,
+"kb_area": 59.91
+},
+"16004|84.9": {
+"area_id": 103768,
+"kb_area": 84.93
+},
+"4896|84.9": {
+"area_id": 4750,
+"kb_area": 84.87
+},
+"24092|84.7": {
+"area_id": 161060,
+"kb_area": 84.7
+},
+"20073|123.2": {
+"area_id": 220153,
+"kb_area": 123.18
+},
+"20073|123.1": {
+"area_id": 221443,
+"kb_area": 123.11
+},
+"3817|85.0": {
+"area_id": 52783,
+"kb_area": 84.98
+},
+"3850|33.0": {
+"area_id": 95935,
+"kb_area": 32.95
+},
+"22562|84.9": {
+"area_id": 108412,
+"kb_area": 84.88
+},
+"31333|85.0": {
+"area_id": 114499,
+"kb_area": 84.94
+},
+"3890|84.9": {
+"area_id": 3752,
+"kb_area": 84.9
+},
+"47947|104.4": {
+"area_id": 125921,
+"kb_area": 104.38
+},
+"33179|84.9": {
+"area_id": 78130,
+"kb_area": 84.86
+},
+"3863|84.8": {
+"area_id": 95943,
+"kb_area": 84.76
+},
+"3727|118.7": {
+"area_id": 95871,
+"kb_area": 118.65
+},
+"3881|85.0": {
+"area_id": 52840,
+"kb_area": 84.98
+},
+"33366|101.0": {
+"area_id": 115926,
+"kb_area": 101.02
+},
+"32126|84.5": {
+"area_id": 143712,
+"kb_area": 84.54
+},
+"345376|134.9": {
+"area_id": 1215654,
+"kb_area": 134.89
+},
+"12612|48.5": {
+"area_id": 12411,
+"kb_area": 48.45
+},
+"43439|60.0": {
+"area_id": 122808,
+"kb_area": 59.95
+},
+"34721|85.0": {
+"area_id": 33565,
+"kb_area": 84.96
+},
+"49138|84.9": {
+"area_id": 152310,
+"kb_area": 84.88
+},
+"15070|84.8": {
+"area_id": 14827,
+"kb_area": 84.84
+},
+"13305|84.8": {
+"area_id": 61103,
+"kb_area": 84.82
+},
+"3874|60.0": {
+"area_id": 52833,
+"kb_area": 59.97
+},
+"3771|57.7": {
+"area_id": 52741,
+"kb_area": 57.67
+},
+"3872|84.9": {
+"area_id": 95948,
+"kb_area": 84.94
+},
+"33791|85.0": {
+"area_id": 78652,
+"kb_area": 84.99
+},
+"2931|84.9": {
+"area_id": 52026,
+"kb_area": 84.86
+},
+"24485|119.9": {
+"area_id": 161215,
+"kb_area": 119.88
+},
+"2931|59.6": {
+"area_id": 95433,
+"kb_area": 59.61
+},
+"12805|84.9": {
+"area_id": 60675,
+"kb_area": 84.93
+},
+"4350|49.8": {
+"area_id": 4209,
+"kb_area": 49.77
+},
+"35084|84.9": {
+"area_id": 33925,
+"kb_area": 84.94
+},
+"35086|115.0": {
+"area_id": 165676,
+"kb_area": 114.97
+},
+"4157|84.8": {
+"area_id": 53091,
+"kb_area": 84.84
+},
+"4165|59.9": {
+"area_id": 53096,
+"kb_area": 59.93
+},
+"4171|84.9": {
+"area_id": 129676,
+"kb_area": 84.9
+},
+"4169|47.3": {
+"area_id": 4028,
+"kb_area": 47.32
+},
+"14973|59.8": {
+"area_id": 14733,
+"kb_area": 59.82
+},
+"32123|84.7": {
+"area_id": 215101,
+"kb_area": 84.65
+},
+"23005|199.3": {
+"area_id": 226411,
+"kb_area": 199.3
+},
+"4290|60.0": {
+"area_id": 4149,
+"kb_area": 60.0
+},
+"12922|164.6": {
+"area_id": 133114,
+"kb_area": 164.63
+},
+"13010|84.9": {
+"area_id": 12801,
+"kb_area": 84.87
+},
+"4333|184.4": {
+"area_id": 53241,
+"kb_area": 184.42
+},
+"4290|85.0": {
+"area_id": 53204,
+"kb_area": 84.97
+},
+"12892|85.0": {
+"area_id": 12683,
+"kb_area": 84.99
+},
+"12945|114.9": {
+"area_id": 60792,
+"kb_area": 114.86
+},
+"12086|84.8": {
+"area_id": 11892,
+"kb_area": 84.81
+},
+"12567|85.0": {
+"area_id": 60477,
+"kb_area": 84.95
+},
+"15977|189.0": {
+"area_id": 15709,
+"kb_area": 188.97
+},
+"15978|158.7": {
+"area_id": 134730,
+"kb_area": 158.64
+},
+"15285|84.9": {
+"area_id": 62857,
+"kb_area": 84.9
+},
+"12772|84.9": {
+"area_id": 12565,
+"kb_area": 84.89
+},
+"4293|59.5": {
+"area_id": 4152,
+"kb_area": 59.5
+},
+"383946|85.0": {
+"area_id": 1250659,
+"kb_area": 84.95
+},
+"46900|59.6": {
+"area_id": 45631,
+"kb_area": 59.62
+},
+"22228|119.8": {
+"area_id": 196576,
+"kb_area": 119.83
+},
+"32313|85.0": {
+"area_id": 198419,
+"kb_area": 84.96
+},
+"4553|60.0": {
+"area_id": 4411,
+"kb_area": 59.99
+},
+"25236|84.9": {
+"area_id": 161572,
+"kb_area": 84.94
+},
+"24481|60.0": {
+"area_id": 23428,
+"kb_area": 59.99
+},
+"14019|110.1": {
+"area_id": 13794,
+"kb_area": 110.12
+},
+"22309|59.9": {
+"area_id": 21545,
+"kb_area": 59.91
+},
+"45974|84.4": {
+"area_id": 150684,
+"kb_area": 84.42
+},
+"352636|85.0": {
+"area_id": 1230845,
+"kb_area": 84.96
+},
+"15267|85.0": {
+"area_id": 157185,
+"kb_area": 84.98
+},
+"29502|84.7": {
+"area_id": 74854,
+"kb_area": 84.65
+},
+"4551|148.0": {
+"area_id": 129795,
+"kb_area": 147.99
+},
+"4552|111.4": {
+"area_id": 53437,
+"kb_area": 111.35
+},
+"22189|120.6": {
+"area_id": 160419,
+"kb_area": 120.56
+},
+"4535|134.7": {
+"area_id": 96346,
+"kb_area": 134.66
+},
+"4551|117.4": {
+"area_id": 96356,
+"kb_area": 117.39
+},
+"22583|84.9": {
+"area_id": 69010,
+"kb_area": 84.93
+},
+"12973|85.0": {
+"area_id": 101627,
+"kb_area": 84.98
+},
+"25209|84.3": {
+"area_id": 110064,
+"kb_area": 84.33
+},
+"4535|134.9": {
+"area_id": 129788,
+"kb_area": 134.91
+},
+"50505|124.9": {
+"area_id": 221014,
+"kb_area": 124.93
+},
+"4931|52.9": {
+"area_id": 4785,
+"kb_area": 52.88
+},
+"23270|85.0": {
+"area_id": 22431,
+"kb_area": 84.95
+},
+"23292|49.5": {
+"area_id": 69587,
+"kb_area": 49.53
+},
+"4968|85.0": {
+"area_id": 53827,
+"kb_area": 84.96
+},
+"13757|60.0": {
+"area_id": 13534,
+"kb_area": 59.98
+},
+"4942|49.8": {
+"area_id": 53806,
+"kb_area": 49.77
+},
+"29653|84.9": {
+"area_id": 142287,
+"kb_area": 84.91
+},
+"22497|122.9": {
+"area_id": 138490,
+"kb_area": 122.94
+},
+"4952|59.3": {
+"area_id": 4806,
+"kb_area": 59.28
+},
+"5156|59.9": {
+"area_id": 5008,
+"kb_area": 59.85
+},
+"32793|85.0": {
+"area_id": 115536,
+"kb_area": 84.97
+},
+"5148|59.4": {
+"area_id": 5000,
+"kb_area": 59.34
+},
+"21178|101.7": {
+"area_id": 175992,
+"kb_area": 101.65
+},
+"1044083|84.3": {
+"area_id": 1578822,
+"kb_area": 84.35
+},
+"5155|39.4": {
+"area_id": 5007,
+"kb_area": 39.36
+},
+"32855|59.5": {
+"area_id": 31719,
+"kb_area": 59.54
+},
+"32855|59.6": {
+"area_id": 77854,
+"kb_area": 59.57
+},
+"22398|84.9": {
+"area_id": 68864,
+"kb_area": 84.92
+},
+"13350|84.9": {
+"area_id": 61142,
+"kb_area": 84.89
+},
+"21468|59.7": {
+"area_id": 68052,
+"kb_area": 59.67
+},
+"22398|59.9": {
+"area_id": 21613,
+"kb_area": 59.85
+},
+"32731|75.0": {
+"area_id": 115488,
+"kb_area": 74.96
+},
+"25871|35.3": {
+"area_id": 71659,
+"kb_area": 35.28
+},
+"22399|85.0": {
+"area_id": 21614,
+"kb_area": 84.95
+},
+"384591|84.8": {
+"area_id": 1251465,
+"kb_area": 84.79
+},
+"39474|84.5": {
+"area_id": 167147,
+"kb_area": 84.55
+},
+"28702|77.0": {
+"area_id": 197788,
+"kb_area": 77.03
+},
+"5153|60.0": {
+"area_id": 5005,
+"kb_area": 59.94
+},
+"5142|39.6": {
+"area_id": 4994,
+"kb_area": 39.61
+},
+"13342|48.9": {
+"area_id": 13128,
+"kb_area": 48.93
+},
+"1044083|84.2": {
+"area_id": 1578821,
+"kb_area": 84.2
+},
+"5153|85.0": {
+"area_id": 53983,
+"kb_area": 84.99
+},
+"490539|84.9": {
+"area_id": 1380572,
+"kb_area": 84.93
+},
+"39474|78.0": {
+"area_id": 120073,
+"kb_area": 78.04
+},
+"2996|165.0": {
+"area_id": 129266,
+"kb_area": 164.97
+},
+"322145|75.9": {
+"area_id": 1108651,
+"kb_area": 75.88
+},
+"22585|122.6": {
+"area_id": 138531,
+"kb_area": 122.61
+},
+"3014|60.0": {
+"area_id": 95484,
+"kb_area": 59.97
+},
+"24985|106.1": {
+"area_id": 139647,
+"kb_area": 106.07
+},
+"21739|84.7": {
+"area_id": 21015,
+"kb_area": 84.72
+},
+"38971|99.9": {
+"area_id": 166948,
+"kb_area": 99.86
+},
+"26163|85.0": {
+"area_id": 208231,
+"kb_area": 84.98
+},
+"22980|84.9": {
+"area_id": 176610,
+"kb_area": 84.94
+},
+"15472|84.8": {
+"area_id": 15219,
+"kb_area": 84.85
+},
+"23276|118.0": {
+"area_id": 108850,
+"kb_area": 118.01
+},
+"24437|84.5": {
+"area_id": 70400,
+"kb_area": 84.55
+},
+"21913|140.6": {
+"area_id": 176291,
+"kb_area": 140.56
+},
+"23156|84.9": {
+"area_id": 22323,
+"kb_area": 84.87
+},
+"21769|133.8": {
+"area_id": 107852,
+"kb_area": 133.78
+},
+"2997|84.2": {
+"area_id": 95469,
+"kb_area": 84.25
+},
+"23155|84.9": {
+"area_id": 108778,
+"kb_area": 84.92
+},
+"21913|126.0": {
+"area_id": 160279,
+"kb_area": 126.04
+},
+"21768|136.9": {
+"area_id": 207747,
+"kb_area": 136.93
+},
+"21714|157.4": {
+"area_id": 202862,
+"kb_area": 157.42
+},
+"34983|84.5": {
+"area_id": 145210,
+"kb_area": 84.46
+},
+"26792|74.8": {
+"area_id": 72487,
+"kb_area": 74.82
+},
+"26649|122.8": {
+"area_id": 189142,
+"kb_area": 122.84
+},
+"34984|84.9": {
+"area_id": 79695,
+"kb_area": 84.85
+},
+"26792|74.7": {
+"area_id": 25708,
+"kb_area": 74.65
+},
+"26649|84.8": {
+"area_id": 25565,
+"kb_area": 84.76
+},
+"15620|101.9": {
+"area_id": 15363,
+"kb_area": 101.87
+},
+"21713|154.2": {
+"area_id": 211459,
+"kb_area": 154.15
+},
+"3011|126.7": {
+"area_id": 95482,
+"kb_area": 126.69
+},
+"15596|106.6": {
+"area_id": 103449,
+"kb_area": 106.6
+},
+"34828|60.0": {
+"area_id": 33672,
+"kb_area": 59.95
+},
+"39361|102.0": {
+"area_id": 38167,
+"kb_area": 101.95
+},
+"525180|84.9": {
+"area_id": 1669296,
+"kb_area": 84.86
+},
+"5119|59.9": {
+"area_id": 4971,
+"kb_area": 59.89
+},
+"5121|84.8": {
+"area_id": 96732,
+"kb_area": 84.8
+},
+"5101|134.8": {
+"area_id": 96721,
+"kb_area": 134.76
+},
+"5098|104.7": {
+"area_id": 53934,
+"kb_area": 104.68
+},
+"12400|84.8": {
+"area_id": 60327,
+"kb_area": 84.84
+},
+"30978|72.9": {
+"area_id": 143077,
+"kb_area": 72.88
+},
+"5110|85.0": {
+"area_id": 4963,
+"kb_area": 84.99
+},
+"50236|63.0": {
+"area_id": 92915,
+"kb_area": 62.95
+},
+"13990|83.5": {
+"area_id": 133631,
+"kb_area": 83.45
+},
+"48487|85.0": {
+"area_id": 126285,
+"kb_area": 84.99
+},
+"5163|84.6": {
+"area_id": 5015,
+"kb_area": 84.59
+},
+"21694|85.0": {
+"area_id": 68252,
+"kb_area": 84.99
+},
+"5175|59.9": {
+"area_id": 5027,
+"kb_area": 59.85
+},
+"5184|81.3": {
+"area_id": 5036,
+"kb_area": 81.3
+},
+"45778|85.0": {
+"area_id": 89099,
+"kb_area": 84.97
+},
+"49652|97.1": {
+"area_id": 183936,
+"kb_area": 97.09
+},
+"25877|85.0": {
+"area_id": 188954,
+"kb_area": 84.95
+},
+"427817|59.9": {
+"area_id": 1261387,
+"kb_area": 59.89
+},
+"27189|75.0": {
+"area_id": 26099,
+"kb_area": 74.98
+},
+"18708|55.6": {
+"area_id": 65736,
+"kb_area": 55.59
+},
+"50009|84.9": {
+"area_id": 127277,
+"kb_area": 84.9
+},
+"5181|107.9": {
+"area_id": 96765,
+"kb_area": 107.9
+},
+"14099|84.9": {
+"area_id": 61804,
+"kb_area": 84.92
+},
+"5173|60.0": {
+"area_id": 5025,
+"kb_area": 59.97
+},
+"22368|84.8": {
+"area_id": 21587,
+"kb_area": 84.84
+},
+"5171|60.0": {
+"area_id": 5023,
+"kb_area": 59.97
+},
+"24492|114.0": {
+"area_id": 139354,
+"kb_area": 113.98
+},
+"19385|59.1": {
+"area_id": 66294,
+"kb_area": 59.06
+},
+"49602|59.2": {
+"area_id": 92406,
+"kb_area": 59.2
+},
+"19385|84.9": {
+"area_id": 196010,
+"kb_area": 84.88
+},
+"42434|68.9": {
+"area_id": 122150,
+"kb_area": 68.91
+},
+"16073|134.4": {
+"area_id": 103832,
+"kb_area": 134.37
+},
+"49797|84.9": {
+"area_id": 48442,
+"kb_area": 84.93
+},
+"14996|59.8": {
+"area_id": 14756,
+"kb_area": 59.77
+},
+"21470|57.1": {
+"area_id": 68054,
+"kb_area": 57.15
+},
+"15733|84.3": {
+"area_id": 15473,
+"kb_area": 84.26
+},
+"16115|84.8": {
+"area_id": 15840,
+"kb_area": 84.84
+},
+"15784|85.0": {
+"area_id": 103582,
+"kb_area": 84.97
+},
+"15785|84.9": {
+"area_id": 63294,
+"kb_area": 84.9
+},
+"45014|85.0": {
+"area_id": 123885,
+"kb_area": 84.99
+},
+"15639|85.0": {
+"area_id": 15382,
+"kb_area": 84.97
+},
+"14086|84.5": {
+"area_id": 102385,
+"kb_area": 84.49
+},
+"21653|101.4": {
+"area_id": 107762,
+"kb_area": 101.39
+},
+"45910|84.8": {
+"area_id": 169425,
+"kb_area": 84.8
+},
+"45910|75.8": {
+"area_id": 124511,
+"kb_area": 75.79
+},
+"23069|85.0": {
+"area_id": 22244,
+"kb_area": 84.95
+},
+"15547|84.8": {
+"area_id": 103411,
+"kb_area": 84.85
+},
+"5237|84.9": {
+"area_id": 130042,
+"kb_area": 84.92
+},
+"15347|85.0": {
+"area_id": 15096,
+"kb_area": 84.95
+},
+"15507|84.8": {
+"area_id": 63046,
+"kb_area": 84.78
+},
+"38245|60.0": {
+"area_id": 82527,
+"kb_area": 59.96
+},
+"13113|84.4": {
+"area_id": 12904,
+"kb_area": 84.42
+},
+"37599|60.0": {
+"area_id": 36428,
+"kb_area": 59.97
+},
+"5257|85.0": {
+"area_id": 54077,
+"kb_area": 84.98
+},
+"5245|84.9": {
+"area_id": 5097,
+"kb_area": 84.9
+},
+"13787|76.3": {
+"area_id": 13564,
+"kb_area": 76.28
+},
+"18662|58.7": {
+"area_id": 158959,
+"kb_area": 58.66
+},
+"26586|59.4": {
+"area_id": 72297,
+"kb_area": 59.35
+},
+"312530|75.0": {
+"area_id": 1081213,
+"kb_area": 74.97
 }
 }
 }
