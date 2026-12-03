@@ -11,7 +11,7 @@
   "checked": "2026-12-04",
   "result_url": "https://www.nabo.go.kr/ko/notice/noticeView.do?idx=9576&key=2507040044",
   "note": "명단에 없음",
-  "reported": false
+  "reported": true
  },
  {
   "key": "index.go.kr-quiz-2026-11",
@@ -53,7 +53,7 @@
   "checked": "2026-12-04",
   "result_url": "https://nongsaro.go.kr/portal/ps/psx/psxn/eventSurveyDtl.ps?colmnNo=156&infoNo=156&menuId=PS65355",
   "note": "비슷한 이름은 있지만 전화번호가 달라 보여요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://mcfamily.or.kr/posts/notice/15078",
@@ -193,7 +193,7 @@
   "checked": "2026-12-04",
   "result_url": "http://pf.kakao.com/_MTanX/115467541",
   "note": "명단에 없음",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://blog.naver.com/PostView.naver",
