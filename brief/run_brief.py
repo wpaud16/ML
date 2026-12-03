@@ -6,7 +6,6 @@ import google_api as g
 import auction_mail
 import market
 import claude_summary
-import cheongyak
 
 TO = os.environ.get('BRIEF_TO', 'wpaud16@naver.com')
 TEST = os.environ.get('TEST_MODE', '1') == '1'
@@ -18,11 +17,7 @@ def main():
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     label = f'{today.month}월 {today.day}일 ({WD[today.weekday()]})'
     fails, H, T = [], [], []
-    # 청약 웹 검색은 몇 분 걸려서 처음에 따로 시작 (2026-11-16)
-    import threading
-    cy = {}
-    cy_th = threading.Thread(target=lambda: cy.update(r=cheongyak.build(today)), daemon=True)
-    cy_th.start()
+    # 청약 알림은 2026-12-03 사용자 요청으로 메일에서 뺌 (cheongyak.py 는 남겨 둠)
 
     # 오늘의 문장·할 일은 2026-11-18부터 06:00 '생활' 메일(outfit/run_outfit.py)로 옮김. 이 메일은 '투자'(증시·경매).
     try:
@@ -40,12 +35,6 @@ def main():
         h, t, _ = auction_mail.build(today); H.append(h); T.append(t)
     except Exception:
         traceback.print_exc(); fails.append('경매 알림')
-
-    # 3b) 청약 알림 — 실패해도 한 줄만 (cheongyak.build 가 처리)
-    cy_th.join(timeout=int(os.environ.get('CHEONGYAK_TIMEOUT', '900')) + 60)
-    h, t = cy.get('r') or ('<div>' + cheongyak.FAIL + '</div>', cheongyak.FAIL)
-    if h:
-        H.append(h); T.append(t)
 
     top_h = top_t = ''
     if TEST:
