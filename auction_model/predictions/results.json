@@ -3648,7 +3648,7 @@
   "diff_basis": "추천"
  },
  "2024타경87791[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2024타경87791[1]",
   "auction_id": "C02KHVRW",
   "category": "아파트",
@@ -3677,8 +3677,8 @@
   "kb_manwon": 105000,
   "kb_date": "2026-11-27",
   "actual_manwon": 90899,
-  "bidders": null,
-  "second_manwon": null,
+  "bidders": 15,
+  "second_manwon": 87100,
   "diff_pct": 17.2,
   "band": "60% 초과",
   "band_basis": "▶",
@@ -4624,7 +4624,7 @@
   "kb_date": null
  },
  "2025타경104525[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2025타경104525[1]",
   "auction_id": "C53SHCCP",
   "category": "오피스텔",
@@ -4653,7 +4653,7 @@
   "kb_manwon": 44350,
   "kb_date": "2026-11-27",
   "actual_manwon": 38944,
-  "bidders": null,
+  "bidders": 1,
   "second_manwon": null,
   "diff_pct": 12.7,
   "band": "60% 초과",
@@ -14882,7 +14882,7 @@
   "kb_date": null
  },
  "2026타경100247[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경100247[1]",
   "auction_id": "C13VWSOO",
   "category": "오피스텔",
@@ -14911,7 +14911,7 @@
   "kb_manwon": 7900,
   "kb_date": "2026-11-27",
   "actual_manwon": 5024,
-  "bidders": null,
+  "bidders": 1,
   "second_manwon": null,
   "diff_pct": -2.3,
   "band": "40% 미만",
@@ -15165,7 +15165,7 @@
   "kb_date": "2026-11"
  },
  "2026타경100470[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경100470[1]",
   "auction_id": "C01PGSFB",
   "category": "오피스텔",
@@ -15194,8 +15194,8 @@
   "kb_manwon": 32000,
   "kb_date": "2026-11-27",
   "actual_manwon": 26955,
-  "bidders": null,
-  "second_manwon": null,
+  "bidders": 8,
+  "second_manwon": 26310,
   "diff_pct": 0.5,
   "band": "50~55%",
   "band_basis": "▶",
@@ -17676,7 +17676,7 @@
   "kb_date": "2026-11"
  },
  "2026타경20[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경20[1]",
   "auction_id": "C98LNGIU",
   "category": "오피스텔",
@@ -17705,8 +17705,8 @@
   "kb_manwon": 14050,
   "kb_date": "2026-11-27",
   "actual_manwon": 12200,
-  "bidders": null,
-  "second_manwon": null,
+  "bidders": 3,
+  "second_manwon": 11500,
   "diff_pct": 15.7,
   "band": "60% 초과",
   "band_basis": "▶",
@@ -20649,7 +20649,7 @@
   "kb_date": "2026-11"
  },
  "2026타경52232[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경52232[1]",
   "auction_id": "C83OBSBR",
   "category": "아파트",
@@ -20678,7 +20678,7 @@
   "kb_manwon": 38000,
   "kb_date": "2026-11-27",
   "actual_manwon": 37710,
-  "bidders": null,
+  "bidders": 1,
   "second_manwon": null,
   "diff_pct": -1.0,
   "band": "최저가 단일",
