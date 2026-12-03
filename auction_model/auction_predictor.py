@@ -100,6 +100,9 @@ def prep(d):
         R = rates.add(pd.DataFrame({'date': d['date'].values}, index=d.index))
         for c in ('bond1', 'bond1_chg6', 'bank', 'bank_chg6'): X[c] = R[c].values
     nb = d['bidders'] if 'bidders' in d else pd.Series(np.nan, index=d.index)
+    # 2026-12-03: 동네 경매 사례 (add_emd) — 같은 읍면동 최근 1년 log(낙찰가/시세) 중앙값·건수
+    X['emd_y'] = d['emd_y'].values if 'emd_y' in d else np.nan
+    X['emd_n'] = np.log1p(d['emd_n'].values) if 'emd_n' in d else np.nan
     X['l_bid'] = np.log(nb); X['bid1'] = (nb == 1).astype(float).where(nb.notna())
     X['bid2'] = (nb == 2).astype(float).where(nb.notna())
     return X
@@ -121,6 +124,10 @@ def with_rate(cols, new):
 # S1~S4(기준금리)는 인원·정확도 모델 등 다른 곳에서 그대로 씀.
 APT_RATE = ['bond1', 'bond1_chg6']
 MEMBERS = {'부스팅_감쇠': ('gb', with_rate(S4, APT_RATE), 365), '군집별회귀': ('cluster', with_rate(S1, APT_RATE), 365)}
+# 2026-12-03 사용자 결정: 동네 경매 사례 피처 추가 (백테스트 4.639% → 4.623%, dev/comp_bt.py '동네(둘다)')
+EMD_GB, EMD_CL = ['emd_y', 'emd_n'], ['emd_y']
+MEMBERS['부스팅_감쇠'] = ('gb', MEMBERS['부스팅_감쇠'][1] + EMD_GB, 365)
+MEMBERS['군집별회귀'] = ('cluster', MEMBERS['군집별회귀'][1] + EMD_CL, 365)
 ENSEMBLE = ['부스팅_감쇠', '군집별회귀']
 # 입찰 인원 시나리오 모델 (2026-11-02 백테스트 743건: 평균 오차 5.12% → 인원 알 때 4.07%)
 BID = ['l_bid', 'bid1', 'bid2']
@@ -184,7 +191,19 @@ def load_train():
     df = df.sort_values('date', kind='mergesort').reset_index(drop=True)   # 같은 날짜 행 순서 고정 (2026-11-05)
     df['seoul'] = (df.sd == '서울').astype(int)
     df['y'] = np.log(df.r_sell_mkt)
-    return df
+    return add_emd(df, df)
+
+
+def add_emd(rows, df, days=365):
+    """rows 에 동네 사례 피처(emd_y, emd_n): df 중 같은 시도·시군구·읍면동, 매각일 전 days 일 안 사례의 y 중앙값·건수."""
+    rows = rows.copy()
+    ys, ns = [], []
+    for r in rows[['date', 'sd', 'sgg', 'emd']].itertuples(index=False):
+        T = pd.Timestamp(r.date)
+        m = df[(df.date < T) & (df.date >= T - pd.Timedelta(days=days)) & (df.sd == r.sd) & (df.sgg == r.sgg) & (df.emd == r.emd)]
+        ys.append(float(m.y.median()) if len(m) else np.nan); ns.append(len(m))
+    rows['emd_y'] = ys; rows['emd_n'] = ns
+    return rows
 
 
 def recent_heat(df, seoul, T):
@@ -495,10 +514,10 @@ def calibrate_bidders(start='2024-07-01'):
     g = df.bidders[m].map(bid_group)
     pools = {str(k): [round(float(x), 5) for x in res[m][g == k].values] for k in BID_SCEN}
     allp = [round(float(x), 5) for x in res[m].values]
-    path = os.path.join(HERE, 'auction_config.json'); cfg = json.load(open(path))
+    path = os.path.join(HERE, 'auction_config.json'); cfg = json.load(open(path, encoding='utf-8'))
     cfg['bidder_resid'] = dict(built=str(pd.Timestamp.today().date()), pools=pools, all=allp,
                                mape=round(float(np.mean(np.abs(np.exp(res.dropna()) - 1)) * 100), 2), n=int(res.notna().sum()))
-    json.dump(cfg, open(path, 'w'), ensure_ascii=False, indent=1)
+    json.dump(cfg, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print({k: len(v) for k, v in pools.items()}, 'mape', cfg['bidder_resid']['mape'], 'n', cfg['bidder_resid']['n'])
 
 
@@ -524,7 +543,7 @@ def bidder_scenarios(df, row, T, low, mkt, adj=0.0, cfg=None, anchor_won=None):
     표 전체를 같은 비율로 이동 → 추천가와 ▶ 예상 인원 줄이 같아지고, 인원별 차이는 유지. 백테스트(dev/unify_bt 결과,
     아파트 751건): 추천가 오차 4.70% 그대로, 실제 인원을 알 때 인원표 오차 3.80→3.96%."""
     try:
-        cfg = cfg or json.load(open(os.path.join(HERE, 'auction_config.json')))
+        cfg = cfg or json.load(open(os.path.join(HERE, 'auction_config.json'), encoding='utf-8'))
         br = cfg.get('bidder_resid')
         tr = df[df.date < pd.Timestamp(T) + pd.Timedelta(days=1)]
         trb = tr[tr.bidders.notna()] if 'bidders' in tr else tr.iloc[:0]
@@ -649,10 +668,11 @@ def nodanji_row(pg, df, area=None):
 
 
 def predict_dict(danji, auction_id, df=None, cfg=None, prebuilt=None):
-    cfg = cfg or json.load(open(os.path.join(HERE, 'auction_config.json')))
+    cfg = cfg or json.load(open(os.path.join(HERE, 'auction_config.json'), encoding='utf-8'))
     df = load_train() if df is None else df
     row, info = prebuilt if prebuilt is not None else target_row(danji, auction_id, df)   # prebuilt = nodanji_row (2026-11-30)
     T = row.date.iloc[0]
+    row = add_emd(row, df)
     c_raw = float(np.mean([fit_predict(m, df, row, T)[0] for m in ENSEMBLE]))
     c_ens = c_raw
     g = f"{row.sd.iloc[0]} {row.sgg.iloc[0] or ''}"
@@ -780,9 +800,9 @@ def calibrate(start='2024-01-01'):
                bw=BW, calib_a=round(float(lr.coef_[0][0]), 5), calib_b=round(float(lr.intercept_[0]), 5),
                n_calib_pairs=len(H), mape_recent=round(float(np.mean(np.abs(np.exp(pool) - 1))) * 100, 2),
                resid_pool=[round(float(x), 5) for x in pool.values], sgg_adj=sgg_adj)
-    try: cfg['bidder_resid'] = json.load(open(os.path.join(HERE, 'auction_config.json'))).get('bidder_resid')
+    try: cfg['bidder_resid'] = json.load(open(os.path.join(HERE, 'auction_config.json'), encoding='utf-8')).get('bidder_resid')
     except Exception: pass
-    json.dump(cfg, open(os.path.join(HERE, 'auction_config.json'), 'w'), ensure_ascii=False, indent=1)
+    json.dump(cfg, open(os.path.join(HERE, 'auction_config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in cfg.items() if k not in ('resid_pool', 'bidder_resid')} | {'n_pool': len(cfg['resid_pool'])}, ensure_ascii=False))
 
 
