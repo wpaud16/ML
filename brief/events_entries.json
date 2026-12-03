@@ -7,10 +7,10 @@
   "entered": "2026-11-18",
   "announce": null,
   "where": null,
-  "status": "pending",
-  "checked": "2026-12-01",
-  "result_url": null,
-  "note": null,
+  "status": "lost",
+  "checked": "2026-12-04",
+  "result_url": "https://www.nabo.go.kr/ko/notice/noticeView.do?idx=9576&key=2507040044",
+  "note": "명단에 없음",
   "reported": false
  },
  {
@@ -49,10 +49,10 @@
   "entered": "2026-11-19",
   "announce": null,
   "where": "https://nongsaro.go.kr/portal/ps/psx/psxn/eventSurveyMain.ps?menuId=PS65355",
-  "status": "pending",
-  "checked": "2026-11-29",
-  "result_url": null,
-  "note": null,
+  "status": "manual",
+  "checked": "2026-12-04",
+  "result_url": "https://nongsaro.go.kr/portal/ps/psx/psxn/eventSurveyDtl.ps?colmnNo=156&infoNo=156&menuId=PS65355",
+  "note": "비슷한 이름은 있지만 전화번호가 달라 보여요",
   "reported": false
  },
  {
@@ -78,7 +78,7 @@
   "announce": "2026-11-26",
   "where": null,
   "status": "pending",
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -106,7 +106,7 @@
   "announce": "2026-11-30",
   "where": "https://blog.naver.com/kins20/224480163208",
   "status": "pending",
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -134,7 +134,7 @@
   "announce": "2026-12-04",
   "where": "문자(추첨 12/1~12/4)",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -189,10 +189,10 @@
   "entered": "2026-11-21",
   "announce": "2026-12-04",
   "where": "카카오 채널 소식탭",
-  "status": "pending",
-  "checked": null,
-  "result_url": null,
-  "note": null,
+  "status": "lost",
+  "checked": "2026-12-04",
+  "result_url": "http://pf.kakao.com/_MTanX/115467541",
+  "note": "명단에 없음",
   "reported": false
  },
  {
@@ -218,7 +218,7 @@
   "announce": "2026-11-30",
   "where": "당첨자 연락(문자·카톡)",
   "status": "pending",
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -232,7 +232,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -246,7 +246,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -260,7 +260,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -274,7 +274,7 @@
   "announce": "2026-11-26",
   "where": "당첨자 문자",
   "status": "pending",
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -288,7 +288,7 @@
   "announce": "2026-12-04",
   "where": "당첨자 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -302,7 +302,7 @@
   "announce": "2026-12-02",
   "where": "영상 댓글로 발표",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -316,7 +316,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -330,7 +330,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -344,7 +344,7 @@
   "announce": "2026-11-27",
   "where": "당첨자 연락",
   "status": "pending",
-  "checked": "2026-11-30",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -358,7 +358,7 @@
   "announce": "2026-12-01",
   "where": "정답자 선착순 기프티콘 문자 (영상 2개 모두 응모)",
   "status": "pending",
-  "checked": "2026-12-01",
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -386,7 +386,7 @@
   "announce": "2026-12-04",
   "where": "유튜브 고정댓글",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -414,7 +414,7 @@
   "announce": null,
   "where": "영상 댓글로 발표",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-04",
   "result_url": null,
   "note": null,
   "reported": false
@@ -525,6 +525,34 @@
   "entered": "2026-11-30",
   "announce": "2026-12-07",
   "where": "당첨자 문자(아메리카노)",
+  "status": "pending",
+  "checked": null,
+  "result_url": null,
+  "note": null,
+  "reported": false
+ },
+ {
+  "key": "https://www.youtube.com/@hahaKEAD",
+  "title": "최애 유튜브 영상 댓글 이벤트",
+  "org": "한국장애인고용공단",
+  "url": "https://www.youtube.com/watch?v=U0L0C8r8sY0",
+  "entered": "2026-12-04",
+  "announce": "2026-12-18",
+  "where": "영상 댓글로 발표",
+  "status": "pending",
+  "checked": null,
+  "result_url": null,
+  "note": null,
+  "reported": false
+ },
+ {
+  "key": "https://www.youtube.com/@bp_us",
+  "title": "부평것들 응원 댓글 이벤트",
+  "org": "인천 부평구",
+  "url": "https://www.youtube.com/watch?v=v_-YGPPq7qY",
+  "entered": "2026-12-04",
+  "announce": "2026-12-23",
+  "where": "영상 댓글로 발표",
   "status": "pending",
   "checked": null,
   "result_url": null,
