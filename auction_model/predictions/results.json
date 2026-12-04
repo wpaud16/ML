@@ -274,7 +274,7 @@
    "60%": 334873
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 14,
   "expected_range": [
    10,
@@ -512,7 +512,7 @@
    "60%": 23893
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -1502,7 +1502,7 @@
    "60%": 26840
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -1834,7 +1834,7 @@
    "60%": 21411
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -3964,7 +3964,7 @@
    "60%": 81185
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -4098,7 +4098,7 @@
    "60%": 26266
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -4582,7 +4582,7 @@
    "60%": 24218
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -4612,7 +4612,7 @@
    "60%": 24239
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -4854,7 +4854,7 @@
    "60%": 294055
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -4884,7 +4884,7 @@
    "60%": 293712
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -4944,7 +4944,7 @@
    "60%": 26648
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -5486,7 +5486,7 @@
    "60%": 79500
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -5498,7 +5498,7 @@
   "kb_date": null
  },
  "2025타경13152[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2025타경13152[1]",
   "auction_id": "C92PDUXD",
   "category": "아파트",
@@ -5516,7 +5516,7 @@
    "60%": 91929
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 5,
   "expected_range": [
    4,
@@ -5544,7 +5544,7 @@
    "60%": 114183
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -6257,7 +6257,7 @@
    "60%": 9931
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -6287,7 +6287,7 @@
    "60%": 10223
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -6317,7 +6317,7 @@
    "60%": 20474
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -6347,7 +6347,7 @@
    "60%": 20474
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -6377,7 +6377,7 @@
    "60%": 10142
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -6639,7 +6639,7 @@
   "kb_date": "2026-11"
  },
  "2025타경13868[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2025타경13868[1]",
   "auction_id": "C50PEDZA",
   "category": "아파트",
@@ -6657,7 +6657,7 @@
    "60%": 31977
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    3,
@@ -7157,7 +7157,7 @@
    "60%": 35092
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -7752,7 +7752,7 @@
    "60%": 107999
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -9114,7 +9114,7 @@
   "kb_date": "2026-11"
  },
  "2025타경4749[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2025타경4749[1]",
   "auction_id": "C05AEBAS",
   "category": "아파트",
@@ -9132,7 +9132,7 @@
    "60%": 20681
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 7,
   "expected_range": [
    5,
@@ -10486,7 +10486,7 @@
   "kb_date": "2026-11"
  },
  "2025타경5223[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2025타경5223[1]",
   "auction_id": "C29EZRSD",
   "category": "아파트",
@@ -10504,7 +10504,7 @@
    "60%": 19649
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 7,
   "expected_range": [
    5,
@@ -10562,7 +10562,7 @@
    "60%": 21685
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -10652,7 +10652,7 @@
    "60%": 18565
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -10833,7 +10833,7 @@
    "60%": 27924
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -11294,7 +11294,7 @@
    "60%": 144910
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 9,
   "expected_range": [
    3,
@@ -11579,6 +11579,50 @@
   "band_basis": "▶",
   "rec_won": 79248070,
   "model_diff_pct": -2.8,
+  "diff_basis": "추천"
+ },
+ "2025타경58790[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2025타경58790[1]",
+  "auction_id": "C64OJIMQ",
+  "category": "아파트",
+  "danji_name": "센트럴S타운",
+  "area": 24.97,
+  "region": "경기 화성시 동탄구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 4287,
+  "bid_by_prob_manwon": {
+   "40%": 7948,
+   "45%": 8005,
+   "50%": 8062,
+   "55%": 8123,
+   "60%": 8187
+  },
+  "status": "매각",
+  "checked": "2026-12-05",
+  "expected_bidders": 9,
+  "expected_range": [
+   6,
+   11
+  ],
+  "sise_manwon": 10070,
+  "trade_manwon": 10070,
+  "actual_manwon": 5419,
+  "bidders": null,
+  "second_manwon": null,
+  "diff_pct": -32.8,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 40%",
+   "manwon": 8000,
+   "pct_of_sise": 79.4,
+   "actual_pct_of_sise": 53.8,
+   "sise_basis": "M"
+  },
+  "rec_won": 80628234,
+  "model_diff_pct": -32.8,
   "diff_basis": "추천"
  },
  "2025타경71670[1]|2026-10-31": {
@@ -12971,7 +13015,7 @@
    "60%": 19408
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    3,
@@ -14346,7 +14390,7 @@
   "diff_basis": "추천"
  },
  "2025타경860[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2025타경860[1]",
   "auction_id": "C20OCKVZ",
   "category": "아파트",
@@ -14364,7 +14408,7 @@
    "60%": 95660
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 6,
   "expected_range": [
    5,
@@ -14780,7 +14824,7 @@
    "60%": 31648
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -14840,7 +14884,7 @@
    "60%": 38233
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -15019,7 +15063,7 @@
    "60%": 277499
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -15049,7 +15093,7 @@
    "60%": 191452
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -15229,7 +15273,7 @@
    "60%": 107053
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -15454,7 +15498,7 @@
    "60%": 59592
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -15466,7 +15510,7 @@
   "kb_date": "2026-11-27"
  },
  "2026타경101014[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경101014[1]",
   "auction_id": "C11FOHIY",
   "category": "오피스텔",
@@ -15484,7 +15528,7 @@
    "60%": 39138
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -15514,7 +15558,7 @@
    "60%": 370850
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -15542,7 +15586,7 @@
    "60%": 11304
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -15602,7 +15646,7 @@
    "60%": 510000
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -15774,7 +15818,7 @@
   "diff_basis": "추천"
  },
  "2026타경10376[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경10376[1]",
   "auction_id": "C81NHBCI",
   "category": "아파트",
@@ -15792,7 +15836,7 @@
    "60%": 40693
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -15898,7 +15942,7 @@
    "60%": 60574
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 6,
   "expected_range": [
    5,
@@ -15910,7 +15954,7 @@
   "kb_date": "2026-11-27"
  },
  "2026타경10685[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경10685[1]",
   "auction_id": "C47DAYVO",
   "category": "아파트",
@@ -15928,7 +15972,7 @@
    "60%": 43153
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -15996,7 +16040,7 @@
   "kb_date": null
  },
  "2026타경117[1]|2026-12-01": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경117[1]",
   "auction_id": "C05JWXFF",
   "category": "아파트",
@@ -16014,7 +16058,7 @@
    "60%": 58690
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -16026,7 +16070,7 @@
   "kb_date": "2026-11-27"
  },
  "2026타경121[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경121[1]",
   "auction_id": "C98SSEVT",
   "category": "아파트",
@@ -16044,7 +16088,7 @@
    "60%": 235752
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -16474,7 +16518,7 @@
   "kb_date": "2026-11"
  },
  "2026타경181[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경181[1]",
   "auction_id": "C57XYBAJ",
   "category": "아파트",
@@ -16492,7 +16536,7 @@
    "60%": 43014
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    2,
@@ -17608,7 +17652,7 @@
    "60%": 62800
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -17722,7 +17766,7 @@
   "diff_basis": "추천"
  },
  "2026타경245[1]|2026-12-03": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경245[1]",
   "auction_id": "C38RTKZZ",
   "category": "오피스텔",
@@ -17740,7 +17784,7 @@
    "60%": 30382
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -17752,7 +17796,7 @@
   "kb_date": null
  },
  "2026타경245[2]|2026-12-03": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경245[2]",
   "auction_id": "C69WMVJY",
   "category": "오피스텔",
@@ -17770,7 +17814,7 @@
    "60%": 21655
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -17873,6 +17917,36 @@
   "model_diff_pct": 17.5,
   "diff_basis": "추천"
  },
+ "2026타경3271[1]|2026-12-04": {
+  "source": "리치고",
+  "key": "2026타경3271[1]",
+  "auction_id": "C25WVCRF",
+  "category": "오피스텔",
+  "danji_name": "콘펠리체",
+  "area": 16.82,
+  "region": "서울 영등포구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-11-25",
+  "low_manwon": 10240,
+  "bid_by_prob_manwon": {
+   "40%": 11156,
+   "45%": 11266,
+   "50%": 11377,
+   "55%": 11491,
+   "60%": 11621
+  },
+  "status": "취하",
+  "checked": "2026-12-05",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 17500,
+  "trade_manwon": null,
+  "kb_manwon": 16850,
+  "kb_date": "2026-11-20"
+ },
  "2026타경3318[1]|2026-11-11": {
   "source": "리치고",
   "key": "2026타경3318[1]",
@@ -17922,7 +17996,7 @@
    "60%": 20720
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -17952,7 +18026,7 @@
    "60%": 25442
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -18010,7 +18084,7 @@
   "diff_basis": "추천"
  },
  "2026타경351[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경351[1]",
   "auction_id": "C33KJBPQ",
   "category": "아파트",
@@ -18028,7 +18102,7 @@
    "60%": 6663
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -18816,7 +18890,7 @@
    "60%": 31400
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -18846,7 +18920,7 @@
    "60%": 31400
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -18966,7 +19040,7 @@
    "60%": 62833
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -18996,7 +19070,7 @@
    "60%": 26652
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -19293,7 +19367,7 @@
    "60%": 33100
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -19303,6 +19377,36 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2026타경4742[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경4742[1]",
+  "auction_id": "C33UQSND",
+  "category": "오피스텔",
+  "danji_name": "메종에떼르넬",
+  "area": 28.79,
+  "region": "서울 금천구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 30100,
+  "bid_by_prob_manwon": {
+   "40%": 30100,
+   "45%": 30100,
+   "50%": 30100,
+   "55%": 30100,
+   "60%": 30100
+  },
+  "status": "유찰",
+  "checked": "2026-12-05",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   1
+  ],
+  "sise_manwon": 25640,
+  "trade_manwon": null,
+  "kb_manwon": 24200,
+  "kb_date": "2026-11-27"
  },
  "2026타경4751[1]|2026-11-26": {
   "source": "리치고",
@@ -19728,6 +19832,36 @@
   "model_diff_pct": -1.4,
   "diff_basis": "추천"
  },
+ "2026타경50104[1]|2026-12-04": {
+  "source": "리치고",
+  "key": "2026타경50104[1]",
+  "auction_id": "C29OGOCL",
+  "category": "아파트",
+  "danji_name": "동남훼미리아파트",
+  "area": 49.92,
+  "region": "경기 화성시 효행구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 9310,
+  "bid_by_prob_manwon": {
+   "40%": 10737,
+   "45%": 10813,
+   "50%": 10891,
+   "55%": 10973,
+   "60%": 11060
+  },
+  "status": "취하",
+  "checked": "2026-12-05",
+  "expected_bidders": 7,
+  "expected_range": [
+   4,
+   9
+  ],
+  "sise_manwon": 12770,
+  "trade_manwon": 12770,
+  "kb_manwon": null,
+  "kb_date": null
+ },
  "2026타경5010[1]|2026-11-03": {
   "key": "2026타경5010[1]",
   "auction_id": "C31DQIRD",
@@ -19861,7 +19995,7 @@
    "60%": 29098
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -19931,6 +20065,36 @@
   "trade_manwon": null,
   "kb_manwon": 22000,
   "kb_date": "2026-11-20"
+ },
+ "2026타경50169[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경50169[1]",
+  "auction_id": "C07BDHGO",
+  "category": "아파트",
+  "danji_name": "동성",
+  "area": 60,
+  "region": "경기 용인시 기흥구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 23200,
+  "bid_by_prob_manwon": {
+   "40%": 23200,
+   "45%": 23249,
+   "50%": 23362,
+   "55%": 23480,
+   "60%": 23611
+  },
+  "status": "유찰",
+  "checked": "2026-12-05",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 20920,
+  "trade_manwon": 20790,
+  "kb_manwon": 21250,
+  "kb_date": "2026-11-27"
  },
  "2026타경50194[1]|2026-11-23": {
   "source": "리치고",
@@ -20186,6 +20350,66 @@
   "kb_manwon": 241500,
   "kb_date": "2026-11"
  },
+ "2026타경50261[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경50261[1]",
+  "auction_id": "C14WFJZI",
+  "category": "아파트",
+  "danji_name": "오산역e-편한세상2단지",
+  "area": 145.29,
+  "region": "경기 오산시",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 64500,
+  "bid_by_prob_manwon": {
+   "40%": 64500,
+   "45%": 64637,
+   "50%": 64951,
+   "55%": 65279,
+   "60%": 65644
+  },
+  "status": "유찰",
+  "checked": "2026-12-05",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 55100,
+  "trade_manwon": null,
+  "kb_manwon": 58500,
+  "kb_date": "2026-11-27"
+ },
+ "2026타경50261[2]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경50261[2]",
+  "auction_id": "C60OKYHU",
+  "category": "아파트",
+  "danji_name": "오산역e-편한세상2단지",
+  "area": 104.83,
+  "region": "경기 오산시",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 46600,
+  "bid_by_prob_manwon": {
+   "40%": 46600,
+   "45%": 46699,
+   "50%": 46926,
+   "55%": 47163,
+   "60%": 47426
+  },
+  "status": "유찰",
+  "checked": "2026-12-05",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 46380,
+  "trade_manwon": 46210,
+  "kb_manwon": 48500,
+  "kb_date": "2026-11-27"
+ },
  "2026타경50297[1]|2026-11-17": {
   "source": "법원",
   "key": "2026타경50297[1]",
@@ -20205,7 +20429,7 @@
    "60%": 32152
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -20362,6 +20586,52 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2026타경50572[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경50572[1]",
+  "auction_id": "C65RKXBO",
+  "category": "아파트",
+  "danji_name": "송전마을세광엔리치타워",
+  "area": 107.88,
+  "region": "경기 용인시 처인구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 28000,
+  "bid_by_prob_manwon": {
+   "40%": 32525,
+   "45%": 32756,
+   "50%": 32991,
+   "55%": 33239,
+   "60%": 33503
+  },
+  "status": "매각",
+  "checked": "2026-12-05",
+  "expected_bidders": 8,
+  "expected_range": [
+   6,
+   8
+  ],
+  "sise_manwon": 39400,
+  "trade_manwon": 38830,
+  "kb_manwon": 38000,
+  "kb_date": "2026-11-27",
+  "actual_manwon": 33800,
+  "bidders": null,
+  "second_manwon": null,
+  "diff_pct": 2.5,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 33300,
+   "pct_of_sise": 84.5,
+   "actual_pct_of_sise": 85.8,
+   "sise_basis": "M"
+  },
+  "rec_won": 329911577,
+  "model_diff_pct": 2.5,
+  "diff_basis": "추천"
+ },
  "2026타경50588[1]|2026-11-03": {
   "key": "2026타경50588[1]",
   "auction_id": "C57BGPMO",
@@ -20417,6 +20687,52 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2026타경50642[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경50642[1]",
+  "auction_id": "C57TBBYH",
+  "category": "아파트",
+  "danji_name": "비단마을베스트타운",
+  "area": 85,
+  "region": "경기 수원시 장안구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-03",
+  "low_manwon": 47390,
+  "bid_by_prob_manwon": {
+   "40%": 63044,
+   "45%": 63490,
+   "50%": 63945,
+   "55%": 64427,
+   "60%": 64942
+  },
+  "status": "매각",
+  "checked": "2026-12-05",
+  "expected_bidders": 11,
+  "expected_range": [
+   6,
+   16
+  ],
+  "sise_manwon": 71660,
+  "trade_manwon": 69480,
+  "kb_manwon": 75500,
+  "kb_date": "2026-11-27",
+  "actual_manwon": 66299,
+  "bidders": null,
+  "second_manwon": null,
+  "diff_pct": 3.7,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 64600,
+   "pct_of_sise": 90.1,
+   "actual_pct_of_sise": 92.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 639415687,
+  "model_diff_pct": 3.7,
+  "diff_basis": "추천"
  },
  "2026타경5074[1]|2026-11-17": {
   "source": "리치고",
@@ -20495,7 +20811,7 @@
    "60%": 187805
   },
   "status": "연기",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -20525,7 +20841,7 @@
    "60%": 16227
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -20650,6 +20966,66 @@
   "kb_manwon": 162500,
   "kb_date": "2026-11"
  },
+ "2026타경50841[1]|2026-12-04": {
+  "source": "법원",
+  "key": "2026타경50841[1]",
+  "auction_id": "C80HYEIK",
+  "category": "아파트",
+  "danji_name": "진우",
+  "area": 84.84,
+  "region": "경기 용인시 처인구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-04",
+  "low_manwon": 32500,
+  "bid_by_prob_manwon": {
+   "40%": 32500,
+   "45%": 32569,
+   "50%": 32727,
+   "55%": 32892,
+   "60%": 33076
+  },
+  "status": "유찰",
+  "checked": "2026-12-05",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 31780,
+  "trade_manwon": 31640,
+  "kb_manwon": 32000,
+  "kb_date": "2026-11-27"
+ },
+ "2026타경50882[1]|2026-12-04": {
+  "source": "리치고",
+  "key": "2026타경50882[1]",
+  "auction_id": "C30JKEWU",
+  "category": "아파트",
+  "danji_name": "동탄파라곤",
+  "area": 170.97,
+  "region": "경기 화성시 동탄구",
+  "bidding_date": "2026-12-04",
+  "pred_date": "2026-12-02",
+  "low_manwon": 95000,
+  "bid_by_prob_manwon": {
+   "40%": 95515,
+   "45%": 96014,
+   "50%": 96478,
+   "55%": 96926,
+   "60%": 97376
+  },
+  "status": "연기",
+  "checked": "2026-12-05",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 95230,
+  "trade_manwon": 83700,
+  "kb_manwon": 100500,
+  "kb_date": "2026-11-27"
+ },
  "2026타경51695[1]|2026-12-02": {
   "source": "리치고",
   "key": "2026타경51695[1]",
@@ -20668,8 +21044,8 @@
    "55%": 137591,
    "60%": 138229
   },
-  "status": "결과대기",
-  "checked": "2026-12-04",
+  "status": "연기",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -21218,7 +21594,7 @@
    "60%": 36225
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -21248,7 +21624,7 @@
    "60%": 36147
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -21278,7 +21654,7 @@
    "60%": 36155
   },
   "status": "변경",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -21536,7 +21912,7 @@
   "kb_date": null
  },
  "2026타경58[1]|2026-12-02": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경58[1]",
   "auction_id": "C34UMOAO",
   "category": "아파트",
@@ -21554,7 +21930,7 @@
    "60%": 131135
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -21626,7 +22002,7 @@
   "kb_date": "2026-11-20"
  },
  "2026타경6218[1]|2026-12-03": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경6218[1]",
   "auction_id": "C27RZOAM",
   "category": "아파트",
@@ -21644,7 +22020,7 @@
    "60%": 64193
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -21656,7 +22032,7 @@
   "kb_date": "2026-11-27"
  },
  "2026타경6538[1]|2026-12-03": {
-  "source": "법원",
+  "source": "리치고",
   "key": "2026타경6538[1]",
   "auction_id": "C85FLLTM",
   "category": "아파트",
@@ -21674,7 +22050,7 @@
    "60%": 63375
   },
   "status": "유찰",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "expected_bidders": 1,
   "expected_range": [
    1,
