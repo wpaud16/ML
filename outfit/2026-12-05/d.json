@@ -1,0 +1,153 @@
+{
+ "date": "12월 5일 (토)",
+ "tmin": "3",
+ "tmax": "9",
+ "sky": "🌧 강한 비",
+ "sub": "일교차 6°",
+ "rain_title": "☔ 오늘 비 — 많은 비",
+ "rain": [
+  [
+   "시작",
+   "오전 11시"
+  ],
+  [
+   "그침",
+   "자정 넘어서까지"
+  ],
+  [
+   "예상 강수량",
+   "약 49.7mm (강동구)"
+  ],
+  [
+   "예상 수준",
+   "많은 비 → 우산 필수"
+  ]
+ ],
+ "level": "많은 비",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 3,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 4,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 6,
+   "icon": "🌧",
+   "rain": true
+  },
+  {
+   "h": 15,
+   "t": 8,
+   "icon": "🌧",
+   "rain": true
+  },
+  {
+   "h": 18,
+   "t": 9,
+   "icon": "🌧",
+   "rain": true
+  },
+  {
+   "h": 21,
+   "t": 9,
+   "icon": "🌧",
+   "rain": true
+  }
+ ],
+ "guide": "<b>아침 3°, 낮 9°.</b> 하루 종일 기온 차가 크지 않아요. 오전부터 비 — <b>우산</b> 챙기세요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "보아 플리스 재킷 + 맨투맨",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "맨투맨 · 네이비",
+     "color": "#2B3247",
+     "role": "top"
+    },
+    {
+     "name": "보아 플리스 재킷 · 크림",
+     "color": "#E8E1D0",
+     "role": "outer"
+    },
+    {
+     "name": "스트레이트 데님 · 인디고",
+     "color": "#34425E",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "보아 재킷은 지퍼 반쯤 열기. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "cream sherpa fleece jacket navy sweatshirt indigo jeans men winter outfit casual"
+  },
+  {
+   "title": "경량 패딩 + 니트",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "경량 패딩 재킷 · 네이비",
+     "color": "#2B3247",
+     "role": "outer"
+    },
+    {
+     "name": "치노 팬츠 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "경량 패딩은 니트 위로 딱 맞게 M. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "navy light down jacket cream crewneck sweater charcoal chinos men winter outfit minimal"
+  },
+  {
+   "title": "발마칸 코트 + 셔츠",
+   "kind": "shirt",
+   "items": [
+    {
+     "name": "옥스퍼드 셔츠 · 화이트",
+     "color": "#F1EFE8",
+     "role": "top"
+    },
+    {
+     "name": "발마칸 코트 · 차콜",
+     "color": "#45474B",
+     "role": "outer"
+    },
+    {
+     "name": "스트레이트 데님 · 인디고",
+     "color": "#34425E",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "셔츠 단추 끝까지 잠그고 코트는 열어서. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "charcoal balmacaan coat white oxford shirt indigo jeans men winter outfit casual"
+  }
+ ]
+}
