@@ -1,21 +1,21 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T07:11:14+09:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T06:58:01+09:00",
  "station_source": "카카오 로컬",
  "counts": {
-  "listed": 878,
-  "wrong_type": 331,
+  "listed": 961,
+  "wrong_type": 419,
   "other_region": 0,
-  "over_budget": 45,
+  "over_budget": 43,
   "no_station": 0,
   "far": 38,
-  "sold": 5,
-  "rights": 89,
-  "shown": 365,
-  "court_drop": 5,
+  "sold": 4,
+  "rights": 92,
+  "shown": 364,
+  "court_drop": 1,
   "by_category": {
-   "상가": 325,
-   "건물": 40
+   "상가": 323,
+   "건물": 41
   }
  },
  "errors": [],
@@ -166,153 +166,6 @@
     },
     {
      "date": "2026-12-15",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2025타경104062[1]": {
-   "key": "2025타경104062[1]",
-   "category": "상가",
-   "auction_id": "C36NJMDN",
-   "region": "서울 강남구",
-   "address": "서울특별시 강남구 역삼동 605-17 태건강남헤븐리치더써밋761  1층103호",
-   "emd": "역삼동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 447000,
-   "low_manwon": 357600,
-   "fails": 1,
-   "bidding_date": "2026-12-10",
-   "area": 77.42,
-   "land_area": 29.54,
-   "court": "서울중앙지방법원",
-   "stations": [
-    {
-     "name": "언주",
-     "distance_m": 126,
-     "walk_min": 3,
-     "lines": [
-      "9호선"
-     ]
-    },
-    {
-     "name": "신논현",
-     "distance_m": 677,
-     "walk_min": 12,
-     "lines": [
-      "9호선",
-      "신분당선"
-     ]
-    },
-    {
-     "name": "학동",
-     "distance_m": 852,
-     "walk_min": 14,
-     "lines": [
-      "7호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "언주",
-    "distance_m": 126,
-    "walk_min": 3,
-    "lines": [
-     "9호선"
-    ]
-   },
-   "basis": "법원",
-   "court_list": {
-    "usage": "상가,오피스텔,근린시설",
-    "dept": "경매7계",
-    "place": "4별관211호경매법정",
-    "time": "1000",
-    "tel": "530-1819(제4별관 민사집행과)",
-    "bldg": "태건강남헤븐리치더써밋761",
-    "unit": "1층104호",
-    "area": 30.3,
-    "bigo": "일괄매각"
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량의 진출입이 용이하며, 인근에 버스정류장 및 \"언주역(지하철9호선)\" 등이 소재하고 있어 대중교통 이용 여건은 양호합니다.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 377625,
-    "p50_ratio_appr": 0.845,
-    "bid_by_prob_manwon": {
-     "40%": 362990,
-     "45%": 369930,
-     "50%": 377630,
-     "55%": 386290,
-     "60%": 395080
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 360000,
-      "prob": 38
-     },
-     {
-      "bid_manwon": 370000,
-      "prob": 45
-     },
-     {
-      "bid_manwon": 380000,
-      "prob": 52
-     },
-     {
-      "bid_manwon": 390000,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 400000,
-      "prob": 63
-     },
-     {
-      "bid_manwon": 410000,
-      "prob": 68
-     },
-     {
-      "bid_manwon": 420000,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 430000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 97,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2021-07-02"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 270000,
-     "result": "변경"
-    },
-    {
-     "date": "2026-11-05",
-     "type": "매각기일",
-     "low_manwon": 447000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각기일",
-     "low_manwon": 357600,
-     "result": null
-    },
-    {
-     "date": "2026-12-17",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
@@ -10570,6 +10423,114 @@
     }
    ]
   },
+  "2025타경13417[1]": {
+   "key": "2025타경13417[1]",
+   "category": "상가",
+   "auction_id": "C78NOGAH",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 등촌동 685 경동미르웰양천향교2차 제203동 제1층 제115호",
+   "emd": "등촌동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "근린",
+   "appr_manwon": 389300,
+   "low_manwon": 311440,
+   "fails": 1,
+   "bidding_date": "2027-01-19",
+   "area": 151.07,
+   "land_area": 42.47,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "양천향교",
+     "distance_m": 160,
+     "walk_min": 3,
+     "lines": [
+      "9호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "양천향교",
+    "distance_m": 160,
+    "walk_min": 3,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건 건물까지 차량 진출입 가능하며 인근에 '양천향교역(지하철 9호선)' 과 노선버스정류장 등이 소재하여 제반 교통환경은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 335302,
+    "p50_ratio_appr": 0.861,
+    "bid_by_prob_manwon": {
+     "40%": 322310,
+     "45%": 328470,
+     "50%": 335300,
+     "55%": 343000,
+     "60%": 350800
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 320000,
+      "prob": 38
+     },
+     {
+      "bid_manwon": 330000,
+      "prob": 46
+     },
+     {
+      "bid_manwon": 340000,
+      "prob": 53
+     },
+     {
+      "bid_manwon": 350000,
+      "prob": 59
+     },
+     {
+      "bid_manwon": 360000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 370000,
+      "prob": 71
+     },
+     {
+      "bid_manwon": 380000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 97,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2023-07-31"
+   },
+   "history": [
+    {
+     "date": "2026-11-24",
+     "type": "매각기일",
+     "low_manwon": 389300,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-19",
+     "type": "매각기일",
+     "low_manwon": 311440,
+     "result": null
+    },
+    {
+     "date": "2027-01-26",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경12935[2]": {
    "key": "2025타경12935[2]",
    "category": "상가",
@@ -12834,6 +12795,618 @@
     }
    ]
   },
+  "2026타경78[1]": {
+   "key": "2026타경78[1]",
+   "category": "상가",
+   "auction_id": "C41ZWZGU",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 가양동 273-4 디아인스  제2층 제202호",
+   "emd": "가양동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "연립주택,다세대/빌라",
+   "appr_manwon": 24700,
+   "low_manwon": 19760,
+   "fails": 1,
+   "bidding_date": "2027-01-28",
+   "area": 39.33,
+   "land_area": 13.55,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "양천향교",
+     "distance_m": 364,
+     "walk_min": 6,
+     "lines": [
+      "9호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "양천향교",
+    "distance_m": 364,
+    "walk_min": 6,
+    "lines": [
+     "9호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "대상물건까지 차량의 접근이 가능하며, 인근에 버스정류장과 지하철역(9호선 양천향교역)이 소재하여 대중교통여건은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 21133,
+    "p50_ratio_appr": 0.856,
+    "bid_by_prob_manwon": {
+     "40%": 20310,
+     "45%": 20700,
+     "50%": 21130,
+     "55%": 21620,
+     "60%": 22110
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 20000,
+      "prob": 35
+     },
+     {
+      "bid_manwon": 20500,
+      "prob": 43
+     },
+     {
+      "bid_manwon": 21000,
+      "prob": 48
+     },
+     {
+      "bid_manwon": 21500,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 22000,
+      "prob": 59
+     },
+     {
+      "bid_manwon": 22500,
+      "prob": 64
+     },
+     {
+      "bid_manwon": 23000,
+      "prob": 68
+     },
+     {
+      "bid_manwon": 23500,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 24000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 95,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "가압류",
+    "base_date": "2025-01-23"
+   },
+   "history": [
+    {
+     "date": "2026-12-02",
+     "type": "매각기일",
+     "low_manwon": 24700,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-28",
+     "type": "매각기일",
+     "low_manwon": 19760,
+     "result": null
+    },
+    {
+     "date": "2027-02-04",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[3]": {
+   "key": "2026타경5034[3]",
+   "category": "상가",
+   "auction_id": "C11ZHZEE",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제1층 제103호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 75800,
+   "low_manwon": 38809,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 47.11,
+   "land_area": 20.54,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 44084,
+    "p50_ratio_appr": 0.582,
+    "bid_by_prob_manwon": {
+     "40%": 42380,
+     "45%": 43190,
+     "50%": 44080,
+     "55%": 45100,
+     "60%": 46120
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 40000,
+      "prob": 22
+     },
+     {
+      "bid_manwon": 42000,
+      "prob": 37
+     },
+     {
+      "bid_manwon": 44000,
+      "prob": 50
+     },
+     {
+      "bid_manwon": 46000,
+      "prob": 59
+     },
+     {
+      "bid_manwon": 48000,
+      "prob": 69
+     },
+     {
+      "bid_manwon": 50000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 90,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 75800,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 60640,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 48512,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 38809,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[10]": {
+   "key": "2026타경5034[10]",
+   "category": "상가",
+   "auction_id": "C12BAKCF",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제304호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 26400,
+   "low_manwon": 13516,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 39.31,
+   "land_area": 19.83,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 15274,
+    "p50_ratio_appr": 0.579,
+    "bid_by_prob_manwon": {
+     "40%": 14680,
+     "45%": 14960,
+     "50%": 15270,
+     "55%": 15620,
+     "60%": 15980
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 14000,
+      "prob": 25
+     },
+     {
+      "bid_manwon": 14500,
+      "prob": 36
+     },
+     {
+      "bid_manwon": 15000,
+      "prob": 46
+     },
+     {
+      "bid_manwon": 15500,
+      "prob": 53
+     },
+     {
+      "bid_manwon": 16000,
+      "prob": 60
+     },
+     {
+      "bid_manwon": 16500,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 17000,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 17500,
+      "prob": 78
+     }
+    ],
+    "fail_pct": 63,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 26400,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 21120,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 16896,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 13516,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[7]": {
+   "key": "2026타경5034[7]",
+   "category": "상가",
+   "auction_id": "C31DSPVD",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제301호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "연립주택,다세대/빌라",
+   "appr_manwon": 17800,
+   "low_manwon": 9113,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 27.29,
+   "land_area": 13.23,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 10296,
+    "p50_ratio_appr": 0.578,
+    "bid_by_prob_manwon": {
+     "40%": 9900,
+     "45%": 10090,
+     "50%": 10300,
+     "55%": 10530,
+     "60%": 10770
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 9500,
+      "prob": 27
+     },
+     {
+      "bid_manwon": 10000,
+      "prob": 43
+     },
+     {
+      "bid_manwon": 10500,
+      "prob": 55
+     },
+     {
+      "bid_manwon": 11000,
+      "prob": 65
+     },
+     {
+      "bid_manwon": 11500,
+      "prob": 74
+     }
+    ],
+    "fail_pct": 62,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 17800,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 14240,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 11392,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 9113,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[5]": {
+   "key": "2026타경5034[5]",
+   "category": "상가",
+   "auction_id": "C47BQWEV",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제2층 제202호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 19200,
+   "low_manwon": 9830,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 26.59,
+   "land_area": 12.84,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 11132,
+    "p50_ratio_appr": 0.58,
+    "bid_by_prob_manwon": {
+     "40%": 10700,
+     "45%": 10910,
+     "50%": 11130,
+     "55%": 11390,
+     "60%": 11650
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 10500,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 11000,
+      "prob": 47
+     },
+     {
+      "bid_manwon": 11500,
+      "prob": 57
+     },
+     {
+      "bid_manwon": 12000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 12500,
+      "prob": 75
+     }
+    ],
+    "fail_pct": 65,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 19200,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 15360,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 12288,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 9830,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경7578[7]": {
    "key": "2025타경7578[7]",
    "category": "상가",
@@ -12960,6 +13533,930 @@
      "date": "2027-02-02",
      "type": "매각기일",
      "low_manwon": 20940,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[4]": {
+   "key": "2026타경5034[4]",
+   "category": "상가",
+   "auction_id": "C72JVQLY",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제2층 제201호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 19700,
+   "low_manwon": 10086,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 27.29,
+   "land_area": 13.23,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 11427,
+    "p50_ratio_appr": 0.58,
+    "bid_by_prob_manwon": {
+     "40%": 10980,
+     "45%": 11190,
+     "50%": 11430,
+     "55%": 11690,
+     "60%": 11950
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 10500,
+      "prob": 26
+     },
+     {
+      "bid_manwon": 11000,
+      "prob": 40
+     },
+     {
+      "bid_manwon": 11500,
+      "prob": 52
+     },
+     {
+      "bid_manwon": 12000,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 12500,
+      "prob": 70
+     },
+     {
+      "bid_manwon": 13000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 65,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 19700,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 15760,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 12608,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 10086,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[9]": {
+   "key": "2026타경5034[9]",
+   "category": "상가",
+   "auction_id": "C75FUXSJ",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제303호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 27600,
+   "low_manwon": 14131,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 41.02,
+   "land_area": 20.77,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 15994,
+    "p50_ratio_appr": 0.579,
+    "bid_by_prob_manwon": {
+     "40%": 15370,
+     "45%": 15670,
+     "50%": 15990,
+     "55%": 16360,
+     "60%": 16730
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 14500,
+      "prob": 21
+     },
+     {
+      "bid_manwon": 15000,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 15500,
+      "prob": 42
+     },
+     {
+      "bid_manwon": 16000,
+      "prob": 50
+     },
+     {
+      "bid_manwon": 16500,
+      "prob": 57
+     },
+     {
+      "bid_manwon": 17000,
+      "prob": 64
+     },
+     {
+      "bid_manwon": 17500,
+      "prob": 70
+     },
+     {
+      "bid_manwon": 18000,
+      "prob": 75
+     },
+     {
+      "bid_manwon": 18500,
+      "prob": 80
+     }
+    ],
+    "fail_pct": 64,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 27600,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 22080,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 17664,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 14131,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[6]": {
+   "key": "2026타경5034[6]",
+   "category": "상가",
+   "auction_id": "C80XIRTT",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제2층 제203호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 30500,
+   "low_manwon": 15616,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 41.05,
+   "land_area": 20.79,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 17586,
+    "p50_ratio_appr": 0.577,
+    "bid_by_prob_manwon": {
+     "40%": 16900,
+     "45%": 17230,
+     "50%": 17590,
+     "55%": 17990,
+     "60%": 18400
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 16000,
+      "prob": 22
+     },
+     {
+      "bid_manwon": 16500,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 17000,
+      "prob": 41
+     },
+     {
+      "bid_manwon": 17500,
+      "prob": 49
+     },
+     {
+      "bid_manwon": 18000,
+      "prob": 55
+     },
+     {
+      "bid_manwon": 18500,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 19000,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 19500,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 20000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 65,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 30500,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 24400,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 19520,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 15616,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[2]": {
+   "key": "2026타경5034[2]",
+   "category": "상가",
+   "auction_id": "C82RMOAM",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제1층 제102호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 52500,
+   "low_manwon": 26880,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 33.66,
+   "land_area": 14.17,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 30452,
+    "p50_ratio_appr": 0.58,
+    "bid_by_prob_manwon": {
+     "40%": 29270,
+     "45%": 29830,
+     "50%": 30450,
+     "55%": 31150,
+     "60%": 31860
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 28000,
+      "prob": 26
+     },
+     {
+      "bid_manwon": 29000,
+      "prob": 37
+     },
+     {
+      "bid_manwon": 30000,
+      "prob": 46
+     },
+     {
+      "bid_manwon": 31000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 32000,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 33000,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 34000,
+      "prob": 74
+     },
+     {
+      "bid_manwon": 35000,
+      "prob": 79
+     }
+    ],
+    "fail_pct": 89,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 52500,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 42000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 33600,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 26880,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경7[1]": {
+   "key": "2026타경7[1]",
+   "category": "상가",
+   "auction_id": "C84MIKHW",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 마곡동 774-4 마곡센트럴타워1  제2층 제215호",
+   "emd": "마곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 129100,
+   "low_manwon": 42303,
+   "fails": 5,
+   "bidding_date": "2027-02-02",
+   "area": 116.85,
+   "land_area": 25.08,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "발산",
+     "distance_m": 452,
+     "walk_min": 8,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "마곡",
+     "distance_m": 714,
+     "walk_min": 12,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "마곡나루",
+     "distance_m": 817,
+     "walk_min": 14,
+     "lines": [
+      "공항철도"
+     ]
+    }
+   ],
+   "station": {
+    "name": "발산",
+    "distance_m": 452,
+    "walk_min": 8,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 5호선 '발산역' 및 '마곡역'이 소재하는 등 제반 교통여건은 보통입니다.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 49608,
+    "p50_ratio_appr": 0.384,
+    "bid_by_prob_manwon": {
+     "40%": 47690,
+     "45%": 48600,
+     "50%": 49610,
+     "55%": 50750,
+     "60%": 51900
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 46000,
+      "prob": 28
+     },
+     {
+      "bid_manwon": 48000,
+      "prob": 42
+     },
+     {
+      "bid_manwon": 50000,
+      "prob": 52
+     },
+     {
+      "bid_manwon": 52000,
+      "prob": 60
+     },
+     {
+      "bid_manwon": 54000,
+      "prob": 69
+     },
+     {
+      "bid_manwon": 56000,
+      "prob": 76
+     }
+    ],
+    "fail_pct": 68,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2016-10-20"
+   },
+   "history": [
+    {
+     "date": "2026-07-23",
+     "type": "매각기일",
+     "low_manwon": 129100,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-08-26",
+     "type": "매각기일",
+     "low_manwon": 103280,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 82624,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 66099,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 52879,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 42303,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[8]": {
+   "key": "2026타경5034[8]",
+   "category": "상가",
+   "auction_id": "C84XQJAU",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제302호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 17300,
+   "low_manwon": 8857,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 26.62,
+   "land_area": 12.86,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 10011,
+    "p50_ratio_appr": 0.579,
+    "bid_by_prob_manwon": {
+     "40%": 9620,
+     "45%": 9810,
+     "50%": 10010,
+     "55%": 10240,
+     "60%": 10470
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 9500,
+      "prob": 36
+     },
+     {
+      "bid_manwon": 10000,
+      "prob": 50
+     },
+     {
+      "bid_manwon": 10500,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 11000,
+      "prob": 71
+     },
+     {
+      "bid_manwon": 11500,
+      "prob": 79
+     }
+    ],
+    "fail_pct": 61,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 17300,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 13840,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 11072,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 8857,
+     "result": null
+    },
+    {
+     "date": "2027-02-10",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경5034[1]": {
+   "key": "2026타경5034[1]",
+   "category": "상가",
+   "auction_id": "C96BVXKN",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제1층 제101호",
+   "emd": "화곡동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 53800,
+   "low_manwon": 27545,
+   "fails": 3,
+   "bidding_date": "2027-02-02",
+   "area": 34.5,
+   "land_area": 14.57,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "화곡",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "우장산",
+     "distance_m": 503,
+     "walk_min": 9,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "화곡",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 31420,
+    "p50_ratio_appr": 0.584,
+    "bid_by_prob_manwon": {
+     "40%": 30200,
+     "45%": 30780,
+     "50%": 31420,
+     "55%": 32140,
+     "60%": 32870
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 29000,
+      "prob": 27
+     },
+     {
+      "bid_manwon": 30000,
+      "prob": 38
+     },
+     {
+      "bid_manwon": 31000,
+      "prob": 47
+     },
+     {
+      "bid_manwon": 32000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 33000,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 34000,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 35000,
+      "prob": 74
+     },
+     {
+      "bid_manwon": 36000,
+      "prob": 78
+     }
+    ],
+    "fail_pct": 89,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-14"
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "type": "매각기일",
+     "low_manwon": 53800,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "매각기일",
+     "low_manwon": 43040,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "매각기일",
+     "low_manwon": 34432,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-02-02",
+     "type": "매각기일",
+     "low_manwon": 27545,
      "result": null
     },
     {
@@ -13101,110 +14598,6 @@
      "type": "매각기일",
      "low_manwon": 33792,
      "result": "유찰"
-    }
-   ]
-  },
-  "2026타경78[1]": {
-   "key": "2026타경78[1]",
-   "category": "상가",
-   "auction_id": "C41ZWZGU",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 가양동 273-4 디아인스  제2층 제202호",
-   "emd": "가양동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "연립주택,다세대/빌라",
-   "appr_manwon": 24700,
-   "low_manwon": 24700,
-   "fails": 0,
-   "bidding_date": "",
-   "area": 39.33,
-   "land_area": 13.55,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "양천향교",
-     "distance_m": 364,
-     "walk_min": 6,
-     "lines": [
-      "9호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "양천향교",
-    "distance_m": 364,
-    "walk_min": 6,
-    "lines": [
-     "9호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "대상물건까지 차량의 접근이 가능하며, 인근에 버스정류장과 지하철역(9호선 양천향교역)이 소재하여 대중교통여건은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 26428,
-    "p50_ratio_appr": 1.07,
-    "bid_by_prob_manwon": {
-     "40%": 25400,
-     "45%": 25890,
-     "50%": 26430,
-     "55%": 27030,
-     "60%": 27650
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 25000,
-      "prob": 35
-     },
-     {
-      "bid_manwon": 26000,
-      "prob": 46
-     },
-     {
-      "bid_manwon": 27000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 28000,
-      "prob": 63
-     },
-     {
-      "bid_manwon": 29000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 30000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 100,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "가압류",
-    "base_date": "2025-01-23"
-   },
-   "history": [
-    {
-     "date": "2026-12-02",
-     "type": "매각기일",
-     "low_manwon": 24700,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-28",
-     "type": "매각기일",
-     "low_manwon": 19760,
-     "result": null
-    },
-    {
-     "date": "2027-02-04",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
     }
    ]
   },
@@ -13550,1412 +14943,6 @@
     },
     {
      "date": "2026-01-29",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[3]": {
-   "key": "2026타경5034[3]",
-   "category": "상가",
-   "auction_id": "C11ZHZEE",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제1층 제103호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 75800,
-   "low_manwon": 48512,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 47.11,
-   "land_area": 20.54,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 53986,
-    "p50_ratio_appr": 0.712,
-    "bid_by_prob_manwon": {
-     "40%": 51890,
-     "45%": 52890,
-     "50%": 53990,
-     "55%": 55220,
-     "60%": 56480
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 50000,
-      "prob": 28
-     },
-     {
-      "bid_manwon": 52000,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 54000,
-      "prob": 50
-     },
-     {
-      "bid_manwon": 56000,
-      "prob": 58
-     },
-     {
-      "bid_manwon": 58000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 60000,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 62000,
-      "prob": 79
-     }
-    ],
-    "fail_pct": 94,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 75800,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 60640,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 48512,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[10]": {
-   "key": "2026타경5034[10]",
-   "category": "상가",
-   "auction_id": "C12BAKCF",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제304호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 26400,
-   "low_manwon": 16896,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 39.31,
-   "land_area": 19.83,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 18786,
-    "p50_ratio_appr": 0.712,
-    "bid_by_prob_manwon": {
-     "40%": 18060,
-     "45%": 18400,
-     "50%": 18790,
-     "55%": 19220,
-     "60%": 19650
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 17000,
-      "prob": 21
-     },
-     {
-      "bid_manwon": 17500,
-      "prob": 30
-     },
-     {
-      "bid_manwon": 18000,
-      "prob": 39
-     },
-     {
-      "bid_manwon": 18500,
-      "prob": 46
-     },
-     {
-      "bid_manwon": 19000,
-      "prob": 53
-     },
-     {
-      "bid_manwon": 19500,
-      "prob": 58
-     },
-     {
-      "bid_manwon": 20000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 20500,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 21000,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 21500,
-      "prob": 78
-     }
-    ],
-    "fail_pct": 71,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 26400,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 21120,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 16896,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[7]": {
-   "key": "2026타경5034[7]",
-   "category": "상가",
-   "auction_id": "C31DSPVD",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제301호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "연립주택,다세대/빌라",
-   "appr_manwon": 17800,
-   "low_manwon": 11392,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 27.29,
-   "land_area": 13.23,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 12688,
-    "p50_ratio_appr": 0.713,
-    "bid_by_prob_manwon": {
-     "40%": 12200,
-     "45%": 12430,
-     "50%": 12690,
-     "55%": 12980,
-     "60%": 13270
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 11500,
-      "prob": 21
-     },
-     {
-      "bid_manwon": 12000,
-      "prob": 35
-     },
-     {
-      "bid_manwon": 12500,
-      "prob": 46
-     },
-     {
-      "bid_manwon": 13000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 13500,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 14500,
-      "prob": 78
-     }
-    ],
-    "fail_pct": 64,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 17800,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 14240,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 11392,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[5]": {
-   "key": "2026타경5034[5]",
-   "category": "상가",
-   "auction_id": "C47BQWEV",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제2층 제202호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 19200,
-   "low_manwon": 12288,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 26.59,
-   "land_area": 12.84,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 13717,
-    "p50_ratio_appr": 0.714,
-    "bid_by_prob_manwon": {
-     "40%": 13190,
-     "45%": 13440,
-     "50%": 13720,
-     "55%": 14030,
-     "60%": 14350
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 12500,
-      "prob": 23
-     },
-     {
-      "bid_manwon": 13000,
-      "prob": 35
-     },
-     {
-      "bid_manwon": 13500,
-      "prob": 46
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 14500,
-      "prob": 63
-     },
-     {
-      "bid_manwon": 15000,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 15500,
-      "prob": 76
-     }
-    ],
-    "fail_pct": 68,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 19200,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 15360,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 12288,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[4]": {
-   "key": "2026타경5034[4]",
-   "category": "상가",
-   "auction_id": "C72JVQLY",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제2층 제201호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 19700,
-   "low_manwon": 12608,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 27.29,
-   "land_area": 13.23,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 14080,
-    "p50_ratio_appr": 0.715,
-    "bid_by_prob_manwon": {
-     "40%": 13530,
-     "45%": 13790,
-     "50%": 14080,
-     "55%": 14400,
-     "60%": 14730
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 13000,
-      "prob": 27
-     },
-     {
-      "bid_manwon": 13500,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 48
-     },
-     {
-      "bid_manwon": 14500,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 15000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 15500,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 16000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 67,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 19700,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 15760,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 12608,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[9]": {
-   "key": "2026타경5034[9]",
-   "category": "상가",
-   "auction_id": "C75FUXSJ",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제303호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 27600,
-   "low_manwon": 17664,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 41.02,
-   "land_area": 20.77,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 19624,
-    "p50_ratio_appr": 0.711,
-    "bid_by_prob_manwon": {
-     "40%": 18860,
-     "45%": 19220,
-     "50%": 19620,
-     "55%": 20070,
-     "60%": 20530
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 18000,
-      "prob": 25
-     },
-     {
-      "bid_manwon": 18500,
-      "prob": 33
-     },
-     {
-      "bid_manwon": 19000,
-      "prob": 42
-     },
-     {
-      "bid_manwon": 19500,
-      "prob": 48
-     },
-     {
-      "bid_manwon": 20000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 20500,
-      "prob": 59
-     },
-     {
-      "bid_manwon": 21000,
-      "prob": 65
-     },
-     {
-      "bid_manwon": 21500,
-      "prob": 70
-     },
-     {
-      "bid_manwon": 22000,
-      "prob": 75
-     },
-     {
-      "bid_manwon": 22500,
-      "prob": 78
-     }
-    ],
-    "fail_pct": 72,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 27600,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 22080,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 17664,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[6]": {
-   "key": "2026타경5034[6]",
-   "category": "상가",
-   "auction_id": "C80XIRTT",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제2층 제203호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 30500,
-   "low_manwon": 19520,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 41.05,
-   "land_area": 20.79,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 21677,
-    "p50_ratio_appr": 0.711,
-    "bid_by_prob_manwon": {
-     "40%": 20840,
-     "45%": 21240,
-     "50%": 21680,
-     "55%": 22170,
-     "60%": 22680
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 20000,
-      "prob": 27
-     },
-     {
-      "bid_manwon": 21000,
-      "prob": 42
-     },
-     {
-      "bid_manwon": 22000,
-      "prob": 53
-     },
-     {
-      "bid_manwon": 23000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 24000,
-      "prob": 72
-     },
-     {
-      "bid_manwon": 25000,
-      "prob": 79
-     }
-    ],
-    "fail_pct": 74,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 30500,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 24400,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 19520,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[2]": {
-   "key": "2026타경5034[2]",
-   "category": "상가",
-   "auction_id": "C82RMOAM",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제1층 제102호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 52500,
-   "low_manwon": 33600,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 33.66,
-   "land_area": 14.17,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 37496,
-    "p50_ratio_appr": 0.714,
-    "bid_by_prob_manwon": {
-     "40%": 36040,
-     "45%": 36730,
-     "50%": 37500,
-     "55%": 38360,
-     "60%": 39230
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 34000,
-      "prob": 21
-     },
-     {
-      "bid_manwon": 35000,
-      "prob": 31
-     },
-     {
-      "bid_manwon": 36000,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 37000,
-      "prob": 47
-     },
-     {
-      "bid_manwon": 38000,
-      "prob": 53
-     },
-     {
-      "bid_manwon": 39000,
-      "prob": 59
-     },
-     {
-      "bid_manwon": 40000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 41000,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 42000,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 43000,
-      "prob": 78
-     }
-    ],
-    "fail_pct": 93,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 52500,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 42000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 33600,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경7[1]": {
-   "key": "2026타경7[1]",
-   "category": "상가",
-   "auction_id": "C84MIKHW",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 마곡동 774-4 마곡센트럴타워1  제2층 제215호",
-   "emd": "마곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 129100,
-   "low_manwon": 52879,
-   "fails": 4,
-   "bidding_date": "2026-12-03",
-   "area": 116.85,
-   "land_area": 25.08,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "발산",
-     "distance_m": 452,
-     "walk_min": 8,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "마곡",
-     "distance_m": 714,
-     "walk_min": 12,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "마곡나루",
-     "distance_m": 817,
-     "walk_min": 14,
-     "lines": [
-      "공항철도"
-     ]
-    }
-   ],
-   "station": {
-    "name": "발산",
-    "distance_m": 452,
-    "walk_min": 8,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 5호선 '발산역' 및 '마곡역'이 소재하는 등 제반 교통여건은 보통입니다.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 61646,
-    "p50_ratio_appr": 0.478,
-    "bid_by_prob_manwon": {
-     "40%": 59260,
-     "45%": 60390,
-     "50%": 61650,
-     "55%": 63060,
-     "60%": 64500
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 56000,
-      "prob": 22
-     },
-     {
-      "bid_manwon": 58000,
-      "prob": 33
-     },
-     {
-      "bid_manwon": 60000,
-      "prob": 44
-     },
-     {
-      "bid_manwon": 62000,
-      "prob": 52
-     },
-     {
-      "bid_manwon": 64000,
-      "prob": 58
-     },
-     {
-      "bid_manwon": 66000,
-      "prob": 65
-     },
-     {
-      "bid_manwon": 68000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 70000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 76,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2016-10-20"
-   },
-   "history": [
-    {
-     "date": "2026-07-23",
-     "type": "매각기일",
-     "low_manwon": 129100,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-08-26",
-     "type": "매각기일",
-     "low_manwon": 103280,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 82624,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 66099,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 52879,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[8]": {
-   "key": "2026타경5034[8]",
-   "category": "상가",
-   "auction_id": "C84XQJAU",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제3층 제302호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 17300,
-   "low_manwon": 11072,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 26.62,
-   "land_area": 12.86,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 12331,
-    "p50_ratio_appr": 0.713,
-    "bid_by_prob_manwon": {
-     "40%": 11850,
-     "45%": 12080,
-     "50%": 12330,
-     "55%": 12610,
-     "60%": 12900
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 11500,
-      "prob": 31
-     },
-     {
-      "bid_manwon": 12000,
-      "prob": 44
-     },
-     {
-      "bid_manwon": 12500,
-      "prob": 53
-     },
-     {
-      "bid_manwon": 13000,
-      "prob": 62
-     },
-     {
-      "bid_manwon": 13500,
-      "prob": 70
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 65,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 17300,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 13840,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 11072,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경5034[1]": {
-   "key": "2026타경5034[1]",
-   "category": "상가",
-   "auction_id": "C96BVXKN",
-   "region": "서울 강서구",
-   "address": "서울특별시 강서구 화곡동 1173 우장산숲아이파크근린생활시설 제비동 제1층 제101호",
-   "emd": "화곡동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 53800,
-   "low_manwon": 34432,
-   "fails": 2,
-   "bidding_date": "2026-12-03",
-   "area": 34.5,
-   "land_area": 14.57,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "화곡",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "5호선"
-     ]
-    },
-    {
-     "name": "우장산",
-     "distance_m": 503,
-     "walk_min": 9,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "화곡",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량진출입이 가능하며, 인근에 버스정류장과 지하철역(화곡역 : 서울지하철 5호선 )이 소재하는 등 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 38434,
-    "p50_ratio_appr": 0.714,
-    "bid_by_prob_manwon": {
-     "40%": 36940,
-     "45%": 37650,
-     "50%": 38430,
-     "55%": 39320,
-     "60%": 40210
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 35000,
-      "prob": 23
-     },
-     {
-      "bid_manwon": 36000,
-      "prob": 32
-     },
-     {
-      "bid_manwon": 37000,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 38000,
-      "prob": 47
-     },
-     {
-      "bid_manwon": 39000,
-      "prob": 53
-     },
-     {
-      "bid_manwon": 40000,
-      "prob": 59
-     },
-     {
-      "bid_manwon": 41000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 42000,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 43000,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 44000,
-      "prob": 78
-     }
-    ],
-    "fail_pct": 93,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-14"
-   },
-   "history": [
-    {
-     "date": "2026-10-01",
-     "type": "매각기일",
-     "low_manwon": 53800,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-04",
-     "type": "매각기일",
-     "low_manwon": 43040,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-03",
-     "type": "매각기일",
-     "low_manwon": 34432,
-     "result": null
-    },
-    {
-     "date": "2026-12-10",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
@@ -25646,7 +25633,7 @@
    ],
    "item_type": "상가",
    "appr_manwon": 21200,
-   "low_manwon": 21200,
+   "low_manwon": 16960,
    "fails": 1,
    "bidding_date": "2027-01-13",
    "area": 90.97,
@@ -25676,38 +25663,54 @@
    "traffic": "본건 소재 건물까지 차량출입이 가능하고, 인근에 버스정류장 및 지하철 4·7호선 \"노원역\"이 소재하는 등 대중교통사정은 양호한 편임.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 22699,
-    "p50_ratio_appr": 1.071,
+    "p50_manwon": 18214,
+    "p50_ratio_appr": 0.859,
     "bid_by_prob_manwon": {
-     "40%": 21820,
-     "45%": 22240,
-     "50%": 22700,
-     "55%": 23220,
-     "60%": 23750
+     "40%": 17510,
+     "45%": 17840,
+     "50%": 18210,
+     "55%": 18630,
+     "60%": 19060
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 22000,
-      "prob": 42
+      "bid_manwon": 17000,
+      "prob": 31
      },
      {
-      "bid_manwon": 23000,
+      "bid_manwon": 17500,
+      "prob": 40
+     },
+     {
+      "bid_manwon": 18000,
+      "prob": 47
+     },
+     {
+      "bid_manwon": 18500,
       "prob": 53
      },
      {
-      "bid_manwon": 24000,
-      "prob": 63
+      "bid_manwon": 19000,
+      "prob": 59
      },
      {
-      "bid_manwon": 25000,
+      "bid_manwon": 19500,
+      "prob": 65
+     },
+     {
+      "bid_manwon": 20000,
       "prob": 71
      },
      {
-      "bid_manwon": 26000,
-      "prob": 78
+      "bid_manwon": 20500,
+      "prob": 75
+     },
+     {
+      "bid_manwon": 21000,
+      "prob": 79
      }
     ],
-    "fail_pct": 96,
+    "fail_pct": 94,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -26002,6 +26005,138 @@
     }
    ]
   },
+  "2025타경13414[2]": {
+   "key": "2025타경13414[2]",
+   "category": "상가",
+   "auction_id": "C01RQRZA",
+   "region": "서울 도봉구",
+   "address": "서울특별시 도봉구 창동 731-19 더프라우드창동1동  1층 102호",
+   "emd": "창동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 134400,
+   "low_manwon": 55050,
+   "fails": 4,
+   "bidding_date": "2027-01-13",
+   "area": 58.5,
+   "land_area": 106.07,
+   "court": "서울북부지방법원",
+   "stations": [
+    {
+     "name": "창동",
+     "distance_m": 803,
+     "walk_min": 14,
+     "lines": [
+      "1호선",
+      "4호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "창동",
+    "distance_m": 803,
+    "walk_min": 14,
+    "lines": [
+     "1호선",
+     "4호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건 인근에 위치한 ‘도봉로’변으로 버스정류장이 위치하고 있음.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 62854,
+    "p50_ratio_appr": 0.468,
+    "bid_by_prob_manwon": {
+     "40%": 60420,
+     "45%": 61570,
+     "50%": 62850,
+     "55%": 64300,
+     "60%": 65760
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 58000,
+      "prob": 27
+     },
+     {
+      "bid_manwon": 60000,
+      "prob": 38
+     },
+     {
+      "bid_manwon": 62000,
+      "prob": 47
+     },
+     {
+      "bid_manwon": 64000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 66000,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 68000,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 70000,
+      "prob": 74
+     },
+     {
+      "bid_manwon": 72000,
+      "prob": 78
+     }
+    ],
+    "fail_pct": 85,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-09-30"
+   },
+   "history": [
+    {
+     "date": "2026-08-19",
+     "type": "매각기일",
+     "low_manwon": 134400,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-09-29",
+     "type": "매각기일",
+     "low_manwon": 107520,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-10-27",
+     "type": "매각기일",
+     "low_manwon": 86016,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-01",
+     "type": "매각기일",
+     "low_manwon": 68812,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-13",
+     "type": "매각기일",
+     "low_manwon": 55050,
+     "result": null
+    },
+    {
+     "date": "2027-01-20",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경13048[1]": {
    "key": "2025타경13048[1]",
    "category": "상가",
@@ -26015,7 +26150,7 @@
    "item_type": "다세대/빌라",
    "appr_manwon": 9880,
    "low_manwon": 3237,
-   "fails": 4,
+   "fails": 5,
    "bidding_date": "2027-01-13",
    "area": 30.6,
    "land_area": 17.24,
@@ -26089,7 +26224,7 @@
       "prob": 78
      }
     ],
-    "fail_pct": 51,
+    "fail_pct": 49,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -26136,6 +26271,275 @@
     },
     {
      "date": "2027-01-20",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2025타경13414[1]": {
+   "key": "2025타경13414[1]",
+   "category": "상가",
+   "auction_id": "C73UYEBW",
+   "region": "서울 도봉구",
+   "address": "서울특별시 도봉구 창동 731-19 더프라우드창동1동  1층 101호",
+   "emd": "창동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 80900,
+   "low_manwon": 33136,
+   "fails": 4,
+   "bidding_date": "2027-01-13",
+   "area": 33.56,
+   "land_area": 60.85,
+   "court": "서울북부지방법원",
+   "stations": [
+    {
+     "name": "창동",
+     "distance_m": 803,
+     "walk_min": 14,
+     "lines": [
+      "1호선",
+      "4호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "창동",
+    "distance_m": 803,
+    "walk_min": 14,
+    "lines": [
+     "1호선",
+     "4호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건 인근에 위치한 ‘도봉로’변으로 버스정류장이 위치하고 있음.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 37769,
+    "p50_ratio_appr": 0.467,
+    "bid_by_prob_manwon": {
+     "40%": 36310,
+     "45%": 37000,
+     "50%": 37770,
+     "55%": 38640,
+     "60%": 39510
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 35000,
+      "prob": 28
+     },
+     {
+      "bid_manwon": 36000,
+      "prob": 38
+     },
+     {
+      "bid_manwon": 37000,
+      "prob": 45
+     },
+     {
+      "bid_manwon": 38000,
+      "prob": 52
+     },
+     {
+      "bid_manwon": 39000,
+      "prob": 57
+     },
+     {
+      "bid_manwon": 40000,
+      "prob": 63
+     },
+     {
+      "bid_manwon": 41000,
+      "prob": 68
+     },
+     {
+      "bid_manwon": 42000,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 43000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 83,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-09-30"
+   },
+   "history": [
+    {
+     "date": "2026-08-19",
+     "type": "매각기일",
+     "low_manwon": 80900,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-09-29",
+     "type": "매각기일",
+     "low_manwon": 64720,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-10-27",
+     "type": "매각기일",
+     "low_manwon": 51776,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-01",
+     "type": "매각기일",
+     "low_manwon": 41420,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-13",
+     "type": "매각기일",
+     "low_manwon": 33136,
+     "result": null
+    },
+    {
+     "date": "2027-01-20",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경67[1]": {
+   "key": "2026타경67[1]",
+   "category": "상가",
+   "auction_id": "C23NXVUS",
+   "region": "서울 도봉구",
+   "address": "서울특별시 도봉구 도봉동 62-43 도봉투웨니퍼스트2단지 203동 1층103호",
+   "emd": "도봉동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 48200,
+   "low_manwon": 38560,
+   "fails": 1,
+   "bidding_date": "2027-01-20",
+   "area": 48.38,
+   "land_area": 20.27,
+   "court": "서울북부지방법원",
+   "stations": [
+    {
+     "name": "도봉",
+     "distance_m": 407,
+     "walk_min": 7,
+     "lines": [
+      "1호선"
+     ]
+    },
+    {
+     "name": "도봉산",
+     "distance_m": 785,
+     "walk_min": 13,
+     "lines": [
+      "1호선",
+      "7호선"
+     ]
+    },
+    {
+     "name": "수락산",
+     "distance_m": 863,
+     "walk_min": 15,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "도봉",
+    "distance_m": 407,
+    "walk_min": 7,
+    "lines": [
+     "1호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 제반 차량 출입 가능하며,인근에 노선버스정류장 및 전철역(1호선)이 소재하는 등 대중교통여건은 양호한 편임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 41349,
+    "p50_ratio_appr": 0.858,
+    "bid_by_prob_manwon": {
+     "40%": 39750,
+     "45%": 40510,
+     "50%": 41350,
+     "55%": 42300,
+     "60%": 43260
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 39000,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 40000,
+      "prob": 42
+     },
+     {
+      "bid_manwon": 41000,
+      "prob": 48
+     },
+     {
+      "bid_manwon": 42000,
+      "prob": 53
+     },
+     {
+      "bid_manwon": 43000,
+      "prob": 58
+     },
+     {
+      "bid_manwon": 44000,
+      "prob": 64
+     },
+     {
+      "bid_manwon": 45000,
+      "prob": 68
+     },
+     {
+      "bid_manwon": 46000,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 47000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 96,
+    "mape": 9.5,
+    "within10": 59.5
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2018-12-13"
+   },
+   "history": [
+    {
+     "date": "2026-12-01",
+     "type": "매각기일",
+     "low_manwon": 48200,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-20",
+     "type": "매각기일",
+     "low_manwon": 38560,
+     "result": null
+    },
+    {
+     "date": "2027-01-27",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
@@ -26463,375 +26867,6 @@
      "type": "대금지급기한",
      "low_manwon": null,
      "result": "미납"
-    }
-   ]
-  },
-  "2025타경13414[2]": {
-   "key": "2025타경13414[2]",
-   "category": "상가",
-   "auction_id": "C01RQRZA",
-   "region": "서울 도봉구",
-   "address": "서울특별시 도봉구 창동 731-19 더프라우드창동1동  1층 102호",
-   "emd": "창동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 134400,
-   "low_manwon": 86016,
-   "fails": 3,
-   "bidding_date": "",
-   "area": 58.5,
-   "land_area": 106.07,
-   "court": "서울북부지방법원",
-   "stations": [
-    {
-     "name": "창동",
-     "distance_m": 803,
-     "walk_min": 14,
-     "lines": [
-      "1호선",
-      "4호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "창동",
-    "distance_m": 803,
-    "walk_min": 14,
-    "lines": [
-     "1호선",
-     "4호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건 인근에 위치한 ‘도봉로’변으로 버스정류장이 위치하고 있음.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 97433,
-    "p50_ratio_appr": 0.725,
-    "bid_by_prob_manwon": {
-     "40%": 93660,
-     "45%": 95450,
-     "50%": 97430,
-     "55%": 99670,
-     "60%": 101940
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 90000,
-      "prob": 27
-     },
-     {
-      "bid_manwon": 95000,
-      "prob": 44
-     },
-     {
-      "bid_manwon": 100000,
-      "prob": 56
-     },
-     {
-      "bid_manwon": 105000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 110000,
-      "prob": 76
-     }
-    ],
-    "fail_pct": 95,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-09-30"
-   },
-   "history": [
-    {
-     "date": "2026-08-19",
-     "type": "매각기일",
-     "low_manwon": 134400,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-09-29",
-     "type": "매각기일",
-     "low_manwon": 107520,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-10-27",
-     "type": "매각기일",
-     "low_manwon": 86016,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-01",
-     "type": "매각기일",
-     "low_manwon": 68812,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-13",
-     "type": "매각기일",
-     "low_manwon": 55050,
-     "result": null
-    },
-    {
-     "date": "2027-01-20",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경67[1]": {
-   "key": "2026타경67[1]",
-   "category": "상가",
-   "auction_id": "C23NXVUS",
-   "region": "서울 도봉구",
-   "address": "서울특별시 도봉구 도봉동 62-43 도봉투웨니퍼스트2단지 203동 1층103호",
-   "emd": "도봉동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 48200,
-   "low_manwon": 48200,
-   "fails": 0,
-   "bidding_date": "",
-   "area": 48.38,
-   "land_area": 20.27,
-   "court": "서울북부지방법원",
-   "stations": [
-    {
-     "name": "도봉",
-     "distance_m": 407,
-     "walk_min": 7,
-     "lines": [
-      "1호선"
-     ]
-    },
-    {
-     "name": "도봉산",
-     "distance_m": 785,
-     "walk_min": 13,
-     "lines": [
-      "1호선",
-      "7호선"
-     ]
-    },
-    {
-     "name": "수락산",
-     "distance_m": 863,
-     "walk_min": 15,
-     "lines": [
-      "7호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "도봉",
-    "distance_m": 407,
-    "walk_min": 7,
-    "lines": [
-     "1호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 제반 차량 출입 가능하며,인근에 노선버스정류장 및 전철역(1호선)이 소재하는 등 대중교통여건은 양호한 편임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 51985,
-    "p50_ratio_appr": 1.079,
-    "bid_by_prob_manwon": {
-     "40%": 49970,
-     "45%": 50930,
-     "50%": 51990,
-     "55%": 53180,
-     "60%": 54390
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 50000,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 52000,
-      "prob": 50
-     },
-     {
-      "bid_manwon": 54000,
-      "prob": 58
-     },
-     {
-      "bid_manwon": 56000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 58000,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 60000,
-      "prob": 79
-     }
-    ],
-    "fail_pct": 100,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2018-12-13"
-   },
-   "history": [
-    {
-     "date": "2026-12-01",
-     "type": "매각기일",
-     "low_manwon": 48200,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-20",
-     "type": "매각기일",
-     "low_manwon": 38560,
-     "result": null
-    },
-    {
-     "date": "2027-01-27",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2025타경13414[1]": {
-   "key": "2025타경13414[1]",
-   "category": "상가",
-   "auction_id": "C73UYEBW",
-   "region": "서울 도봉구",
-   "address": "서울특별시 도봉구 창동 731-19 더프라우드창동1동  1층 101호",
-   "emd": "창동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 80900,
-   "low_manwon": 51776,
-   "fails": 3,
-   "bidding_date": "",
-   "area": 33.56,
-   "land_area": 60.85,
-   "court": "서울북부지방법원",
-   "stations": [
-    {
-     "name": "창동",
-     "distance_m": 803,
-     "walk_min": 14,
-     "lines": [
-      "1호선",
-      "4호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "창동",
-    "distance_m": 803,
-    "walk_min": 14,
-    "lines": [
-     "1호선",
-     "4호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건 인근에 위치한 ‘도봉로’변으로 버스정류장이 위치하고 있음.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 58682,
-    "p50_ratio_appr": 0.725,
-    "bid_by_prob_manwon": {
-     "40%": 56410,
-     "45%": 57490,
-     "50%": 58680,
-     "55%": 60030,
-     "60%": 61390
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 54000,
-      "prob": 26
-     },
-     {
-      "bid_manwon": 56000,
-      "prob": 38
-     },
-     {
-      "bid_manwon": 58000,
-      "prob": 47
-     },
-     {
-      "bid_manwon": 60000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 62000,
-      "prob": 63
-     },
-     {
-      "bid_manwon": 64000,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 66000,
-      "prob": 75
-     }
-    ],
-    "fail_pct": 96,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-09-30"
-   },
-   "history": [
-    {
-     "date": "2026-08-19",
-     "type": "매각기일",
-     "low_manwon": 80900,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-09-29",
-     "type": "매각기일",
-     "low_manwon": 64720,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-10-27",
-     "type": "매각기일",
-     "low_manwon": 51776,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-01",
-     "type": "매각기일",
-     "low_manwon": 41420,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-13",
-     "type": "매각기일",
-     "low_manwon": 33136,
-     "result": null
-    },
-    {
-     "date": "2027-01-20",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
     }
    ]
   },
@@ -27464,7 +27499,7 @@
    ],
    "item_type": "연립주택,다세대/빌라",
    "appr_manwon": 28000,
-   "low_manwon": 28000,
+   "low_manwon": 22400,
    "fails": 1,
    "bidding_date": "2027-01-13",
    "area": 35.31,
@@ -27506,46 +27541,38 @@
    "traffic": "본건까지 차량접근이 가능하며 인근에 노선버스정류장 및 근거리에 지하철1호선「청량리역」 등이 소재하며 제반 교통사정은 무난합니다.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 29946,
-    "p50_ratio_appr": 1.069,
+    "p50_manwon": 24000,
+    "p50_ratio_appr": 0.857,
     "bid_by_prob_manwon": {
-     "40%": 28790,
-     "45%": 29340,
-     "50%": 29950,
-     "55%": 30630,
-     "60%": 31330
+     "40%": 23070,
+     "45%": 23510,
+     "50%": 24000,
+     "55%": 24550,
+     "60%": 25110
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 28000,
-      "prob": 32
+      "bid_manwon": 23000,
+      "prob": 40
      },
      {
-      "bid_manwon": 29000,
-      "prob": 42
+      "bid_manwon": 24000,
+      "prob": 50
      },
      {
-      "bid_manwon": 30000,
-      "prob": 51
+      "bid_manwon": 25000,
+      "prob": 59
      },
      {
-      "bid_manwon": 31000,
-      "prob": 58
+      "bid_manwon": 26000,
+      "prob": 67
      },
      {
-      "bid_manwon": 32000,
-      "prob": 65
-     },
-     {
-      "bid_manwon": 33000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 34000,
-      "prob": 77
+      "bid_manwon": 27000,
+      "prob": 75
      }
     ],
-    "fail_pct": 97,
+    "fail_pct": 95,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -40023,6 +40050,143 @@
     }
    ]
   },
+  "2025타경10923[1]": {
+   "key": "2025타경10923[1]",
+   "category": "건물",
+   "auction_id": "C72OWUEB",
+   "region": "서울 영등포구",
+   "address": "서울특별시 영등포구 대림동 851-92 ",
+   "emd": "대림동",
+   "type_details": [
+    "다가구주택",
+    "대지"
+   ],
+   "item_type": "다가구",
+   "appr_manwon": 51806,
+   "low_manwon": 51806,
+   "fails": 0,
+   "bidding_date": "2026-12-17",
+   "area": 179.86,
+   "land_area": 119,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "대림",
+     "distance_m": 559,
+     "walk_min": 10,
+     "lines": [
+      "7호선",
+      "2호선"
+     ]
+    },
+    {
+     "name": "신풍",
+     "distance_m": 914,
+     "walk_min": 15,
+     "lines": [
+      "7호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "대림",
+    "distance_m": 559,
+    "walk_min": 10,
+    "lines": [
+     "7호선",
+     "2호선"
+    ]
+   },
+   "basis": "법원",
+   "court_list": {
+    "usage": "다가구주택",
+    "dept": "경매10계",
+    "place": "제112호법정",
+    "time": "1000",
+    "tel": "(02)2192-1340",
+    "bldg": null,
+    "unit": null,
+    "area": 119.0,
+    "bigo": "지분매각, 일괄매각, 공유자의 우선매수신고 1회, 제시외 건물 포함"
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량접근이 가능하며 인근에 버스정류장 및 지하철역(2·7호선 '대림역')이 소재하",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
+    "p50_manwon": 53468,
+    "p50_ratio_appr": 1.032,
+    "bid_by_prob_manwon": {
+     "40%": 51890,
+     "45%": 52820,
+     "50%": 53470,
+     "55%": 54540,
+     "60%": 55670
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 52000,
+      "prob": 41
+     },
+     {
+      "bid_manwon": 53000,
+      "prob": 46
+     },
+     {
+      "bid_manwon": 54000,
+      "prob": 52
+     },
+     {
+      "bid_manwon": 55000,
+      "prob": 57
+     },
+     {
+      "bid_manwon": 56000,
+      "prob": 62
+     },
+     {
+      "bid_manwon": 57000,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 58000,
+      "prob": 70
+     },
+     {
+      "bid_manwon": 59000,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 60000,
+      "prob": 75
+     },
+     {
+      "bid_manwon": 61000,
+      "prob": 79
+     }
+    ],
+    "fail_pct": 98,
+    "mape": 8.46,
+    "within10": 65.7
+   },
+   "rights": {
+    "base_right": "강제경매",
+    "base_date": "2025-07-16"
+   },
+   "history": [
+    {
+     "date": "2026-12-17",
+     "type": "매각기일",
+     "low_manwon": 51806,
+     "result": null
+    },
+    {
+     "date": "2026-12-24",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경1838[1]": {
    "key": "2025타경1838[1]",
    "category": "상가",
@@ -41949,332 +42113,6 @@
     },
     {
      "date": "2026-12-29",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2023타경116465[1]": {
-   "key": "2023타경116465[1]",
-   "category": "상가",
-   "auction_id": "C11AXMIQ",
-   "region": "서울 종로구",
-   "address": "서울특별시 종로구 청계천로 67, 2층202호 (관철동,종로1번가)",
-   "emd": "관철동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "근린",
-   "appr_manwon": 44400,
-   "low_manwon": 18186,
-   "fails": 4,
-   "bidding_date": "2026-12-10",
-   "area": 45.28,
-   "land_area": 8.48,
-   "court": "서울중앙지방법원",
-   "stations": [
-    {
-     "name": "종각",
-     "distance_m": 231,
-     "walk_min": 4,
-     "lines": [
-      "1호선"
-     ]
-    },
-    {
-     "name": "을지로입구",
-     "distance_m": 403,
-     "walk_min": 7,
-     "lines": [
-      "2호선"
-     ]
-    },
-    {
-     "name": "을지로3가",
-     "distance_m": 591,
-     "walk_min": 10,
-     "lines": [
-      "2호선",
-      "3호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "종각",
-    "distance_m": 231,
-    "walk_min": 4,
-    "lines": [
-     "1호선"
-    ]
-   },
-   "basis": "법원",
-   "court_list": {
-    "usage": "근린시설",
-    "dept": "경매7계",
-    "place": "4별관211호경매법정",
-    "time": "1000",
-    "tel": "530-1819(제4별관 민사집행과)",
-    "bldg": "종로1번가",
-    "unit": "2층202호",
-    "area": 45.28,
-    "bigo": null
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 \"지하철 1호선 종각역\"이 소재하는 등 제반 교통상황은 무난시됨.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 20374,
-    "p50_ratio_appr": 0.459,
-    "bid_by_prob_manwon": {
-     "40%": 19580,
-     "45%": 19960,
-     "50%": 20370,
-     "55%": 20840,
-     "60%": 21320
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 19000,
-      "prob": 31
-     },
-     {
-      "bid_manwon": 20000,
-      "prob": 46
-     },
-     {
-      "bid_manwon": 21000,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 22000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 23000,
-      "prob": 76
-     }
-    ],
-    "fail_pct": 64,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2017-10-19"
-   },
-   "history": [
-    {
-     "date": "2025-03-27",
-     "type": "매각기일",
-     "low_manwon": 44400,
-     "result": "유찰"
-    },
-    {
-     "date": "2025-05-01",
-     "type": "매각기일",
-     "low_manwon": 35520,
-     "result": "유찰"
-    },
-    {
-     "date": "2025-06-05",
-     "type": "매각기일",
-     "low_manwon": 28416,
-     "result": "유찰"
-    },
-    {
-     "date": "2025-07-10",
-     "type": "매각기일",
-     "low_manwon": 22732,
-     "result": "매각"
-    },
-    {
-     "date": "2025-07-17",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": "최고가매각불허가결정"
-    },
-    {
-     "date": "2026-11-05",
-     "type": "매각기일",
-     "low_manwon": 22732,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각기일",
-     "low_manwon": 18186,
-     "result": null
-    },
-    {
-     "date": "2026-12-17",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2023타경116465[6]": {
-   "key": "2023타경116465[6]",
-   "category": "상가",
-   "auction_id": "C43DJSTH",
-   "region": "서울 종로구",
-   "address": "서울특별시 종로구 청계천로 67, 3층304호 (관철동,종로1번가)",
-   "emd": "관철동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "근린",
-   "appr_manwon": 28400,
-   "low_manwon": 11632,
-   "fails": 4,
-   "bidding_date": "2026-12-10",
-   "area": 33.35,
-   "land_area": 6.24,
-   "court": "서울중앙지방법원",
-   "stations": [
-    {
-     "name": "종각",
-     "distance_m": 231,
-     "walk_min": 4,
-     "lines": [
-      "1호선"
-     ]
-    },
-    {
-     "name": "을지로입구",
-     "distance_m": 403,
-     "walk_min": 7,
-     "lines": [
-      "2호선"
-     ]
-    },
-    {
-     "name": "을지로3가",
-     "distance_m": 591,
-     "walk_min": 10,
-     "lines": [
-      "2호선",
-      "3호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "종각",
-    "distance_m": 231,
-    "walk_min": 4,
-    "lines": [
-     "1호선"
-    ]
-   },
-   "basis": "법원",
-   "court_list": {
-    "usage": "근린시설",
-    "dept": "경매7계",
-    "place": "4별관211호경매법정",
-    "time": "1000",
-    "tel": "530-1819(제4별관 민사집행과)",
-    "bldg": "종로1번가",
-    "unit": "3층304호",
-    "area": 33.35,
-    "bigo": null
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 \"지하철 1호선 종각역\"이 소재하는 등 제반 교통상황은 무난시됨.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 12989,
-    "p50_ratio_appr": 0.457,
-    "bid_by_prob_manwon": {
-     "40%": 12490,
-     "45%": 12720,
-     "50%": 12990,
-     "55%": 13290,
-     "60%": 13590
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 12000,
-      "prob": 27
-     },
-     {
-      "bid_manwon": 12500,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 13000,
-      "prob": 50
-     },
-     {
-      "bid_manwon": 13500,
-      "prob": 58
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 14500,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 15000,
-      "prob": 80
-     }
-    ],
-    "fail_pct": 69,
-    "mape": 9.5,
-    "within10": 59.5
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2017-10-19"
-   },
-   "history": [
-    {
-     "date": "2025-03-27",
-     "type": "매각기일",
-     "low_manwon": 28400,
-     "result": "유찰"
-    },
-    {
-     "date": "2025-05-01",
-     "type": "매각기일",
-     "low_manwon": 22720,
-     "result": "유찰"
-    },
-    {
-     "date": "2025-06-05",
-     "type": "매각기일",
-     "low_manwon": 18176,
-     "result": "유찰"
-    },
-    {
-     "date": "2025-07-10",
-     "type": "매각기일",
-     "low_manwon": 14540,
-     "result": "매각"
-    },
-    {
-     "date": "2025-07-17",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": "최고가매각불허가결정"
-    },
-    {
-     "date": "2026-11-05",
-     "type": "매각기일",
-     "low_manwon": 14540,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-10",
-     "type": "매각기일",
-     "low_manwon": 11632,
-     "result": null
-    },
-    {
-     "date": "2026-12-17",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
@@ -46258,7 +46096,7 @@
    "item_type": "근린",
    "appr_manwon": 159900,
    "low_manwon": 52396,
-   "fails": 4,
+   "fails": 5,
    "bidding_date": "2027-01-12",
    "area": 79.89,
    "land_area": 196.48,
@@ -46345,7 +46183,7 @@
       "prob": 76
      }
     ],
-    "fail_pct": 74,
+    "fail_pct": 71,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -46417,7 +46255,7 @@
    "item_type": "근린",
    "appr_manwon": 98800,
    "low_manwon": 32374,
-   "fails": 4,
+   "fails": 5,
    "bidding_date": "2027-01-12",
    "area": 54,
    "land_area": 115.54,
@@ -46512,7 +46350,7 @@
       "prob": 78
      }
     ],
-    "fail_pct": 69,
+    "fail_pct": 65,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -46584,7 +46422,7 @@
    "item_type": "근린",
    "appr_manwon": 45500,
    "low_manwon": 14909,
-   "fails": 4,
+   "fails": 5,
    "bidding_date": "2027-01-12",
    "area": 112.68,
    "land_area": 251.44,
@@ -46679,7 +46517,7 @@
       "prob": 78
      }
     ],
-    "fail_pct": 51,
+    "fail_pct": 49,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -46751,7 +46589,7 @@
    "item_type": "근린",
    "appr_manwon": 44300,
    "low_manwon": 14516,
-   "fails": 4,
+   "fails": 5,
    "bidding_date": "2027-01-12",
    "area": 101.89,
    "land_area": 251.44,
@@ -46846,7 +46684,7 @@
       "prob": 78
      }
     ],
-    "fail_pct": 50,
+    "fail_pct": 49,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -47087,9 +46925,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 66500,
-   "low_manwon": 66500,
-   "fails": 0,
-   "bidding_date": "",
+   "low_manwon": 53200,
+   "fails": 1,
+   "bidding_date": "2027-01-20",
    "area": 95.16,
    "land_area": 225.96,
    "court": "서울북부지방법원",
@@ -47123,50 +46961,42 @@
    "traffic": "본건까지 제반 차량출입 가능하며,남동측 인근에 지하철7호선 \"용마산역\"이 위치하고 ,인근 도로변에 노선버스 정류장이 소재하는 등 대중교통여건은 무남함.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 71201,
-    "p50_ratio_appr": 1.071,
+    "p50_manwon": 56906,
+    "p50_ratio_appr": 0.856,
     "bid_by_prob_manwon": {
-     "40%": 68440,
-     "45%": 69750,
-     "50%": 71200,
-     "55%": 72830,
-     "60%": 74490
+     "40%": 54700,
+     "45%": 55750,
+     "50%": 56910,
+     "55%": 58210,
+     "60%": 59540
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 68000,
-      "prob": 38
+      "bid_manwon": 54000,
+      "prob": 36
      },
      {
-      "bid_manwon": 70000,
+      "bid_manwon": 56000,
       "prob": 46
      },
      {
-      "bid_manwon": 72000,
-      "prob": 53
+      "bid_manwon": 58000,
+      "prob": 55
      },
      {
-      "bid_manwon": 74000,
-      "prob": 58
+      "bid_manwon": 60000,
+      "prob": 62
      },
      {
-      "bid_manwon": 76000,
-      "prob": 64
+      "bid_manwon": 62000,
+      "prob": 69
      },
      {
-      "bid_manwon": 78000,
-      "prob": 70
-     },
-     {
-      "bid_manwon": 80000,
+      "bid_manwon": 64000,
       "prob": 75
-     },
-     {
-      "bid_manwon": 82000,
-      "prob": 79
      }
     ],
-    "fail_pct": 99,
+    "fail_pct": 95,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -47207,9 +47037,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 84700,
-   "low_manwon": 67760,
-   "fails": 1,
-   "bidding_date": "",
+   "low_manwon": 54208,
+   "fails": 2,
+   "bidding_date": "2027-01-20",
    "area": 80.86,
    "land_area": 77.92,
    "court": "서울북부지방법원",
@@ -47243,54 +47073,46 @@
    "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 7호선 \"사가정역\"이 소재하는 등 제반 교통여건은 보통입니다.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 72864,
-    "p50_ratio_appr": 0.86,
+    "p50_manwon": 60342,
+    "p50_ratio_appr": 0.712,
     "bid_by_prob_manwon": {
-     "40%": 70040,
-     "45%": 71380,
-     "50%": 72860,
-     "55%": 74540,
-     "60%": 76230
+     "40%": 58000,
+     "45%": 59110,
+     "50%": 60340,
+     "55%": 61730,
+     "60%": 63130
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 68000,
-      "prob": 31
+      "bid_manwon": 56000,
+      "prob": 29
      },
      {
-      "bid_manwon": 70000,
+      "bid_manwon": 58000,
       "prob": 40
      },
      {
-      "bid_manwon": 72000,
-      "prob": 47
+      "bid_manwon": 60000,
+      "prob": 49
      },
      {
-      "bid_manwon": 74000,
-      "prob": 53
+      "bid_manwon": 62000,
+      "prob": 56
      },
      {
-      "bid_manwon": 76000,
-      "prob": 59
+      "bid_manwon": 64000,
+      "prob": 64
      },
      {
-      "bid_manwon": 78000,
-      "prob": 65
+      "bid_manwon": 66000,
+      "prob": 69
      },
      {
-      "bid_manwon": 80000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 82000,
-      "prob": 75
-     },
-     {
-      "bid_manwon": 84000,
-      "prob": 79
+      "bid_manwon": 68000,
+      "prob": 76
      }
     ],
-    "fail_pct": 98,
+    "fail_pct": 88,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -47337,9 +47159,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 34500,
-   "low_manwon": 27600,
-   "fails": 1,
-   "bidding_date": "",
+   "low_manwon": 22080,
+   "fails": 2,
+   "bidding_date": "2027-01-20",
    "area": 29.66,
    "land_area": 28.58,
    "court": "서울북부지방법원",
@@ -47373,46 +47195,42 @@
    "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 7호선 \"사가정역\"이 소재하는 등 제반 교통여건은 보통입니다.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 29785,
-    "p50_ratio_appr": 0.863,
+    "p50_manwon": 24647,
+    "p50_ratio_appr": 0.714,
     "bid_by_prob_manwon": {
-     "40%": 28630,
-     "45%": 29180,
-     "50%": 29780,
-     "55%": 30470,
-     "60%": 31160
+     "40%": 23690,
+     "45%": 24140,
+     "50%": 24650,
+     "55%": 25210,
+     "60%": 25790
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 28000,
-      "prob": 33
+      "bid_manwon": 23000,
+      "prob": 31
      },
      {
-      "bid_manwon": 29000,
+      "bid_manwon": 24000,
       "prob": 44
      },
      {
-      "bid_manwon": 30000,
-      "prob": 52
+      "bid_manwon": 25000,
+      "prob": 53
      },
      {
-      "bid_manwon": 31000,
-      "prob": 59
+      "bid_manwon": 26000,
+      "prob": 62
      },
      {
-      "bid_manwon": 32000,
-      "prob": 66
+      "bid_manwon": 27000,
+      "prob": 70
      },
      {
-      "bid_manwon": 33000,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 34000,
-      "prob": 78
+      "bid_manwon": 28000,
+      "prob": 77
      }
     ],
-    "fail_pct": 95,
+    "fail_pct": 80,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -47459,9 +47277,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 67100,
-   "low_manwon": 53680,
-   "fails": 1,
-   "bidding_date": "",
+   "low_manwon": 42944,
+   "fails": 2,
+   "bidding_date": "2027-01-20",
    "area": 162.3,
    "land_area": 156.4,
    "court": "서울북부지방법원",
@@ -47495,46 +47313,42 @@
    "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 7호선 \"사가정역\"이 소재하는 등 제반 교통여건은 보통입니다.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 57629,
-    "p50_ratio_appr": 0.859,
+    "p50_manwon": 47909,
+    "p50_ratio_appr": 0.714,
     "bid_by_prob_manwon": {
-     "40%": 55400,
-     "45%": 56450,
-     "50%": 57630,
-     "55%": 58950,
-     "60%": 60290
+     "40%": 46050,
+     "45%": 46930,
+     "50%": 47910,
+     "55%": 49010,
+     "60%": 50120
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 54000,
-      "prob": 32
+      "bid_manwon": 44000,
+      "prob": 25
      },
      {
-      "bid_manwon": 56000,
-      "prob": 43
+      "bid_manwon": 46000,
+      "prob": 40
      },
      {
-      "bid_manwon": 58000,
-      "prob": 52
+      "bid_manwon": 48000,
+      "prob": 51
      },
      {
-      "bid_manwon": 60000,
+      "bid_manwon": 50000,
       "prob": 59
      },
      {
-      "bid_manwon": 62000,
-      "prob": 66
+      "bid_manwon": 52000,
+      "prob": 68
      },
      {
-      "bid_manwon": 64000,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 66000,
-      "prob": 78
+      "bid_manwon": 54000,
+      "prob": 76
      }
     ],
-    "fail_pct": 97,
+    "fail_pct": 71,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -47581,9 +47395,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 43200,
-   "low_manwon": 34560,
-   "fails": 1,
-   "bidding_date": "",
+   "low_manwon": 27648,
+   "fails": 2,
+   "bidding_date": "2027-01-20",
    "area": 82.51,
    "land_area": 79.52,
    "court": "서울북부지방법원",
@@ -47617,50 +47431,50 @@
    "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 7호선 \"사가정역\"이 소재하는 등 제반 교통여건은 보통입니다.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 37094,
-    "p50_ratio_appr": 0.859,
+    "p50_manwon": 30770,
+    "p50_ratio_appr": 0.712,
     "bid_by_prob_manwon": {
-     "40%": 35660,
-     "45%": 36340,
-     "50%": 37090,
-     "55%": 37940,
-     "60%": 38810
+     "40%": 29580,
+     "45%": 30140,
+     "50%": 30770,
+     "55%": 31480,
+     "60%": 32190
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 35000,
+      "bid_manwon": 28000,
+      "prob": 22
+     },
+     {
+      "bid_manwon": 29000,
       "prob": 33
      },
      {
-      "bid_manwon": 36000,
-      "prob": 43
+      "bid_manwon": 30000,
+      "prob": 44
      },
      {
-      "bid_manwon": 37000,
-      "prob": 49
+      "bid_manwon": 31000,
+      "prob": 52
      },
      {
-      "bid_manwon": 38000,
-      "prob": 55
+      "bid_manwon": 32000,
+      "prob": 59
      },
      {
-      "bid_manwon": 39000,
-      "prob": 61
+      "bid_manwon": 33000,
+      "prob": 65
      },
      {
-      "bid_manwon": 40000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 41000,
+      "bid_manwon": 34000,
       "prob": 72
      },
      {
-      "bid_manwon": 42000,
+      "bid_manwon": 35000,
       "prob": 77
      }
     ],
-    "fail_pct": 96,
+    "fail_pct": 72,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -47707,9 +47521,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 41700,
-   "low_manwon": 33360,
-   "fails": 1,
-   "bidding_date": "",
+   "low_manwon": 26688,
+   "fails": 2,
+   "bidding_date": "2027-01-20",
    "area": 79.79,
    "land_area": 76.88,
    "court": "서울북부지방법원",
@@ -47743,50 +47557,50 @@
    "traffic": "본건까지 차량 진출입이 가능하며, 인근에 버스정류장 및 지하철 7호선 \"사가정역\"이 소재하는 등 제반 교통여건은 보통입니다.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 35806,
-    "p50_ratio_appr": 0.859,
+    "p50_manwon": 29701,
+    "p50_ratio_appr": 0.712,
     "bid_by_prob_manwon": {
-     "40%": 34420,
-     "45%": 35080,
-     "50%": 35810,
-     "55%": 36630,
-     "60%": 37460
+     "40%": 28550,
+     "45%": 29100,
+     "50%": 29700,
+     "55%": 30380,
+     "60%": 31070
     },
     "prob_by_bid": [
      {
+      "bid_manwon": 27000,
+      "prob": 22
+     },
+     {
+      "bid_manwon": 28000,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 29000,
+      "prob": 44
+     },
+     {
+      "bid_manwon": 30000,
+      "prob": 53
+     },
+     {
+      "bid_manwon": 31000,
+      "prob": 59
+     },
+     {
+      "bid_manwon": 32000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 33000,
+      "prob": 73
+     },
+     {
       "bid_manwon": 34000,
-      "prob": 36
-     },
-     {
-      "bid_manwon": 35000,
-      "prob": 45
-     },
-     {
-      "bid_manwon": 36000,
-      "prob": 51
-     },
-     {
-      "bid_manwon": 37000,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 38000,
-      "prob": 64
-     },
-     {
-      "bid_manwon": 39000,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 40000,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 41000,
       "prob": 78
      }
     ],
-    "fail_pct": 96,
+    "fail_pct": 72,
     "mape": 9.5,
     "within10": 59.5
    },
