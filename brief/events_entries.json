@@ -78,7 +78,7 @@
   "announce": "2026-11-26",
   "where": null,
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
@@ -106,7 +106,7 @@
   "announce": "2026-11-30",
   "where": "https://blog.naver.com/kins20/224480163208",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
@@ -218,7 +218,7 @@
   "announce": "2026-11-30",
   "where": "당첨자 연락(문자·카톡)",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
@@ -274,7 +274,7 @@
   "announce": "2026-11-26",
   "where": "당첨자 문자",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
@@ -302,7 +302,7 @@
   "announce": "2026-12-02",
   "where": "영상 댓글로 발표",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
@@ -344,7 +344,7 @@
   "announce": "2026-11-27",
   "where": "당첨자 연락",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
@@ -358,7 +358,7 @@
   "announce": "2026-12-01",
   "where": "정답자 선착순 기프티콘 문자 (영상 2개 모두 응모)",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "result_url": null,
   "note": null,
   "reported": false
