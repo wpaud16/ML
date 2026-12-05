@@ -156,6 +156,25 @@
    "winners": 50
   }
  },
+ "https://blog.naver.com/safeppy/224502361358": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-06",
+  "item": {
+   "announce": "2026-12-21",
+   "checked": false,
+   "condition": "2026년 소방청 공식 채널 콘텐츠를 1회 이상 본 사람",
+   "deadline": "2026-12-13",
+   "entry": "form",
+   "how": "설문 응답 후 마지막에 경품 응모를 고르고 휴대폰 번호 입력",
+   "kind": "공공기관",
+   "org": "소방청",
+   "prize": "메가커피 음료 500명, GS25 3,000원 64명, 올리브영 5,000원 26명",
+   "start": "2026-12-03",
+   "title": "2026년 소방청 공식 SNS 채널 만족도 조사",
+   "url": "https://blog.naver.com/safeppy/224502361358",
+   "winners": 590
+  }
+ },
  "https://campaign.daum-kg.net/shineyouth": {
   "deadline": "2026-12-27",
   "first": "2026-12-04",
@@ -334,6 +353,26 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://eapp.emart.com/leaflet/leafletView_EL.do": {
+  "deadline": "2026-12-06",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "이마트 앱 로그인",
+   "deadline": "2026-12-06",
+   "entry": "app",
+   "how": "이마트 앱 이벤트 페이지에서 룰렛 참여 (1인 1회)",
+   "kind": "유통·쇼핑",
+   "org": "이마트",
+   "prize": "e머니 500·1,000·2,000 (100% 당첨, 매일 선착순 5,000명)",
+   "start": "2026-12-03",
+   "title": "이마트 고래잇 페스타 e리워드 룰렛",
+   "url": "https://eapp.emart.com/leaflet/leafletView_EL.do?trcknCode=leafletMainBanner",
+   "winners": 5000
+  },
+  "soon_sent": "2026-12-06"
+ },
  "https://eapp.emart.com/news/event/progress_list_renew.do": {
   "deadline": "2026-11-30",
   "first": "2026-11-24",
@@ -450,6 +489,25 @@
    "start": "2026-11-24",
    "title": "서랍 속 노트북·태블릿 시세 확인하면 100% 당첨 룰렛",
    "url": "https://event.refurlab.com/",
+   "winners": null
+  }
+ },
+ "https://event.sbs.co.kr/app/m/musical_event.html": {
+  "deadline": "2026-12-14",
+  "first": "2026-12-06",
+  "item": {
+   "announce": "2026-12-15",
+   "checked": true,
+   "condition": "SBS play 앱 설치",
+   "deadline": "2026-12-14",
+   "entry": "app",
+   "how": "SBS play 앱을 설치하고 앱 안에서 응모",
+   "kind": "방송·언론",
+   "org": "SBS",
+   "prize": "추첨 경품 (내용 페이지에 없음)",
+   "start": "2026-11-24",
+   "title": "SBS 앱 설치 이벤트 (SBS play)",
+   "url": "https://event.sbs.co.kr/app/m/musical_event.html",
    "winners": null
   }
  },
@@ -824,7 +882,8 @@
    "title": "건강 궁금증 톡 설문 이벤트",
    "url": "https://health.kdca.go.kr",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-12-06"
  },
  "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do": {
   "deadline": "2026-12-09",
@@ -843,7 +902,28 @@
    "title": "일상 속 건강 궁금증, 톡(Talk) 터놓고 이야기해 주세요!",
    "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do?notice_sn=281",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-12-06"
+ },
+ "https://jeju.childcare.go.kr/ccef/community/notice/NoticeSl.jsp": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-09",
+   "entry": "form",
+   "how": "공지 링크나 QR로 만족도 설문 응답",
+   "kind": "공공기관",
+   "org": "한국영유아보육·교육진흥원",
+   "prize": "GS25 모바일 상품권 1만원 170명",
+   "start": "2026-11-30",
+   "title": "2026년 대국민 데이터 제공 만족도 조사",
+   "url": "https://jeju.childcare.go.kr/ccef/community/notice/NoticeSl.jsp?BBSGB=47&BID=2201876&VGB=Y&flag=Sl",
+   "winners": 170
+  },
+  "soon_sent": "2026-12-06"
  },
  "https://kepcoquiz.kr": {
   "deadline": "2026-11-30",
@@ -1079,6 +1159,25 @@
    "winners": 20
   },
   "soon_sent": "2026-12-04"
+ },
+ "https://mediahub.seoul.go.kr/archives/2020074": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "서울 소울스팟 3곳 방문",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "소울스팟 표지판 QR을 찍고 AR 게임을 완료해 추천 장소 3곳 스탬프 모으기",
+   "kind": "공공기관",
+   "org": "서울특별시",
+   "prize": "컬쳐랜드 모바일 문화상품권 5,000원 (완주자 전원, 소진 시 조기 종료)",
+   "start": null,
+   "title": "소울스팟으로 즐기는 K-콘텐츠 미션투어 완주 이벤트",
+   "url": "https://mediahub.seoul.go.kr/archives/2020074",
+   "winners": null
+  }
  },
  "https://mediahub.seoul.go.kr/missions/2000319": {
   "deadline": "2026-11-22",
@@ -1472,6 +1571,25 @@
    "winners": 200000
   }
  },
+ "https://survey.gg.go.kr/app/cscenter/view.do": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-06",
+  "item": {
+   "announce": "2026-12-28",
+   "checked": true,
+   "condition": "패널 회원가입, 만 14세 이상 경기·서울·인천 거주자",
+   "deadline": "2026-12-20",
+   "entry": "login",
+   "how": "기간 안에 경기도 온라인 여론조사 패널로 새로 가입",
+   "kind": "공공기관",
+   "org": "경기도",
+   "prize": "GS25 모바일 상품권 3,000원 1,000명",
+   "start": "2026-12-01",
+   "title": "2026년 경기도 온라인 여론조사 연말 신규 패널 가입 이벤트",
+   "url": "https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116",
+   "winners": 1000
+  }
+ },
  "https://talk.daegu.go.kr": {
   "deadline": "2026-12-03",
   "first": "2026-11-28",
@@ -1667,6 +1785,64 @@
    "winners": 10
   },
   "soon_sent": "2026-12-04"
+ },
+ "https://www.cwsisul.or.kr/bbs/board.php": {
+  "deadline": "2026-12-14",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "공단 시설 방문 (선착순인지 추첨인지 공지 안에서 서로 다르게 적혀 있음)",
+   "deadline": "2026-12-14",
+   "entry": "form",
+   "how": "공단 시설 앞 가족 셀카와 이용 소감을 네이버폼으로 제출",
+   "kind": "공공기관",
+   "org": "창원시설공단",
+   "prize": "창원사랑상품권(누비전) 2만원 50명",
+   "start": "2026-12-01",
+   "title": "「우리 가족, 행복 한 컷!」 시설 이용 인증 이벤트",
+   "url": "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub06_04_01&wr_id=7078",
+   "winners": 50
+  }
+ },
+ "https://www.ddm.go.kr/health/selectBbsNttView.do": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "동대문구 주민·보건소 이용자 대상",
+   "deadline": "2026-12-09",
+   "entry": "form",
+   "how": "공지의 URL이나 QR로 설문 응답",
+   "kind": "공공기관",
+   "org": "동대문구 보건소",
+   "prize": "GS편의점 모바일 상품권 5,000원 50명",
+   "start": "2026-11-18",
+   "title": "2027년 통합건강증진사업 주민 요구도 조사",
+   "url": "https://www.ddm.go.kr/health/selectBbsNttView.do?key=1335&bbsNo=221&nttNo=196731",
+   "winners": 50
+  },
+  "soon_sent": "2026-12-06"
+ },
+ "https://www.epeople.go.kr/nep/thk/subj/SubjThinkList.npaid": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "국민생각함에서 설문 응답 후 경품 응모",
+   "kind": "공공기관",
+   "org": "외교부",
+   "prize": "모바일 상품권 1만원 50명",
+   "start": "2026-12-08",
+   "title": "2026년 외교부 공공데이터 대국민 수요조사 (설문 이벤트)",
+   "url": "https://www.epeople.go.kr/nep/thk/subj/SubjThinkList.npaid",
+   "winners": 50
+  }
  },
  "https://www.gg.go.kr/bbs/boardView.do": {
   "deadline": "2026-12-04",
@@ -2559,7 +2735,8 @@
    "title": "뉴스레터 만족도 조사",
    "url": "https://www.instagram.com/p/DgJiC-yE1YX/",
    "winners": 200
-  }
+  },
+  "soon_sent": "2026-12-06"
  },
  "https://www.instagram.com/p/DgL-3j9gTcp": {
   "deadline": "2026-12-03",
@@ -2598,7 +2775,8 @@
    "title": "사천 영상 퀴즈 이벤트",
    "url": "https://www.instagram.com/p/DgL-i7YytuF",
    "winners": 160
-  }
+  },
+  "soon_sent": "2026-12-06"
  },
  "https://www.instagram.com/p/DgL1buEyY1N": {
   "deadline": "2026-12-13",
@@ -2656,7 +2834,8 @@
    "title": "목우촌 할인상품 댓글 이벤트",
    "url": "https://www.instagram.com/p/DgMALLpEzdc",
    "winners": 118
-  }
+  },
+  "soon_sent": "2026-12-06"
  },
  "https://www.instagram.com/p/DgMVYlftsx8": {
   "deadline": "2026-12-08",
@@ -3170,7 +3349,8 @@
    "title": "레드플래그 테스트 인증 이벤트",
    "url": "https://www.instagram.com/p/DgWY7nWk7W4",
    "winners": 100
-  }
+  },
+  "soon_sent": "2026-12-06"
  },
  "https://www.instagram.com/p/DgWkjeHt9os": {
   "deadline": "2026-12-06",
@@ -3331,6 +3511,26 @@
   },
   "soon_sent": "2026-11-26"
  },
+ "https://www.jeju.go.kr/jejueo/community/event.htm": {
+  "deadline": "2026-12-08",
+  "first": "2026-12-06",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": true,
+   "condition": "제주도청 홈페이지 회원가입·로그인",
+   "deadline": "2026-12-08",
+   "entry": "login",
+   "how": "보기 4개 낱말 중 뜻이 틀린 번호를 찾아 이벤트 응모 게시판에 답과 한마디 입력",
+   "kind": "공공기관",
+   "org": "제주특별자치도·제주학연구센터",
+   "prize": "모바일 상품권 1만원 상당 100명",
+   "start": "2026-10-09",
+   "title": "제주어왓 2026년 가을 퀴즈 이벤트",
+   "url": "https://www.jeju.go.kr/jejueo/community/event.htm",
+   "winners": 100
+  },
+  "soon_sent": "2026-12-06"
+ },
  "https://www.kca.go.kr/home/sub.do": {
   "deadline": "2026-12-25",
   "first": "2026-11-19",
@@ -3467,6 +3667,25 @@
    "title": "엘지닷 연말결산 12월 프로모션 퀴즈",
    "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
    "winners": 4001
+  }
+ },
+ "https://www.lguplus.com/benefit-event/ongoing": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "U+one 앱 설치·로그인",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "U+one 앱에서 10일 이상 출석하면 자동 응모",
+   "kind": "기업",
+   "org": "LG유플러스",
+   "prize": "유튜브 프리미엄 추가 1개월 할인 쿠폰, 네이버페이 2,000원, 다이소 1,000원 상품권",
+   "start": "2026-12-01",
+   "title": "12월 U+one 앱 출석체크 이벤트",
+   "url": "https://www.lguplus.com/benefit-event/ongoing",
+   "winners": null
   }
  },
  "https://www.miryang.go.kr": {
@@ -3780,6 +3999,44 @@
    "winners": 210
   }
  },
+ "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "만 14세 이상",
+   "deadline": "2026-12-20",
+   "entry": "form",
+   "how": "설문 양식에 2027년 새해 소원, 이름, 거주 동, 휴대폰 번호 입력",
+   "kind": "공공기관",
+   "org": "서울특별시 서초구",
+   "prize": "모바일 상품권 2만원 상당 27명",
+   "start": "2026-12-01",
+   "title": "서초구 소식지 12월호 독자참여 새해 소원 이벤트",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250&searchType=S",
+   "winners": 27
+  }
+ },
+ "https://www.seongnam.go.kr/bbs010501/406156": {
+  "deadline": "2026-12-15",
+  "first": "2026-12-06",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "유효한 의견 제출자 대상 추첨",
+   "deadline": "2026-12-15",
+   "entry": "form",
+   "how": "통합예약 홈페이지의 오류나 개선의견을 제출",
+   "kind": "공공기관",
+   "org": "성남시",
+   "prize": "커피 모바일 상품권 1만원 상당 50명",
+   "start": null,
+   "title": "성남시 홈페이지 오류 찾기·개선의견 제안 이벤트",
+   "url": "https://www.seongnam.go.kr/bbs010501/406156",
+   "winners": 50
+  }
+ },
  "https://www.skt-100day.com": {
   "deadline": "2026-12-18",
   "first": "2026-11-29",
@@ -3797,6 +4054,25 @@
    "title": "2026 SBS 가요대전 30주년 방청권 응모",
    "url": "https://www.skt-100day.com/",
    "winners": 150
+  }
+ },
+ "https://www.v1365.or.kr/news/events/read/201": {
+  "deadline": "2026-12-11",
+  "first": "2026-12-06",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 공개 계정, 전광판 설치 장소 방문",
+   "deadline": "2026-12-11",
+   "entry": "sns",
+   "how": "@kvc1365 팔로우 후 전광판의 자원봉사 영상을 찍어 #2026자원봉사주간·장소와 함께 게시하고 계정 태그",
+   "kind": "공공기관",
+   "org": "한국중앙자원봉사센터",
+   "prize": "모바일 상품권 1만원 10명",
+   "start": "2026-12-02",
+   "title": "[이벤트] 전광판에서 만난 자원봉사, 찰칵!",
+   "url": "https://www.v1365.or.kr/news/events/read/201",
+   "winners": 10
   }
  },
  "https://www.wbridge.or.kr/platform/gnrl/notice/selectNoticeView.do": {
