@@ -25,11 +25,11 @@ footer{{font-size:12px;color:#7A746B;text-align:center}}
 .mx-s{{width:20px;height:20px;border-radius:5px;border:1px solid #00000025;flex:none}}.mx-r{{font-size:12px;color:#7A746B;width:30px}}
 .mx-i em{{font-style:normal;font-size:11px;background:#E8C27A;border-radius:6px;padding:1px 6px}}.mx-tip{{font-size:13px;color:#5A554D;margin-top:8px}}.mx-save{{color:#1F1D1A}}
 </style></head><body><main><h1>☀️ {e(d["date"])} 오늘의 날씨·코디</h1>
-<section><img src="card1.png" alt="오늘의 날씨"></section>{looks}
+<section><img src="card1.png" alt="오늘의 날씨"></section>
 <section class="mx"><h2>👕 내 옷으로 코디 받기</h2><p class="mx-d">입고 싶은 옷 1~2개를 쉼표로 적으면, 오늘 날씨에 맞춰 나머지를 채운 3벌을 보여줘요. 마음에 드는 코디는 💾 저장 → GitHub 화면에서 <b>Commit changes</b> 누르면 매일 추천 후보에 들어가요.</p>
 <div class="mx-row"><input id="mixIn" placeholder="예: 오렌지 니트, 연청 데님" enterkeyhint="go"><button id="mixGo">추천</button></div>
 <div><button class="mx-ex">오렌지 니트</button><button class="mx-ex">네이비 코트, 연청 데님</button><button class="mx-ex">버건디 맨투맨</button><button class="mx-ex">크림 터틀넥</button></div>
-<div id="mixOut"></div></section>
+<div id="mixOut"></div></section>{looks}
 <footer>{e(d.get("footer",""))}</footer></main>
 <script>window.W={json.dumps(dict(tmin=int(d["tmin"]),tmax=int(d["tmax"]),rain=d.get("level","없음")!="없음"))};</script>
 <script src="../mix.js"></script><script>mixInit()</script></body></html>'''
