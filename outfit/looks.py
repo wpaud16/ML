@@ -122,18 +122,39 @@ def pin_query(items, b, n):
     return ' '.join(words + ['men', SEASON_EN[b], 'outfit', STYLE_EN[n % len(STYLE_EN)]])
 
 
+def my_looks(b):
+    """2026-12-07 사용자: 코디 페이지 '내 옷으로 코디'에서 저장한 코디(outfit/my_looks/*.json) — 내 옷이라 확실 → 후보에 추가.
+    저장 때 정한 기온대(bands)에 맞는 날만. 제목 앞에 '내 옷 · '."""
+    import glob, json, os
+    out = []
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'my_looks', '*.json'))):
+        try:
+            r = json.load(open(f, encoding='utf-8'))
+            if b in (r.get('bands') or []) and r.get('items'):
+                out.append(('내 옷 · ' + r['title'], r.get('kind', 'tee'), r['items'], r.get('tip', ''), r.get('pin')))
+        except Exception as e:
+            print('my_looks', f, e)
+    return out
+
+
 def pick(tmin, tmax, rain, recent_titles, seed):
     """recent_titles: {제목: 며칠 전} (또는 옛 형식 set). 가장 오래 안 보여준 코디부터 3개."""
     b = band(tmin, tmax)
-    pool = LOOKS[b]
+    mine = my_looks(b)
+    pool = LOOKS[b] + mine
     if not isinstance(recent_titles, dict):
         recent_titles = {t: 1 for t in recent_titles}
     order = sorted(range(len(pool)), key=lambda i: ((i - seed) % len(pool)))
     use = sorted(order, key=lambda i: -recent_titles.get(pool[i][0], 999))[:3]   # 안 보여준 것(999) → 오래전 것 순
     out = []
     for i in use:
-        title, kind, items, tip = pool[i]
+        title, kind, items, tip = pool[i][:4]
         items = [dict(x) for x in items]
+        if len(pool[i]) > 4:   # 내 옷 코디: 가진 옷 그대로 (비 와도 색 바꾸지 않고 안내만)
+            if rain:
+                tip = tip + ' 비 소식 — 우산 챙기기.'
+            out.append(dict(title=title, kind=kind, items=items, tip=tip, pin=pool[i][4] or pin_query(items, b, seed + i)))
+            continue
         if rain:
             items = [RAIN_SHOES if x['role'] == 'shoes' and x['color'] in [C[c] for c in LIGHT | {'brown'}] else x for x in items]
             for x in items:
