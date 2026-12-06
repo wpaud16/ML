@@ -134,7 +134,7 @@
   "announce": "2026-12-04",
   "where": "문자(추첨 12/1~12/4)",
   "status": "pending",
-  "checked": "2026-12-05",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -148,7 +148,7 @@
   "announce": "2026-12-07",
   "where": "인스타 @ilovewood_korea",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -232,7 +232,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -246,7 +246,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -260,7 +260,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -316,7 +316,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -330,7 +330,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -386,7 +386,7 @@
   "announce": "2026-12-04",
   "where": "유튜브 고정댓글",
   "status": "pending",
-  "checked": "2026-12-05",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -414,7 +414,7 @@
   "announce": null,
   "where": "영상 댓글로 발표",
   "status": "pending",
-  "checked": "2026-12-04",
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -442,7 +442,7 @@
   "announce": null,
   "where": "추첨 후 개별 지급(네이버페이)",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -456,7 +456,7 @@
   "announce": null,
   "where": "12월 중 착한가격업소 누리집 공지 · 문자 쿠폰",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -470,7 +470,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -498,7 +498,7 @@
   "announce": null,
   "where": "추첨 후 기프티콘 문자",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
@@ -526,7 +526,7 @@
   "announce": "2026-12-07",
   "where": "당첨자 문자(아메리카노)",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-07",
   "result_url": null,
   "note": null,
   "reported": false
