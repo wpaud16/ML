@@ -134,6 +134,13 @@ def _w3_model(tab):
 _RUN = {}
 
 
+def _gap(d):
+    """감정 후 시세 상승형 (감정가 < 시세 85% & 1년 +8%↑) — 2026-12-07 사용자 결정: 이 물건은 최종 = max(새 앙상블, 운영 예측).
+    추가 모델 8개는 감정가를 그대로 기준으로 써서 운영의 상승형 규칙을 1/9로 희석하던 것 (영통에듀파크 12/2 -17%).
+    백테스트(2024-07~, 1,070건): 전체 4.324→4.297%, 최근12개월 5.011→4.968%, 상승형 52건 6.91→6.36% (치우침 +2.2→+0.2%), 나머지 그대로."""
+    return (d.r_appr_mkt.astype(float) < 0.85) & (d.mom12.astype(float).fillna(0) > 0.08) & (d.heat.astype(float) > 0)
+
+
 def predict(df, row, c_op):
     """df: 학습 데이터(load_train), row: target_row 결과(1행, danji·s_* 포함), c_op: 운영 최종 중심(log 낙찰가/시세).
     반환 dict(c_new, members, within3, precise, pool, note)."""
@@ -153,6 +160,7 @@ def predict(df, row, c_op):
     Pm = predict_members(_RUN['fits'], te)
     fl = float(np.log(te.low.iloc[0] / te.mkt.iloc[0]) + np.log(FLOOR))
     c_new = max(float(np.mean(list(Pm.iloc[0].values) + [c_op])), fl)
+    if bool(_gap(row).iloc[0]): c_new = max(c_new, float(c_op))   # 상승형 보정 (2026-12-07)
     Pm2 = Pm.assign(op=c_op)
     p3 = float(_RUN['w3'].predict_proba(w3_frame(te, Pm2, c_new))[0, 1])
     precise = p3 >= cfg['within3_th']
@@ -198,6 +206,8 @@ def calibrate(start='2023-10-01', log=print):
     fl = np.log(F.low / F.mkt) + np.log(FLOOR)
     ok = P.notna().all(axis=1)
     c_new = np.maximum(P[ok].mean(axis=1), fl[ok]).reindex(F.index)
+    g = _gap(F) & ok
+    c_new[g] = np.maximum(c_new[g], op[g])   # 상승형 보정 (2026-12-07, predict 와 같게)
     res = F.y - c_new; ae = (np.exp(res) - 1).abs()
     C = w3_frame(F[ok], P[ok], c_new[ok]).reindex(F.index)
     tab = C.assign(hit=(ae <= 0.03).astype(int), date=F.date, m0=F.m0, res=res)[ok]
