@@ -154,7 +154,8 @@
    "title": "12월 지식재산 보호 퀴즈 이벤트",
    "url": "https://blog.naver.com/koipa_ip/224483853792",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-12-07"
  },
  "https://blog.naver.com/safeppy/224502361358": {
   "deadline": "2026-12-13",
@@ -3212,7 +3213,8 @@
    "title": "눈 내리는 빛의 숲 SNS 소문내기",
    "url": "https://www.instagram.com/p/DgPCgzWILX7/",
    "winners": 43
-  }
+  },
+  "soon_sent": "2026-12-07"
  },
  "https://www.instagram.com/p/DgPF3IhvvTu": {
   "deadline": "2026-12-06",
@@ -3392,6 +3394,25 @@
   },
   "soon_sent": "2026-12-04"
  },
+ "https://www.instagram.com/p/DgY1xcPmNBa": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "SNS 팔로우, 2027년에 보고 싶은 콘텐츠를 댓글로 남기고 프로필 링크의 구글폼 제출",
+   "kind": "공공기관",
+   "org": "경상북도개발공사",
+   "prize": "에어팟5 ANC 1명, 네이버페이 3만 원 40명, GS25 1만 원 100명",
+   "start": "2026-12-01",
+   "title": "경상북도개발공사 콘텐츠 댓글 추천 이벤트",
+   "url": "https://www.instagram.com/p/DgY1xcPmNBa/",
+   "winners": 141
+  }
+ },
  "https://www.instagram.com/p/DgZgHOUEj11": {
   "deadline": "2026-12-06",
   "first": "2026-12-05",
@@ -3412,6 +3433,25 @@
   },
   "soon_sent": "2026-12-05"
  },
+ "https://www.instagram.com/p/DgZmNk-Gd2S": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-15",
+   "checked": true,
+   "condition": "공식 SNS 3곳 팔로우",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "인스타그램·페이스북·카카오톡 채널 3곳을 팔로우하고 캡처 화면을 구글폼으로 제출",
+   "kind": "공공기관",
+   "org": "충청남도 금산군",
+   "prize": "배달의민족 모바일 상품권 1만 원 50명",
+   "start": "2026-12-01",
+   "title": "금산군 공식 SNS 팔로우 인증 이벤트",
+   "url": "https://www.instagram.com/p/DgZmNk-Gd2S/",
+   "winners": 50
+  }
+ },
  "https://www.instagram.com/p/DgbbusrEkHW": {
   "deadline": "2026-12-08",
   "first": "2026-12-05",
@@ -3431,6 +3471,66 @@
    "winners": 25
   },
   "soon_sent": "2026-12-05"
+ },
+ "https://www.instagram.com/p/DgcLbM9k-an": {
+  "deadline": "2026-12-07",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "SNS 팔로우",
+   "deadline": "2026-12-07",
+   "entry": "sns",
+   "how": "공식 SNS 팔로우, 이벤트 게시물에 가장 궁금한 포럼 주제를 댓글로 달고 캡처를 응모 폼에 첨부",
+   "kind": "공공기관",
+   "org": "성남산업진흥원",
+   "prize": "맘스터치 싸이플렉스버거 세트 50명",
+   "start": "2026-12-02",
+   "title": "성남산업진흥원 기업성장 포럼 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgcLbM9k-an/",
+   "winners": 50
+  },
+  "soon_sent": "2026-12-07"
+ },
+ "https://www.instagram.com/p/Dgd5_HEo3qF": {
+  "deadline": "2026-12-08",
+  "first": "2026-12-07",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-08",
+   "entry": "form",
+   "how": "게시물 마지막 장의 QR코드나 프로필 링크로 우수사례 투표",
+   "kind": "공공기관",
+   "org": "한국원자력환경공단",
+   "prize": "커피 쿠폰 1만 원 200명",
+   "start": null,
+   "title": "2026년 KORAD 혁신·적극행정 우수사례 국민 공감투표",
+   "url": "https://www.instagram.com/p/Dgd5_HEo3qF/",
+   "winners": 200
+  },
+  "soon_sent": "2026-12-07"
+ },
+ "https://www.instagram.com/p/Dgd9ebqI00W": {
+  "deadline": "2026-12-08",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-09",
+   "checked": true,
+   "condition": "인스타그램 공개 개인 계정, 경품 받을 때까지 팔로우 유지",
+   "deadline": "2026-12-08",
+   "entry": "sns",
+   "how": "@csa_stargram 팔로우, 게시물 좋아요, '참여 완료'가 들어간 응원 댓글",
+   "kind": "공공기관",
+   "org": "국민연금공단",
+   "prize": "다이소 모바일 상품권 5천 원 320명",
+   "start": "2026-12-03",
+   "title": "국민연금공단 노후준비지원센터 인스타 오픈 이벤트",
+   "url": "https://www.instagram.com/p/Dgd9ebqI00W/",
+   "winners": 320
+  },
+  "soon_sent": "2026-12-07"
  },
  "https://www.instagram.com/p/DgdywhukVkX": {
   "deadline": "2026-12-08",
@@ -3489,7 +3589,8 @@
    "title": "누들핏W 산타 이벤트",
    "url": "https://www.instagram.com/p/DggXjnkkbXN/",
    "winners": 10
-  }
+  },
+  "soon_sent": "2026-12-07"
  },
  "https://www.instagram.com/reel/Df4DYOcz2Q3": {
   "deadline": "2026-11-29",
@@ -3510,6 +3611,64 @@
    "winners": 6
   },
   "soon_sent": "2026-11-26"
+ },
+ "https://www.instagram.com/robotlogin": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-09",
+   "entry": "sns",
+   "how": "@robotlogin 팔로우, 릴스 3개에 좋아요와 질문 답 댓글, 프로필 링크의 구글폼 제출",
+   "kind": "공공기관",
+   "org": "한국로봇산업진흥원",
+   "prize": "컴포즈커피 아이스 아메리카노 30명",
+   "start": "2026-12-03",
+   "title": "로보토피아: 입국심사관 인스타 릴스 팔로우+댓글 이벤트",
+   "url": "https://www.instagram.com/robotlogin/",
+   "winners": 30
+  },
+  "soon_sent": "2026-12-07"
+ },
+ "https://www.instagram.com/semas_2014": {
+  "deadline": "2026-12-15",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": false,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-15",
+   "entry": "sns",
+   "how": "@semas_2014의 수상작 릴스를 스토리나 친구에게 공유하고 네이버폼에 인증 제출, 이벤트 게시물에 '참여 완료' 댓글",
+   "kind": "공공기관",
+   "org": "소상공인시장진흥공단 경기남부지역본부",
+   "prize": "디지털 온누리상품권 1만 원 25명",
+   "start": "2026-12-02",
+   "title": "전통시장 AI 홍보영상 수상작 공유 이벤트",
+   "url": "https://www.instagram.com/semas_2014/",
+   "winners": 25
+  }
+ },
+ "https://www.instagram.com/yamazaki.home.korea": {
+  "deadline": "2026-12-16",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2026-12-23",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-16",
+   "entry": "sns",
+   "how": "@yamazaki.home.korea 팔로우하고 피드 공유",
+   "kind": "기업",
+   "org": "야마자키실업",
+   "prize": "야마자키 제품 1개 3명, 투썸플레이스 1만 원 10명",
+   "start": "2026-11-25",
+   "title": "야마자키 인스타그램 팔로우 이벤트",
+   "url": "https://www.instagram.com/yamazaki.home.korea/",
+   "winners": 13
+  }
  },
  "https://www.jeju.go.kr/jejueo/community/event.htm": {
   "deadline": "2026-12-08",
@@ -3805,6 +3964,25 @@
    "winners": null
   }
  },
+ "https://www.nongshim.com/promotion/event/view/2026/11_neoguri/mob/neoguri_event": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-07",
+  "item": {
+   "announce": "2027-01-12",
+   "checked": true,
+   "condition": "만 18세 이상, 구매와 상관없이 응모 가능 (인스타그램 이벤트는 제품 사진을 해시태그와 함께 올려야 함)",
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "이벤트 페이지에서 마요네즈 던지기 게임(20초 안에 3그릇)을 깬 뒤 이름·연락처·주소 입력",
+   "kind": "기업",
+   "org": "농심",
+   "prize": "황금 너구리 카드+금 1돈 1명, 너구리 멀티팩 1박스 10명 (인스타그램 인증 이벤트는 별도: 황금카드+금 1돈 20명, 애플워치 SE 10명 등)",
+   "start": null,
+   "title": "매콤마요 볶음너구리 출시기념 이벤트 (게임 이벤트)",
+   "url": "https://www.nongshim.com/promotion/event/view/2026/11_neoguri/mob/neoguri_event",
+   "winners": 11
+  }
+ },
  "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do": {
   "deadline": null,
   "first": "2026-11-29",
@@ -3860,7 +4038,8 @@
    "title": "「가입하고, 배우고, 선물받고!」 이벤트",
    "url": "https://www.parents.go.kr/usr/wap/detail.do?app=10170&seq=8211618",
    "winners": 320
-  }
+  },
+  "soon_sent": "2026-12-07"
  },
  "https://www.samsung.com/sec/event/galaxy-s26/promotion": {
   "deadline": "2026-12-31",
