@@ -1015,7 +1015,7 @@ function spy(){var c=D.querySelector('.pane.on .dchips');if(!c)return;var lim=c.
 var tk=0;window.addEventListener('scroll',function(){if(!tk){tk=1;requestAnimationFrame(function(){tk=0;spy();});}},{passive:true});
 window.addEventListener('resize',setH);
 function firstPane(m){var k=load('pane-'+m);if(k&&D.getElementById(k))return k;var p=D.querySelector('.pane[id][data-main="'+m+'"]');return p&&p.id;}
-function go(h,scroll){if(!h)return false;var el=D.getElementById(h);if(!el)return false;
+function go(h,scroll){if(!h)return false;if(/^p-/.test(h))return calGo(h);var el=D.getElementById(h);if(!el)return false;
  var pm=el.getAttribute('data-main')||(el.closest&&el.closest('[data-main]')||{getAttribute:function(){return '';}}).getAttribute('data-main');
  if(pm&&pm!='my'&&pm!='score')return false;   /* 2026-12-03: 종류별 칸은 숨김 → 예전 주소(#apt-soon 등)는 캘린더로 */
  if(el.classList.contains('tab')||el.classList.contains('mainh')){var pid=firstPane(el.getAttribute('data-main')||h);if(pid)showPane(pid);window.scrollTo(0,0);return true;}
@@ -1024,6 +1024,16 @@ function go(h,scroll){if(!h)return false;var el=D.getElementById(h);if(!el)retur
 $$('.tab').forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();var pid=firstPane(t.getAttribute('data-main'));if(pid){showPane(pid);history.replaceState(null,'','#'+pid);}window.scrollTo(0,0);});});
 $$('.sub-t').forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();var pid=t.getAttribute('data-pane');showPane(pid);history.replaceState(null,'','#'+pid);window.scrollTo(0,0);});});
 window.addEventListener('hashchange',function(){go(location.hash.slice(1),true);});
+/* 2026-12-07 사용자 요청: 성적표 물건명 → 캘린더의 그 기일·그 물건 줄로 이동해 펼침 (조건 밖 물건이어도 그 날 목록에 붙여 보여줌) */
+var FORCE=null;
+D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#p-"]');if(!a)return;e.preventDefault();
+ var h=a.getAttribute('href').slice(1);history.replaceState(null,'','#'+h);calGo(h);});
+function calGo(h){var run=function(){var el=D.getElementById(h),x=null;if(!el)return;SRC.forEach(function(s){if(s.e===el)x=s;});if(!x||!x.d)return;
+  showPane('my-list',true);FORCE=x;SEL=x.d;YM=[+SEL.slice(0,4),+SEL.slice(5,7)-1];cal();
+  var r=$$('#cal .cal-sum').filter(function(q){return q._e===el;})[0];if(!r){setH();return;}
+  for(var p=r.parentNode;p&&p.id!='cal';p=p.parentNode)if(p.hidden){p.hidden=false;var hd=p.previousSibling;if(hd&&hd.classList)hd.classList.add('on');}
+  if(!r.classList.contains('on'))r.click();setH();setTimeout(function(){r.scrollIntoView({block:'start'});window.scrollBy(0,-(parseInt(getComputedStyle(R).getPropertyValue('--navh'))||0)-8);},0);};
+ if(D.getElementById(h)&&SRC.some(function(s){return s.e.id===h;}))run();else LOADALL().then(run);return true;}
 /* 캘린더 탭 (2026-11-22, 예전 '내 조건'): 고른 종류·구의 물건을 매각기일 달력으로 → 날짜 누르면 한 줄 요약 → 요약 누르면 카드 */
 var CATS=[['apt','🏢 아파트'],['ot','🏬 오피스텔'],['shop','🏪 상가'],['bldg','🏙 건물']];
 var TD=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
@@ -1112,28 +1122,26 @@ function cal(){var box=D.getElementById('cal');box.innerHTML='';var y=YM[0],m=YM
  var nx=D.createElement('button');nx.type='button';nx.textContent='›';nx.disabled=nm>hi;nx.onclick=function(){goM(nm);};
  var tt=D.createElement('b');tt.textContent=y+'.'+(m+1);hd.appendChild(pv);hd.appendChild(tt);hd.appendChild(nx);box.appendChild(hd);
  /* 주말 기일 물건이 있는 달만 토·일 칸도 (보통 법원 경매는 평일) */
- var wk=[],w=null,last=new Date(Date.UTC(y,m+1,0)).getUTCDate(),C7=ks.some(function(k){var g=new Date(k+'T00:00:00Z').getUTCDay();return k.slice(0,7)==cur&&(g==0||g==6)&&(SHOWPAST||cur!=tm||k>=TD);});
+ var wk=[],w=null,last=new Date(Date.UTC(y,m+1,0)).getUTCDate(),C7=ks.some(function(k){var g=new Date(k+'T00:00:00Z').getUTCDay();return k.slice(0,7)==cur&&(g==0||g==6);});
  for(var d=1;d<=last;d++){var ix=(new Date(Date.UTC(y,m,d)).getUTCDay()+6)%7;if(!C7&&ix>4)continue;
   if(!w){w=[];wk.push(w);for(var i=0;i<ix;i++)w.push(null);}else if(ix==0){w=[];wk.push(w);}w.push(y+'-'+p2(m+1)+'-'+p2(d));}
- var pastW=wk.filter(function(w){return !w.some(function(k){if(!k||k<TD)return false;var g=new Date(k+'T00:00:00Z').getUTCDay();return (g>0&&g<6)||BY[k];});}),fold=cur==tm&&pastW.length>0;
- if(fold){var pn=0;pastW.forEach(function(w){w.forEach(function(k){if(k&&BY[k])pn+=BY[k].length;});});
-  var pb=D.createElement('button');pb.type='button';pb.className='cal-past';pb.textContent=(SHOWPAST?'▾ 지난 주 접기':'▸ 지난 주 보기')+(pn?' · 결과 '+pn+'건':'');
-  pb.onclick=function(){SHOWPAST=!SHOWPAST;cal();setH();};box.appendChild(pb);}
+ /* 2026-12-07 사용자 요청: 지난 주 접기 없이 한 달 전체를 그대로 */
  var GT='repeat('+(C7?7:5)+',1fr)';
  var wh=D.createElement('div');wh.className='cal-wk';wh.style.gridTemplateColumns=GT;wh.innerHTML='<div>월</div><div>화</div><div>수</div><div>목</div><div>금</div>'+(C7?'<div>토</div><div>일</div>':'');box.appendChild(wh);
- wk.forEach(function(w){if(fold&&!SHOWPAST&&pastW.indexOf(w)>=0)return;var row=D.createElement('div');row.className='cal-row';row.style.gridTemplateColumns=GT;box.appendChild(row);var hit=false;
+ wk.forEach(function(w){var row=D.createElement('div');row.className='cal-row';row.style.gridTemplateColumns=GT;box.appendChild(row);var hit=false;
   w.forEach(function(k){var c=D.createElement('div');if(!k){c.className='cal-d empty';row.appendChild(c);return;}
    var n=(BY[k]||[]).length;c.className='cal-d'+(n?' has':'')+(k<TD?' past':'')+(k==TD?' today':'')+(k==SEL?' sel':'');
    c.innerHTML='<div class="dn">'+k.slice(8)+'</div><div class="dc">('+(n?'<b>'+n+'</b>':'0')+'건)</div>';
    c.onclick=function(){SEL=k;cal();setH();};if(k==SEL)hit=true;row.appendChild(c);});
   if(hit)box.appendChild(openDay());});undated(box);}
 function openDay(){var o=D.createElement('div');o.className='cal-open';var xs=BY[SEL]||[];
+ if(FORCE&&FORCE.d==SEL&&xs.indexOf(FORCE)<0)xs=xs.concat([FORCE]);
  var h=D.createElement('h4');h.textContent=dl(SEL)+' · '+xs.length+'건'+(SEL<TD?' · 지난 기일':'');o.appendChild(h);
  if(!xs.length){var p=D.createElement('div');p.className='fempty';p.textContent='이 날은 조건에 맞는 경매가 없어요';o.appendChild(p);}
  rows(o,xs,SEL);return o;}
 /* 2026-12-03 사용자 요청: 같은 사건(한 건물 여러 호실)은 한 줄로 묶고, 줄이 많은 날은 지역별로 접기 */
 var FOLD=12,OPENRG={};
-function one(box,x,unit){var r=D.createElement('div');r.className='cal-sum'+(unit?' unit':'');r.innerHTML=sumOf(x,unit);var k=x.e.cloneNode(true);k.removeAttribute('id');k.hidden=true;
+function one(box,x,unit){var r=D.createElement('div');r.className='cal-sum'+(unit?' unit':'');r.innerHTML=sumOf(x,unit);r._e=x.e;var k=x.e.cloneNode(true);k.removeAttribute('id');k.hidden=true;
  r.onclick=function(){k.hidden=!k.hidden;r.classList.toggle('on',!k.hidden);setH();};box.appendChild(r);box.appendChild(k);}
 function nums(g,a){return g.map(function(x){return parseFloat(x.e.getAttribute(a));}).filter(function(v){return !isNaN(v);});}
 function rg(a,nd,u){if(!a.length)return '';var lo=Math.min.apply(0,a),hi=Math.max.apply(0,a);return lo.toFixed(nd)+(hi-lo>=Math.pow(10,-nd)/2?'~'+hi.toFixed(nd):'')+u;}
