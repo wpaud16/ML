@@ -1,15 +1,15 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T06:58:01+09:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T05:29:08+09:00",
  "station_source": "카카오 로컬",
  "counts": {
-  "listed": 961,
-  "wrong_type": 419,
+  "listed": 913,
+  "wrong_type": 373,
   "other_region": 0,
   "over_budget": 43,
   "no_station": 0,
-  "far": 38,
-  "sold": 4,
+  "far": 37,
+  "sold": 3,
   "rights": 92,
   "shown": 364,
   "court_drop": 1,
@@ -41894,9 +41894,9 @@
    ],
    "item_type": "상가,오피스텔,근린",
    "appr_manwon": 21600,
-   "low_manwon": 11059,
+   "low_manwon": 8847,
    "fails": 4,
-   "bidding_date": "",
+   "bidding_date": "2027-01-05",
    "area": 27.65,
    "land_area": null,
    "court": "서울서부지방법원",
@@ -41930,42 +41930,38 @@
    "traffic": "본건까지 차량접근 가능하며, 인근에 노선버스정류장 및 지하철역(3호선 구파발역)이 소재 하는 등 제반 교통상황은 보통시 됨.",
    "pred": {
     "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2279건)",
-    "p50_manwon": 12498,
-    "p50_ratio_appr": 0.579,
+    "p50_manwon": 9932,
+    "p50_ratio_appr": 0.46,
     "bid_by_prob_manwon": {
-     "40%": 12010,
-     "45%": 12240,
-     "50%": 12500,
-     "55%": 12780,
-     "60%": 13080
+     "40%": 9550,
+     "45%": 9730,
+     "50%": 9930,
+     "55%": 10160,
+     "60%": 10390
     },
     "prob_by_bid": [
      {
-      "bid_manwon": 11500,
-      "prob": 26
+      "bid_manwon": 9000,
+      "prob": 21
      },
      {
-      "bid_manwon": 12000,
-      "prob": 40
+      "bid_manwon": 9500,
+      "prob": 39
      },
      {
-      "bid_manwon": 12500,
-      "prob": 50
+      "bid_manwon": 10000,
+      "prob": 52
      },
      {
-      "bid_manwon": 13000,
-      "prob": 59
+      "bid_manwon": 10500,
+      "prob": 63
      },
      {
-      "bid_manwon": 13500,
-      "prob": 67
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 75
+      "bid_manwon": 11000,
+      "prob": 73
      }
     ],
-    "fail_pct": 91,
+    "fail_pct": 68,
     "mape": 9.5,
     "within10": 59.5
    },
@@ -41997,6 +41993,18 @@
      "type": "매각기일",
      "low_manwon": 11059,
      "result": "유찰"
+    },
+    {
+     "date": "2027-01-05",
+     "type": "매각기일",
+     "low_manwon": 8847,
+     "result": null
+    },
+    {
+     "date": "2027-01-12",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
     }
    ]
   },
