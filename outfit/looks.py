@@ -124,14 +124,14 @@ def pin_query(items, b, n):
 
 def my_looks(b):
     """2026-12-07 사용자: 코디 페이지 '내 옷으로 코디'에서 저장한 코디(outfit/my_looks/*.json) — 내 옷이라 확실 → 후보에 추가.
-    저장 때 정한 기온대(bands)에 맞는 날만. 제목 앞에 '내 옷 · '."""
+    저장 때 정한 기온대(bands)에 맞는 날만. 제목은 그대로 (사용자: '내 옷' 표시 빼기)."""
     import glob, json, os
     out = []
     for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'my_looks', '*.json'))):
         try:
             r = json.load(open(f, encoding='utf-8'))
             if b in (r.get('bands') or []) and r.get('items'):
-                out.append(('내 옷 · ' + r['title'], r.get('kind', 'tee'), r['items'], r.get('tip', ''), r.get('pin')))
+                out.append((r['title'], r.get('kind', 'tee'), r['items'], r.get('tip', ''), r.get('pin')))
         except Exception as e:
             print('my_looks', f, e)
     return out
