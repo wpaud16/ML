@@ -129,14 +129,54 @@ def prob(kind, row, cfg=None):
     return float(1 / (1 + np.exp(-(a * _lg(p) + b * float(x.ridx.iloc[0] >= 1) + c0))))
 
 
+LIVE_MIN = 60   # 실제 결과 재보정에 필요한 최소 건수
+
+
+def live_recal(kind):
+    """실제 결과 재보정 (2026-12-07 사용자 결정, 아파트만).
+    학습 자료가 '끝내 낙찰된 사건'뿐이라 유찰 확률이 낮게 나옴 (11~12월 실제 56% vs 예측 36%, 1회 유찰 후 실제 18~34% vs 2~10%).
+    predictions/results.json 의 실제 결과(유찰/매각)와 그 예측일 파일의 '보정 전' 확률로 로지스틱 재보정 (같은 사건 여러 물건은 사건당 가중 1).
+    시간 순 검증 150건: 브라이어 0.202→0.152, 정확도 74.7→82.0%. 반환 (a, b, n) 또는 None."""
+    key = 'live_' + kind
+    if key in _CACHE: return _CACHE[key]
+    out = None
+    try:
+        if kind == 'apt':
+            P = os.path.join(HERE, 'predictions')
+            res = json.load(open(os.path.join(P, 'results.json'), encoding='utf-8'))
+            rows, cache = [], {}
+            for x in (res.values() if isinstance(res, dict) else res):
+                if not isinstance(x, dict) or x.get('category') != '아파트' or x.get('status') not in ('유찰', '낙찰', '매각'): continue
+                f = os.path.join(P, (x.get('pred_date') or x.get('bidding_date') or '') + '.json')
+                if not os.path.exists(f): continue
+                if f not in cache: cache[f] = json.load(open(f, encoding='utf-8')).get('items', {})
+                fi = (cache[f].get(x['key']) or {}).get('fail') or {}
+                rp = fi.get('raw_pct', fi.get('prob_pct'))
+                if rp is None: continue
+                rows.append((x['key'].split('[')[0], min(max(rp / 100, .005), .995), int(x['status'] == '유찰')))
+            if len(rows) >= LIVE_MIN:
+                d = pd.DataFrame(rows, columns=['case', 'p', 'fail'])
+                if d.fail.nunique() == 2:
+                    w = 1 / d.groupby('case').case.transform('size')
+                    m = LogisticRegression(C=1.0).fit(_lg(d.p.values).reshape(-1, 1), d.fail, sample_weight=w)
+                    out = (float(m.coef_[0][0]), float(m.intercept_[0]), len(d))
+    except Exception:
+        out = None
+    _CACHE[key] = out
+    return out
+
+
 def fail_info(kind, row, cfg=None):
     try:
         cfg = cfg or json.load(open(CFG))
-        p = prob(kind, row, cfg)
+        p = raw = prob(kind, row, cfg)
+        lv = live_recal(kind)
+        if lv: p = float(1 / (1 + np.exp(-(lv[0] * _lg(raw) + lv[1]))))
         m = cfg[kind]['first' if int(row.fails.iloc[0]) == 0 else 'later']
         lvl = '높음' if p >= .7 else ('보통' if p >= .3 else '낮음')
-        return dict(prob_pct=int(round(p * 100)), level=lvl,
-                    note=f"백테스트: 이 회차 유형 평균 유찰률 {m['actual_pct']}% · 예측 정확도 {m['acc_pct']}%")
+        return dict(prob_pct=int(round(p * 100)), raw_pct=int(round(raw * 100)), level=lvl,
+                    note=(f"최근 실제 결과 {lv[2]}건으로 보정" if lv else
+                          f"백테스트: 이 회차 유형 평균 유찰률 {m['actual_pct']}% · 예측 정확도 {m['acc_pct']}%"))
     except Exception as e:
         return dict(error=f'{type(e).__name__}: {e}'[:200])
 

@@ -142,6 +142,9 @@ def _gap(d):
 
 
 PREV_CAP = 1.05
+# 최근 3개월 실거래 없는 물건 -1% (2026-12-07 사용자 결정). 백테스트 전체 4.242→4.210%, 최근12 4.860→4.793%,
+# 기간 4구간 중 3구간 개선 (2026년 이런 물건 치우침 -3.0%).
+NO_TR3 = -0.01
 
 
 def _prev_cap(d):
@@ -174,6 +177,7 @@ def predict(df, row, c_op):
     fl = float(np.log(te.low.iloc[0] / te.mkt.iloc[0]) + np.log(FLOOR))
     c_new = max(float(np.mean(list(Pm.iloc[0].values) + [c_op])), fl)
     if bool(_gap(row).iloc[0]): c_new = max(c_new, float(c_op))   # 상승형 보정 (2026-12-07)
+    if pd.isna(te.s_tr3.iloc[0]): c_new += NO_TR3                 # 3개월 실거래 없음 (2026-12-07)
     c_new = max(min(c_new, float(_prev_cap(te).iloc[0])), fl)     # 유찰 상한 (2026-12-07)
     Pm2 = Pm.assign(op=c_op)
     p3 = float(_RUN['w3'].predict_proba(w3_frame(te, Pm2, c_new))[0, 1])
@@ -222,6 +226,7 @@ def calibrate(start='2023-10-01', log=print):
     c_new = np.maximum(P[ok].mean(axis=1), fl[ok]).reindex(F.index)
     g = _gap(F) & ok
     c_new[g] = np.maximum(c_new[g], op[g])   # 상승형 보정 (2026-12-07, predict 와 같게)
+    c_new[ok & F.s_tr3.isna()] += NO_TR3                                      # 3개월 실거래 없음 (2026-12-07)
     c_new[ok] = np.maximum(np.minimum(c_new[ok], _prev_cap(F)[ok]), fl[ok])   # 유찰 상한 (2026-12-07)
     res = F.y - c_new; ae = (np.exp(res) - 1).abs()
     C = w3_frame(F[ok], P[ok], c_new[ok]).reindex(F.index)
