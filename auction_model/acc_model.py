@@ -141,6 +141,19 @@ def _gap(d):
     return (d.r_appr_mkt.astype(float) < 0.85) & (d.mom12.astype(float).fillna(0) > 0.08) & (d.heat.astype(float) > 0)
 
 
+PREV_CAP = 1.05
+
+
+def _prev_cap(d):
+    """유찰 물건 상한 (2026-12-07 사용자 결정): 직전 회차 최저가에도 아무도 안 샀으니 예측 ≤ 직전 최저가 × 1.05.
+    직전 최저가 = 감정가와 현재 최저가 사이 기하 보간. 유찰 없으면 +inf. (log 낙찰가/시세 기준)
+    백테스트(2024-07~, 1,070건): 전체 4.297→4.242%, 최근12개월 4.968→4.860%, 서울 2025-10~ 4.73→4.48%,
+    직전 최저가 넘게 예측한 79건 6.98→6.24% (치우침 -3.1→-1.1%). 기간 4구간 모두 안 나빠짐. 한강현대 14.24→13.34억."""
+    f = d.fails.astype(float)
+    prev = d.appr * (d.low / d.appr) ** ((f - 1).clip(lower=0) / f.where(f > 0, 1))
+    return pd.Series(np.where(f >= 1, np.log(prev * PREV_CAP / d.mkt), np.inf), index=d.index)
+
+
 def predict(df, row, c_op):
     """df: 학습 데이터(load_train), row: target_row 결과(1행, danji·s_* 포함), c_op: 운영 최종 중심(log 낙찰가/시세).
     반환 dict(c_new, members, within3, precise, pool, note)."""
@@ -161,6 +174,7 @@ def predict(df, row, c_op):
     fl = float(np.log(te.low.iloc[0] / te.mkt.iloc[0]) + np.log(FLOOR))
     c_new = max(float(np.mean(list(Pm.iloc[0].values) + [c_op])), fl)
     if bool(_gap(row).iloc[0]): c_new = max(c_new, float(c_op))   # 상승형 보정 (2026-12-07)
+    c_new = max(min(c_new, float(_prev_cap(te).iloc[0])), fl)     # 유찰 상한 (2026-12-07)
     Pm2 = Pm.assign(op=c_op)
     p3 = float(_RUN['w3'].predict_proba(w3_frame(te, Pm2, c_new))[0, 1])
     precise = p3 >= cfg['within3_th']
@@ -208,6 +222,7 @@ def calibrate(start='2023-10-01', log=print):
     c_new = np.maximum(P[ok].mean(axis=1), fl[ok]).reindex(F.index)
     g = _gap(F) & ok
     c_new[g] = np.maximum(c_new[g], op[g])   # 상승형 보정 (2026-12-07, predict 와 같게)
+    c_new[ok] = np.maximum(np.minimum(c_new[ok], _prev_cap(F)[ok]), fl[ok])   # 유찰 상한 (2026-12-07)
     res = F.y - c_new; ae = (np.exp(res) - 1).abs()
     C = w3_frame(F[ok], P[ok], c_new[ok]).reindex(F.index)
     tab = C.assign(hit=(ae <= 0.03).astype(int), date=F.date, m0=F.m0, res=res)[ok]
