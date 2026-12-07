@@ -1015,7 +1015,18 @@ function spy(){var c=D.querySelector('.pane.on .dchips');if(!c)return;var lim=c.
 var tk=0;window.addEventListener('scroll',function(){if(!tk){tk=1;requestAnimationFrame(function(){tk=0;spy();});}},{passive:true});
 window.addEventListener('resize',setH);
 function firstPane(m){var k=load('pane-'+m);if(k&&D.getElementById(k))return k;var p=D.querySelector('.pane[id][data-main="'+m+'"]');return p&&p.id;}
-function go(h,scroll){if(!h)return false;if(/^p-/.test(h))return calGo(h);var el=D.getElementById(h);if(!el)return false;
+/* 2026-12-08 사용자 요청: 지난 물건 카드 '상세 ↗' 옆 '📊 성적표 ↗' → 성적표의 그 물건 줄로 (성적표 물건명 → 카드의 반대) */
+function scA(id){return id?D.querySelector('.pane a[href="#'+id+'"]'):null;}
+function toScore(k,id){if(!scA(id))return;var a=D.createElement('a');a.href='#s-'+id;a.textContent='📊 성적표 ↗';
+ var ds=k.querySelectorAll('a[target="_blank"]'),d=ds[ds.length-1];
+ if(d){d.parentNode.insertBefore(a,d.nextSibling);d.parentNode.insertBefore(D.createTextNode(' · '),a);}
+ else{var w=D.createElement('div');w.className='s';w.appendChild(a);k.appendChild(w);}}
+function scoreGo(id){var a=scA(id);if(!a)return false;var p=a.closest('.pane[id]');if(p)showPane(p.id,true);
+ var tr=a.closest('tr')||a;setTimeout(function(){tr.scrollIntoView({block:'start'});window.scrollBy(0,-(parseInt(getComputedStyle(R).getPropertyValue('--navh'))||0)-8);
+  tr.style.outline='2px solid #F0B429';setTimeout(function(){tr.style.outline='';},2500);},0);return true;}
+D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#s-p-"]');if(!a)return;e.preventDefault();e.stopPropagation();
+ var h=a.getAttribute('href').slice(1);history.replaceState(null,'','#'+h);scoreGo(h.slice(2));},true);
+function go(h,scroll){if(!h)return false;if(/^p-/.test(h))return calGo(h);if(/^s-p-/.test(h))return scoreGo(h.slice(2));var el=D.getElementById(h);if(!el)return false;
  var pm=el.getAttribute('data-main')||(el.closest&&el.closest('[data-main]')||{getAttribute:function(){return '';}}).getAttribute('data-main');
  if(pm&&pm!='my'&&pm!='score')return false;   /* 2026-12-03: 종류별 칸은 숨김 → 예전 주소(#apt-soon 등)는 캘린더로 */
  if(el.classList.contains('tab')||el.classList.contains('mainh')){var pid=firstPane(el.getAttribute('data-main')||h);if(pid)showPane(pid);window.scrollTo(0,0);return true;}
@@ -1142,7 +1153,7 @@ function openDay(){var o=D.createElement('div');o.className='cal-open';var xs=BY
  rows(o,xs,SEL);return o;}
 /* 2026-12-03 사용자 요청: 같은 사건(한 건물 여러 호실)은 한 줄로 묶고, 줄이 많은 날은 지역별로 접기 */
 var FOLD=12,OPENRG={};
-function one(box,x,unit){var r=D.createElement('div');r.className='cal-sum'+(unit?' unit':'');r.innerHTML=sumOf(x,unit);r._e=x.e;var k=x.e.cloneNode(true);k.removeAttribute('id');k.hidden=true;
+function one(box,x,unit){var r=D.createElement('div');r.className='cal-sum'+(unit?' unit':'');r.innerHTML=sumOf(x,unit);r._e=x.e;var k=x.e.cloneNode(true);k.removeAttribute('id');k.hidden=true;toScore(k,x.e.id);
  r.onclick=function(){k.hidden=!k.hidden;r.classList.toggle('on',!k.hidden);setH();};box.appendChild(r);box.appendChild(k);}
 function nums(g,a){return g.map(function(x){return parseFloat(x.e.getAttribute(a));}).filter(function(v){return !isNaN(v);});}
 function rg(a,nd,u){if(!a.length)return '';var lo=Math.min.apply(0,a),hi=Math.max.apply(0,a);return lo.toFixed(nd)+(hi-lo>=Math.pow(10,-nd)/2?'~'+hi.toFixed(nd):'')+u;}
