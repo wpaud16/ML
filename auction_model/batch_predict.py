@@ -338,7 +338,7 @@ def update_results(today):
         # 법원에서 먼저 확인한 매각은 리치고에 응찰자 수가 올라올 때까지 다시 확인 (2026-11-11)
         # 2026-11-12: 법원 결과는 나중에 바로잡힐 수 있어(덕현: 변경→매각) 리치고 인원이 채워질 때까지 매번 다시 맞춤
         if rid in res and res[rid]['status'] in ('매각', '유찰', '변경', '취하', '기각', '정지') \
-                and not (res[rid].get('source') == '법원' and res[rid].get('bidders') is None): continue
+                and not (res[rid]['status'] == '매각' and res[rid].get('bidders') is None): continue   # 2026-12-08: 리치고 출처도 인원 빠지면 다시
         page = auction_detail(it['auction_id'])
         status, actual, bidders, second = '결과대기', None, None, None
         if page:
@@ -358,6 +358,10 @@ def update_results(today):
             # 리치고에 아직 결과가 없으면 법원 사건 조회 결과 사용 (법원은 당일 올라옴, 응찰자 수는 없음)
             status = cr['status']; source = '법원'
             if cr.get('actual_manwon'): actual = cr['actual_manwon']
+            # 2026-12-08: 리치고는 매각가보다 응찰자 수를 먼저 올림(진행중·매각가 없음·인원 있음) → 법원 매각이면 그 인원 사용
+            if status == '매각' and page and (page.get('bidders') or 0) > 0:
+                bidders = page['bidders']
+                if page.get('secondHighBiddingPrice'): second = int(page['secondHighBiddingPrice'] / 1e4)
         r = dict(source=source,key=k, auction_id=it.get('auction_id'), category=it.get('category', '아파트'), danji_name=it.get('danji_name'), area=it.get('area'), region=it.get('region'),
                  bidding_date=bd, pred_date=it['pred_date'], low_manwon=it.get('low_manwon'),
                  bid_by_prob_manwon=it.get('bid_by_prob_manwon'), status=status, checked=today,
