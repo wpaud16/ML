@@ -176,6 +176,25 @@
    "winners": 590
   }
  },
+ "https://campaign.daum-kg.net/2026sse": {
+  "deadline": null,
+  "first": "2026-12-08",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "캠페인 페이지에서 이름·연락처 입력 후 참여",
+   "kind": "공공기관",
+   "org": "행정안전부",
+   "prize": null,
+   "start": null,
+   "title": "쉽게 배우는 사회연대경제 공익캠페인",
+   "url": "https://campaign.daum-kg.net/2026sse/",
+   "winners": null
+  }
+ },
  "https://campaign.daum-kg.net/shineyouth": {
   "deadline": "2026-12-27",
   "first": "2026-12-04",
@@ -531,6 +550,25 @@
    "winners": 700
   }
  },
+ "https://facebook.com/nhrckr/posts/pfbid02p8KPMwMkhfvxcTsYnaMfP628G1ZR8fNTmuEsx98TAQab5x4jgGRRKsi1JphKqDvkl": {
+  "deadline": "2026-12-15",
+  "first": "2026-12-08",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-15",
+   "entry": "sns",
+   "how": "SNS 만족도 설문 참여",
+   "kind": "공공기관",
+   "org": "국가인권위원회",
+   "prize": "황금올리브치킨+콜라 20명",
+   "start": "2026-12-04",
+   "title": "2026 국가인권위원회 SNS 만족도 조사 이벤트",
+   "url": "https://facebook.com/nhrckr/posts/pfbid02p8KPMwMkhfvxcTsYnaMfP628G1ZR8fNTmuEsx98TAQab5x4jgGRRKsi1JphKqDvkl",
+   "winners": 20
+  }
+ },
  "https://form.naver.com/response/5RJbFtDBf7Z": {
   "deadline": null,
   "first": "2026-11-25",
@@ -747,6 +785,25 @@
   },
   "soon_sent": "2026-12-04"
  },
+ "https://forms.gle/ZUA4nJT8RPz4Vvo28": {
+  "deadline": "2026-12-16",
+  "first": "2026-12-08",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-16",
+   "entry": "form",
+   "how": "구글폼 설문(약 5분) 작성",
+   "kind": "공공기관",
+   "org": "행정안전부",
+   "prize": "편의점 상품권 5천원 100명, 우수의견 아이스크림 쿠폰 1만원 3명",
+   "start": "2026-11-19",
+   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사 이벤트",
+   "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+   "winners": 103
+  }
+ },
  "https://forms.gle/cik6fFZic5rA3EdZ8": {
   "deadline": "2026-11-22",
   "first": "2026-11-19",
@@ -846,6 +903,25 @@
   },
   "soon_sent": "2026-12-04"
  },
+ "https://happyedu.moe.go.kr": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-08",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "메인 페이지 이벤트 팝업에서 빈칸 정답 작성 후 제출",
+   "kind": "공공기관",
+   "org": "교육부",
+   "prize": "모바일상품권 (인원 미기재)",
+   "start": null,
+   "title": "행복한교육 2026년 겨울호 이벤트 (빈칸 퀴즈)",
+   "url": "https://happyedu.moe.go.kr/",
+   "winners": null
+  }
+ },
  "https://harpersbazaar.co.kr/event/detail/242": {
   "deadline": "2026-12-06",
   "first": "2026-11-19",
@@ -905,6 +981,26 @@
    "winners": 50
   },
   "soon_sent": "2026-12-06"
+ },
+ "https://isurvey.panel.co.kr/": {
+  "deadline": "2026-12-09",
+  "first": "2026-12-08",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-09",
+   "entry": "form",
+   "how": "온라인 설문 링크로 만족도 조사 응답",
+   "kind": "공공기관",
+   "org": "한국영유아보육·교육진흥원",
+   "prize": "GS25 모바일상품권 1만원 170명",
+   "start": "2026-11-30",
+   "title": "2026년 대국민 데이터 제공 만족도 조사",
+   "url": "https://isurvey.panel.co.kr/?Alias=8139233100",
+   "winners": 170
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://jeju.childcare.go.kr/ccef/community/notice/NoticeSl.jsp": {
   "deadline": "2026-12-09",
@@ -1631,6 +1727,25 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://tfood.go.kr/tfweb/ncs/ncs104View.do": {
+  "deadline": "2026-12-14",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-14",
+   "entry": "form",
+   "how": "공지에 연결된 네이버폼으로 퀴즈 정답 제출",
+   "kind": "공공기관",
+   "org": "식품안전정보원",
+   "prize": "아이스 아메리카노 모바일쿠폰 100명",
+   "start": "2026-12-01",
+   "title": "식품이력퀴즈 이벤트, 이력제품 찾아보자!",
+   "url": "https://tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966&menuCd=0001",
+   "winners": 100
+  }
+ },
  "https://timeetf.co.kr/board/board.php": {
   "deadline": "2026-12-15",
   "first": "2026-11-30",
@@ -1825,6 +1940,25 @@
    "winners": 50
   },
   "soon_sent": "2026-12-06"
+ },
+ "https://www.ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do": {
+  "deadline": "2026-12-16",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-21",
+   "checked": false,
+   "condition": "AI이솦 로그인",
+   "deadline": "2026-12-16",
+   "entry": "login",
+   "how": "AI이솦 사이트의 서비스 페이지에서 힌트를 찾아 퀴즈 정답 제출",
+   "kind": "방송·언론",
+   "org": "EBS",
+   "prize": "CU 모바일상품권 5천원 + AI이솦 NFC 키링 100명",
+   "start": "2026-11-26",
+   "title": "도전! AI이솦 퀴즈쇼",
+   "url": "https://www.ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78560",
+   "winners": 100
+  }
  },
  "https://www.epeople.go.kr/nep/thk/subj/SubjThinkList.npaid": {
   "deadline": "2026-12-31",
@@ -3014,7 +3148,8 @@
    "title": "연말 덕담 이벤트",
    "url": "https://www.instagram.com/p/DgORLKNk47u",
    "winners": 150
-  }
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://www.instagram.com/p/DgOdDEzv4VU": {
   "deadline": "2026-12-06",
@@ -3332,7 +3467,8 @@
    "title": "비전 빈칸 퀴즈 이벤트",
    "url": "https://www.instagram.com/p/DgWVPoIjzq0",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://www.instagram.com/p/DgWY7nWk7W4": {
   "deadline": "2026-12-09",
@@ -3592,6 +3728,64 @@
   },
   "soon_sent": "2026-12-07"
  },
+ "https://www.instagram.com/p/Dgo8x7-EVv8": {
+  "deadline": "2026-12-10",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-11",
+   "checked": true,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-10",
+   "entry": "sns",
+   "how": "@nongshim 팔로우 후 '원조' 또는 '불맛'을 댓글로 투표",
+   "kind": "기업",
+   "org": "농심",
+   "prize": "오징어집 3봉 + 불오징어집 3봉 20명",
+   "start": null,
+   "title": "오징어집 vs 불오징어집 취향 투표",
+   "url": "https://www.instagram.com/p/Dgo8x7-EVv8/",
+   "winners": 20
+  },
+  "soon_sent": "2026-12-08"
+ },
+ "https://www.instagram.com/p/DgoF8V6kVcv": {
+  "deadline": "2026-12-14",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-14",
+   "entry": "sns",
+   "how": "@nongshim 팔로우 후 올리브영 판매 제품과 달라진 점을 댓글로 작성",
+   "kind": "기업",
+   "org": "농심",
+   "prize": "닭다리너겟 럭키박스 10명",
+   "start": null,
+   "title": "닭다리너겟 양념치킨맛 '달라진 점' 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgoF8V6kVcv/",
+   "winners": 10
+  }
+ },
+ "https://www.instagram.com/p/DgohWm7kTM2": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-15",
+   "checked": true,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "@nongshim 팔로우 후 '★★★★★'와 너구링 리뷰를 댓글로 작성",
+   "kind": "기업",
+   "org": "농심",
+   "prize": "너구링 4봉 3명",
+   "start": null,
+   "title": "너구링 별점 5점 리뷰 이벤트",
+   "url": "https://www.instagram.com/p/DgohWm7kTM2/",
+   "winners": 3
+  }
+ },
  "https://www.instagram.com/reel/Df4DYOcz2Q3": {
   "deadline": "2026-11-29",
   "first": "2026-11-24",
@@ -3769,6 +3963,25 @@
   },
   "soon_sent": "2026-11-30"
  },
+ "https://www.koddi.or.kr/bbs/notice01_view.jsp": {
+  "deadline": "2026-12-15",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-15",
+   "entry": "form",
+   "how": "장애통계데이터포털 [알림]-[통계 퀴즈]에서 퀴즈 응답",
+   "kind": "공공기관",
+   "org": "한국장애인개발원",
+   "prize": "모바일상품권 5천원 70명",
+   "start": "2026-11-18",
+   "title": "11월 장애통계데이터포털 방문자 참여 퀴즈 이벤트",
+   "url": "https://www.koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431013",
+   "winners": 70
+  }
+ },
  "https://www.korea.kr/etc/byulbyulList.do": {
   "deadline": "2026-12-06",
   "first": "2026-11-26",
@@ -3788,6 +4001,25 @@
    "winners": 290
   },
   "soon_sent": "2026-12-04"
+ },
+ "https://www.korea.kr/multi/visualNewsView.do": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-17",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-13",
+   "entry": "form",
+   "how": "정책브리핑 안내 페이지에 연결된 구글폼 설문 작성",
+   "kind": "공공기관",
+   "org": "문화체육관광부 국민소통실",
+   "prize": "디지털 온누리상품권 3만원 50명, 커피 교환권 450명",
+   "start": "2026-11-30",
+   "title": "대한민국 정부 SNS 디지털 소통 온라인 조사",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976837&pWise=sub&pWiseSub=R2",
+   "winners": 500
+  }
  },
  "https://www.lexus.co.kr/content/2026-nov-test-drive": {
   "deadline": "2026-11-30",
@@ -3943,7 +4175,8 @@
    "title": "무신사 총 1,000만 포인트 이벤트",
    "url": "https://www.musinsa.com/content/1565292232987763711",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do": {
   "deadline": null,
@@ -4002,6 +4235,25 @@
    "winners": null
   }
  },
+ "https://www.npswebzine.kr/html/vol206/event-02.php": {
+  "deadline": "2026-12-25",
+  "first": "2026-12-08",
+  "item": {
+   "announce": "2026-12-31",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-25",
+   "entry": "form",
+   "how": "웹진을 읽고 초성 퀴즈 정답 응모",
+   "kind": "공공기관",
+   "org": "국민연금공단",
+   "prize": "커피 기프티콘 15명",
+   "start": "2026-11-09",
+   "title": "내 곁에 국민연금 2026 하반기호 웹진 초성 퀴즈",
+   "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
+   "winners": 15
+  }
+ },
  "https://www.openmaru.io/christmas-event": {
   "deadline": "2026-12-11",
   "first": "2026-11-28",
@@ -4019,7 +4271,8 @@
    "title": "2026 오픈마루 크리스마스 이벤트",
    "url": "https://www.openmaru.io/christmas-event",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://www.parents.go.kr/usr/wap/detail.do": {
   "deadline": "2026-12-10",
@@ -4252,7 +4505,8 @@
    "title": "[이벤트] 전광판에서 만난 자원봉사, 찰칵!",
    "url": "https://www.v1365.or.kr/news/events/read/201",
    "winners": 10
-  }
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://www.wbridge.or.kr/platform/gnrl/notice/selectNoticeView.do": {
   "deadline": "2026-11-30",
@@ -4427,7 +4681,8 @@
    "title": "러브온탑 영상 퀴즈 이벤트",
    "url": "https://www.youtube.com/post/UgkxUaUdNkIREjZAOeK9Bq8YQfmdRyliEbZI",
    "winners": 100
-  }
+  },
+  "soon_sent": "2026-12-08"
  },
  "https://www.youtube.com/post/UgkxV9g7vq3NTQqvq3wiMsEzAbkjlSXfsfvO": {
   "deadline": "2026-11-27",

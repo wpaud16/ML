@@ -151,7 +151,7 @@
   "checked": "2026-12-08",
   "result_url": "https://www.instagram.com/p/DgoUKhSjV-W/",
   "note": "명단이 이미지라 직접 확인이 필요해요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://data.seoul.go.kr/bsp/wgs/newsletter.do",
@@ -361,7 +361,7 @@
   "checked": "2026-12-08",
   "result_url": "https://linkmix.co.kr/edunia202422",
   "note": "명단에 없음",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://form.naver.com/response/5reTTVdV3nO",
