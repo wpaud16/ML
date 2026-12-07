@@ -1100,6 +1100,7 @@ function sumOf(x,unit){var c=x.e,t=c.querySelector('.t'),tx=c.textContent,nm=nmO
  var sz=t&&(t.textContent.match(/전용 ([0-9.]+)㎡/)||t.textContent.match(/([0-9.]+)㎡/));
  if(!sz&&!isNaN(x.ar))sz=['전용 '+x.ar+'㎡',x.ar];
  if(x.nt)tags.push('🔍실거래 없음');if(x.um)tags.push(!c.getAttribute('data-p50')?'🔍예측 없음':tx.indexOf('⚠ 대략 예측')>=0?'🔍대략 예측':'🔍국토부 예측');if(tx.indexOf('✅ 정밀(낙찰 시)')>=0)tags.push('✅정밀(낙찰 시)');else if(tx.indexOf('✅ 정밀')>=0)tags.push('✅정밀');if(t&&t.textContent.indexOf('🛡 안전')>=0)tags.push('🛡안전');
+ if(tx.indexOf('명세서 미공개')>=0&&tx.indexOf('📊 결과')<0)tags.push('📄명세서 미공개');   /* 2026-12-07 사용자: 명세서 공개 전이면 입찰 피함 */
  var cs=c.getAttribute('data-case')||'',p5=c.getAttribute('data-p50');
  var sub=[unit?'':x.g].concat(sz?[(/전용/.test(sz[0])?'전용 ':'')+(+sz[1]).toFixed(1).replace(/\\.0$/,'')+'㎡']:[]).concat(st&&!unit?['🚇 '+st]:[]).concat(tags).filter(Boolean).join(' · ');
  var lo=tx.match(/최저가? ([0-9.]+억)/),pc=tx.match(/최저가 [0-9.]+억 [(]시세 대비 ([0-9]+)%/),pa=tx.match(/최저 [0-9.]+억 [(]([0-9]+)%[)]/);
