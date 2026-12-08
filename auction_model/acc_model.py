@@ -157,6 +157,39 @@ def _prev_cap(d):
     return pd.Series(np.where(f >= 1, np.log(prev * PREV_CAP / d.mkt), np.inf), index=d.index)
 
 
+# 잔차 보정 층 (2026-12-08 사용자 결정): 최종 추천가의 과거 잔차(실제-예측)를 Ridge 로 배워 0.5배 보정.
+# 백테스트(dev/final_corr.py, 2024-07~ 1,065건): 전체 4.210→4.149%, 최근12 4.796→4.720%, ±3% 46.8→48.2%, 4구간 모두 개선.
+# 배운 경향: ㎡당 시세 싼 곳·전세가율 높은 곳 과대예측, 최근 시세 오른 곳 과소예측.
+RC_COLS = ['l_mktm2', 'jeonse_ratio', 'l_m', 'all_bid', 'mom12', 'mom3', 'neff', 'n12', 'low_appr', 'fails', 'l_richgo', 'l_tr12f', 'heat',
+           'dj_n', 'area', 'r_appr_mkt', 'age', 'l_hh', 'op_gap', 'spread', 'seoul']
+RC_ALPHA, RC_DECAY, RC_SHRINK, RC_MIN = 50.0, 365, 0.5, 150
+
+
+def _rc_frame(te, Pm8, c, c_op):
+    """te: 피처 프레임, Pm8: 보조 모델 8개 예측, c: 보정 전 최종(log), c_op: 운영 예측(log)."""
+    X = pd.DataFrame(index=te.index)
+    for k in RC_COLS:
+        if k in te: X[k] = te[k]
+    X['l_m'] = np.log(te.mkt.astype(float)); X['l_hh'] = np.log(te.hh.astype(float).clip(lower=10))
+    X['op_gap'] = np.asarray(c_op, float) - np.asarray(c, float)
+    X['spread'] = Pm8.std(axis=1, ddof=1).values
+    return X[RC_COLS].astype(float)
+
+
+def _rc_fit(X, e, w):
+    from sklearn.linear_model import Ridge
+    med = X.median(); X = X.fillna(med); mu = X.mean(); sd = X.std().replace(0, 1).fillna(1)
+    m = Ridge(alpha=RC_ALPHA).fit((X - mu) / sd, e, sample_weight=w)
+    return dict(cols=RC_COLS, med=med.fillna(0).round(6).tolist(), mu=mu.fillna(0).round(6).tolist(), sd=sd.round(6).tolist(),
+                coef=[round(float(v), 8) for v in m.coef_], b=round(float(m.intercept_), 8), shrink=RC_SHRINK)
+
+
+def _rc_apply(fit, X):
+    med, mu, sd = (pd.Series(fit[k], index=fit['cols']) for k in ('med', 'mu', 'sd'))
+    Z = (X[fit['cols']].fillna(med) - mu) / sd
+    return fit['shrink'] * (Z.values @ np.array(fit['coef']) + fit['b'])
+
+
 def predict(df, row, c_op):
     """df: 학습 데이터(load_train), row: target_row 결과(1행, danji·s_* 포함), c_op: 운영 최종 중심(log 낙찰가/시세).
     반환 dict(c_new, members, within3, precise, pool, note)."""
@@ -179,10 +212,14 @@ def predict(df, row, c_op):
     if bool(_gap(row).iloc[0]): c_new = max(c_new, float(c_op))   # 상승형 보정 (2026-12-07)
     if pd.isna(te.s_tr3.iloc[0]): c_new += NO_TR3                 # 3개월 실거래 없음 (2026-12-07)
     c_new = max(min(c_new, float(_prev_cap(te).iloc[0])), fl)     # 유찰 상한 (2026-12-07)
+    rc = cfg.get('resid_corr'); rc_adj = 0.0
+    if rc:                                                         # 잔차 보정 층 (2026-12-08)
+        rc_adj = float(_rc_apply(rc, _rc_frame(te, Pm, [c_new], [c_op]))[0])
+        c_new = max(min(c_new + rc_adj, float(_prev_cap(te).iloc[0])), fl)
     Pm2 = Pm.assign(op=c_op)
     p3 = float(_RUN['w3'].predict_proba(w3_frame(te, Pm2, c_new))[0, 1])
     precise = p3 >= cfg['within3_th']
-    return dict(c_new=c_new, floor_applied=bool(c_new == fl), members={k: round(float(v), 4) for k, v in Pm2.iloc[0].items()},
+    return dict(c_new=c_new, floor_applied=bool(c_new == fl), rc_adj=round(rc_adj, 4), members={k: round(float(v), 4) for k, v in Pm2.iloc[0].items()},
                 within3=round(p3, 3), precise=bool(precise), pool=cfg['pool_precise'] if precise else cfg['pool_all'],
                 within3_th=cfg['within3_th'])
 
@@ -228,6 +265,17 @@ def calibrate(start='2023-10-01', log=print):
     c_new[g] = np.maximum(c_new[g], op[g])   # 상승형 보정 (2026-12-07, predict 와 같게)
     c_new[ok & F.s_tr3.isna()] += NO_TR3                                      # 3개월 실거래 없음 (2026-12-07)
     c_new[ok] = np.maximum(np.minimum(c_new[ok], _prev_cap(F)[ok]), fl[ok])   # 유찰 상한 (2026-12-07)
+    # 잔차 보정 층 (2026-12-08): 월별 롤링(그 달 이전 잔차로만 학습) → 오차 풀·정밀 선별도 보정 후 기준. 운영용은 전체로 다시 학습.
+    RX = _rc_frame(F, P.drop(columns='op'), c_new, op); e0 = F.y - c_new
+    adj = pd.Series(0.0, index=F.index)
+    for T in sorted(F.m0[ok].unique()):
+        h, t = ok & (F.m0 < T), ok & (F.m0 == T)
+        if h.sum() < RC_MIN: continue
+        fit = _rc_fit(RX[h], e0[h], np.exp(-((pd.Timestamp(T) - F.date[h]).dt.days.values) / RC_DECAY))
+        adj[t] = _rc_apply(fit, RX[t])
+    c_new[ok] = np.maximum(np.minimum(c_new[ok] + adj[ok], _prev_cap(F)[ok]), fl[ok])
+    rc_fit = _rc_fit(RX[ok], e0[ok], np.exp(-((pd.Timestamp.today().normalize() - F.date[ok]).dt.days.values) / RC_DECAY))
+    log(f'잔차 보정 층 {time.time() - t0:.0f}s')
     res = F.y - c_new; ae = (np.exp(res) - 1).abs()
     C = w3_frame(F[ok], P[ok], c_new[ok]).reindex(F.index)
     tab = C.assign(hit=(ae <= 0.03).astype(int), date=F.date, m0=F.m0, res=res)[ok]
@@ -255,7 +303,7 @@ def calibrate(start='2023-10-01', log=print):
                mape_precise=round(float(ae[sel[sel].index].mean() * 100), 2) if sel.any() else None,
                precise_share=round(float(sel[ev].mean() * 100), 1),
                mape_recent12=round(float((np.exp(tab.res[r12]) - 1).abs().mean() * 100), 2),
-               members=list(MEMBERS), note='dev/acc_bt/REPORT.md')
+               members=list(MEMBERS), resid_corr=rc_fit, note='dev/acc_bt/REPORT.md')
     tab.drop(columns=['m0']).to_csv(W3_PATH, index_label='i')
     json.dump(cfg, open(CFG_PATH, 'w', encoding='utf-8'), ensure_ascii=False)
     log(f"acc calibrate {time.time() - t0:.0f}s: 새 {cfg['mape_new']}% (운영 {cfg['mape_op']}%), 정밀 {cfg['mape_precise']}% ({cfg['precise_share']}%), 경계 {th:.3f}")
