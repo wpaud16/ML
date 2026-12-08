@@ -1,19 +1,20 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T14:55:38+09:00",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-08T20:54:49+09:00",
  "station_source": "카카오 로컬",
  "counts": {
-  "listed": 905,
-  "wrong_type": 362,
+  "listed": 950,
+  "wrong_type": 418,
   "other_region": 0,
-  "over_budget": 44,
+  "over_budget": 43,
   "no_station": 0,
-  "far": 39,
-  "sold": 10,
-  "rights": 92,
-  "shown": 358,
+  "far": 35,
+  "sold": 0,
+  "rights": 94,
+  "shown": 360,
+  "kept_today": 0,
   "by_category": {
-   "상가": 317,
+   "상가": 319,
    "건물": 41
   }
  },
@@ -14534,6 +14535,126 @@
     }
    ]
   },
+  "2024타경120900[1]": {
+   "key": "2024타경120900[1]",
+   "category": "상가",
+   "auction_id": "C15BIPUV",
+   "region": "서울 강서구",
+   "address": "서울특별시 강서구 양천로 19, 제1층 제103호 (방화동, 라테라스)",
+   "emd": "방화동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "근린",
+   "appr_manwon": 130600,
+   "low_manwon": 83584,
+   "fails": 2,
+   "bidding_date": "2026-01-22",
+   "area": 88.78,
+   "land_area": 33.61,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "개화산",
+     "distance_m": 77,
+     "walk_min": 2,
+     "lines": [
+      "5호선"
+     ]
+    },
+    {
+     "name": "방화",
+     "distance_m": 802,
+     "walk_min": 14,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "개화산",
+    "distance_m": 77,
+    "walk_min": 2,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 제반 차량의 접근이 가능하며, 인근에 노선버스정류장 및 \"(지하철5호선)개화산역\"",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 95757,
+    "p50_ratio_appr": 0.733,
+    "bid_by_prob_manwon": {
+     "40%": 92060,
+     "45%": 93750,
+     "50%": 95760,
+     "55%": 97970,
+     "60%": 100240
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 90000,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 95000,
+      "prob": 48
+     },
+     {
+      "bid_manwon": 100000,
+      "prob": 59
+     },
+     {
+      "bid_manwon": 105000,
+      "prob": 70
+     },
+     {
+      "bid_manwon": 110000,
+      "prob": 79
+     }
+    ],
+    "fail_pct": 93,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2020-12-14"
+   },
+   "history": [
+    {
+     "date": "2024-11-13",
+     "type": "매각기일",
+     "low_manwon": 130600,
+     "result": "변경"
+    },
+    {
+     "date": "2025-10-28",
+     "type": "매각기일",
+     "low_manwon": 130600,
+     "result": "유찰"
+    },
+    {
+     "date": "2025-11-27",
+     "type": "매각기일",
+     "low_manwon": 104480,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-01-22",
+     "type": "매각기일",
+     "low_manwon": 83584,
+     "result": null
+    },
+    {
+     "date": "2026-01-29",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2026타경100479[1]": {
    "key": "2026타경100479[1]",
    "category": "상가",
@@ -23054,6 +23175,132 @@
     }
    ]
   },
+  "2025타경799[1]": {
+   "key": "2025타경799[1]",
+   "category": "상가",
+   "auction_id": "C56KLKFI",
+   "region": "서울 금천구",
+   "address": "서울특별시 금천구 독산동 1155 금천롯데캐슬골드파크3차 제310동 제2층 제279호",
+   "emd": "독산동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 29700,
+   "low_manwon": 12165,
+   "fails": 4,
+   "bidding_date": "2027-01-28",
+   "area": 58.25,
+   "land_area": 15.71,
+   "court": "서울남부지방법원",
+   "stations": [
+    {
+     "name": "금천구청",
+     "distance_m": 524,
+     "walk_min": 9,
+     "lines": [
+      "1호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "금천구청",
+    "distance_m": 524,
+    "walk_min": 9,
+    "lines": [
+     "1호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 지하철역(금천구청역,1호선)이 소재하는 등 대중교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 13730,
+    "p50_ratio_appr": 0.462,
+    "bid_by_prob_manwon": {
+     "40%": 13200,
+     "45%": 13440,
+     "50%": 13730,
+     "55%": 14050,
+     "60%": 14370
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 12500,
+      "prob": 22
+     },
+     {
+      "bid_manwon": 13000,
+      "prob": 35
+     },
+     {
+      "bid_manwon": 13500,
+      "prob": 46
+     },
+     {
+      "bid_manwon": 14000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 14500,
+      "prob": 63
+     },
+     {
+      "bid_manwon": 15000,
+      "prob": 69
+     },
+     {
+      "bid_manwon": 15500,
+      "prob": 75
+     }
+    ],
+    "fail_pct": 74,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-08-01"
+   },
+   "history": [
+    {
+     "date": "2026-08-25",
+     "type": "매각기일",
+     "low_manwon": 29700,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-09-30",
+     "type": "매각기일",
+     "low_manwon": 23760,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-03",
+     "type": "매각기일",
+     "low_manwon": 19008,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "매각기일",
+     "low_manwon": 15206,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-28",
+     "type": "매각기일",
+     "low_manwon": 12165,
+     "result": null
+    },
+    {
+     "date": "2027-02-04",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2026타경4597[7]": {
    "key": "2026타경4597[7]",
    "category": "상가",
@@ -24462,128 +24709,6 @@
     }
    ]
   },
-  "2025타경799[1]": {
-   "key": "2025타경799[1]",
-   "category": "상가",
-   "auction_id": "C56KLKFI",
-   "region": "서울 금천구",
-   "address": "서울특별시 금천구 독산동 1155 금천롯데캐슬골드파크3차 제310동 제2층 제279호",
-   "emd": "독산동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 29700,
-   "low_manwon": 15206,
-   "fails": 4,
-   "bidding_date": "",
-   "area": 58.25,
-   "land_area": 15.71,
-   "court": "서울남부지방법원",
-   "stations": [
-    {
-     "name": "금천구청",
-     "distance_m": 524,
-     "walk_min": 9,
-     "lines": [
-      "1호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "금천구청",
-    "distance_m": 524,
-    "walk_min": 9,
-    "lines": [
-     "1호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 지하철역(금천구청역,1호선)이 소재하는 등 대중교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 17149,
-    "p50_ratio_appr": 0.577,
-    "bid_by_prob_manwon": {
-     "40%": 16490,
-     "45%": 16790,
-     "50%": 17150,
-     "55%": 17550,
-     "60%": 17950
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 15500,
-      "prob": 20
-     },
-     {
-      "bid_manwon": 16000,
-      "prob": 31
-     },
-     {
-      "bid_manwon": 16500,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 17000,
-      "prob": 48
-     },
-     {
-      "bid_manwon": 17500,
-      "prob": 54
-     },
-     {
-      "bid_manwon": 18000,
-      "prob": 61
-     },
-     {
-      "bid_manwon": 18500,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 19000,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 19500,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 92,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-08-01"
-   },
-   "history": [
-    {
-     "date": "2026-08-25",
-     "type": "매각기일",
-     "low_manwon": 29700,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-09-30",
-     "type": "매각기일",
-     "low_manwon": 23760,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-03",
-     "type": "매각기일",
-     "low_manwon": 19008,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-02",
-     "type": "매각기일",
-     "low_manwon": 15206,
-     "result": "유찰"
-    }
-   ]
-  },
   "2025타경811[6]": {
    "key": "2025타경811[6]",
    "category": "상가",
@@ -25166,6 +25291,131 @@
     }
    ]
   },
+  "2025타경2446[1]": {
+   "key": "2025타경2446[1]",
+   "category": "건물",
+   "auction_id": "C84PXZCS",
+   "region": "서울 노원구",
+   "address": "서울특별시 노원구 상계동 389-341 ",
+   "emd": "상계동",
+   "type_details": [
+    "다가구주택",
+    "대지"
+   ],
+   "item_type": "다가구",
+   "appr_manwon": 92085,
+   "low_manwon": 47147,
+   "fails": 3,
+   "bidding_date": "2027-01-12",
+   "area": 149.1,
+   "land_area": 93,
+   "court": "서울북부지방법원",
+   "stations": [
+    {
+     "name": "상계",
+     "distance_m": 380,
+     "walk_min": 7,
+     "lines": [
+      "4호선"
+     ]
+    },
+    {
+     "name": "노원",
+     "distance_m": 625,
+     "walk_min": 11,
+     "lines": [
+      "4호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "상계",
+    "distance_m": 380,
+    "walk_min": 7,
+    "lines": [
+     "4호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량통행이 가능하며, 인근에 지하철 4호선 상계역 및 버스정류장이 소재",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 55149,
+    "p50_ratio_appr": 0.599,
+    "bid_by_prob_manwon": {
+     "40%": 53620,
+     "45%": 54530,
+     "50%": 55150,
+     "55%": 56470,
+     "60%": 57450
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 52000,
+      "prob": 30
+     },
+     {
+      "bid_manwon": 54000,
+      "prob": 43
+     },
+     {
+      "bid_manwon": 56000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 58000,
+      "prob": 62
+     },
+     {
+      "bid_manwon": 60000,
+      "prob": 71
+     },
+     {
+      "bid_manwon": 62000,
+      "prob": 75
+     }
+    ],
+    "fail_pct": 47,
+    "mape": 8.46,
+    "within10": 65.7
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-11-07"
+   },
+   "history": [
+    {
+     "date": "2026-09-29",
+     "type": "매각기일",
+     "low_manwon": 92085,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-10-27",
+     "type": "매각기일",
+     "low_manwon": 73668,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-01",
+     "type": "매각기일",
+     "low_manwon": 58934,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-12",
+     "type": "매각기일",
+     "low_manwon": 47147,
+     "result": null
+    },
+    {
+     "date": "2027-01-19",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경12162[1]": {
    "key": "2025타경12162[1]",
    "category": "건물",
@@ -25301,131 +25551,6 @@
     },
     {
      "date": "2026-12-15",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2025타경2446[1]": {
-   "key": "2025타경2446[1]",
-   "category": "건물",
-   "auction_id": "C84PXZCS",
-   "region": "서울 노원구",
-   "address": "서울특별시 노원구 상계동 389-341 ",
-   "emd": "상계동",
-   "type_details": [
-    "다가구주택",
-    "대지"
-   ],
-   "item_type": "다가구",
-   "appr_manwon": 92085,
-   "low_manwon": 47147,
-   "fails": 3,
-   "bidding_date": "2027-01-12",
-   "area": 149.1,
-   "land_area": 93,
-   "court": "서울북부지방법원",
-   "stations": [
-    {
-     "name": "상계",
-     "distance_m": 380,
-     "walk_min": 7,
-     "lines": [
-      "4호선"
-     ]
-    },
-    {
-     "name": "노원",
-     "distance_m": 625,
-     "walk_min": 11,
-     "lines": [
-      "4호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "상계",
-    "distance_m": 380,
-    "walk_min": 7,
-    "lines": [
-     "4호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량통행이 가능하며, 인근에 지하철 4호선 상계역 및 버스정류장이 소재",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 55149,
-    "p50_ratio_appr": 0.599,
-    "bid_by_prob_manwon": {
-     "40%": 53620,
-     "45%": 54530,
-     "50%": 55150,
-     "55%": 56470,
-     "60%": 57450
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 52000,
-      "prob": 30
-     },
-     {
-      "bid_manwon": 54000,
-      "prob": 43
-     },
-     {
-      "bid_manwon": 56000,
-      "prob": 54
-     },
-     {
-      "bid_manwon": 58000,
-      "prob": 62
-     },
-     {
-      "bid_manwon": 60000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 62000,
-      "prob": 75
-     }
-    ],
-    "fail_pct": 47,
-    "mape": 8.46,
-    "within10": 65.7
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-11-07"
-   },
-   "history": [
-    {
-     "date": "2026-09-29",
-     "type": "매각기일",
-     "low_manwon": 92085,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-10-27",
-     "type": "매각기일",
-     "low_manwon": 73668,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-01",
-     "type": "매각기일",
-     "low_manwon": 58934,
-     "result": "유찰"
-    },
-    {
-     "date": "2027-01-12",
-     "type": "매각기일",
-     "low_manwon": 47147,
-     "result": null
-    },
-    {
-     "date": "2027-01-19",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
@@ -29385,174 +29510,6 @@
     }
    ]
   },
-  "2025타경1180[1]": {
-   "key": "2025타경1180[1]",
-   "category": "상가",
-   "auction_id": "C95AGJYZ",
-   "region": "서울 서대문구",
-   "address": "서울특별시 서대문구 연희동 344-137 연희동성캐슬1차  지층비01호",
-   "emd": "연희동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "연립주택,다세대/빌라",
-   "appr_manwon": 28300,
-   "low_manwon": 11591,
-   "fails": 4,
-   "bidding_date": "2026-12-08",
-   "area": 42.53,
-   "land_area": 25.54,
-   "court": "서울서부지방법원",
-   "stations": [
-    {
-     "name": "홍대입구",
-     "distance_m": 616,
-     "walk_min": 11,
-     "lines": [
-      "경의중앙선",
-      "공항철도",
-      "2호선"
-     ]
-    },
-    {
-     "name": "신촌",
-     "distance_m": 889,
-     "walk_min": 15,
-     "lines": [
-      "2호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "홍대입구",
-    "distance_m": 616,
-    "walk_min": 11,
-    "lines": [
-     "경의중앙선",
-     "공항철도",
-     "2호선"
-    ]
-   },
-   "basis": "법원",
-   "court_list": {
-    "usage": "연립주택,다세대,빌라",
-    "dept": "경매6계",
-    "place": "신관209호경매법정",
-    "time": "1000",
-    "tel": "02-3271-1326",
-    "bldg": "연희동성캐슬1차",
-    "unit": "지층비01호",
-    "area": 42.53,
-    "bigo": "재매각임. 특별매각조건 매수신청보증금 최저매각가격의 20%"
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량출입이 가능하고 인근에 버스정류장, 근거리에 홍대입구역이 소재하여 제반 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 13020,
-    "p50_ratio_appr": 0.46,
-    "bid_by_prob_manwon": {
-     "40%": 12520,
-     "45%": 12750,
-     "50%": 13020,
-     "55%": 13320,
-     "60%": 13630
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 12000,
-      "prob": 26
-     },
-     {
-      "bid_manwon": 12500,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 13000,
-      "prob": 50
-     },
-     {
-      "bid_manwon": 13500,
-      "prob": 58
-     },
-     {
-      "bid_manwon": 14000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 14500,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 15000,
-      "prob": 79
-     }
-    ],
-    "fail_pct": 50,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2022-10-17"
-   },
-   "history": [
-    {
-     "date": "2026-05-12",
-     "type": "매각기일",
-     "low_manwon": 28300,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-06-16",
-     "type": "매각기일",
-     "low_manwon": 22640,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-07-21",
-     "type": "매각기일",
-     "low_manwon": 18112,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-08-25",
-     "type": "매각기일",
-     "low_manwon": 14489,
-     "result": "매각"
-    },
-    {
-     "date": "2026-09-01",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": "최고가매각허가결정"
-    },
-    {
-     "date": "2026-10-07",
-     "type": "대금지급기한",
-     "low_manwon": null,
-     "result": "미납"
-    },
-    {
-     "date": "2026-11-03",
-     "type": "매각기일",
-     "low_manwon": 14489,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-08",
-     "type": "매각기일",
-     "low_manwon": 11591,
-     "result": null
-    },
-    {
-     "date": "2026-12-15",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
   "2026타경33[1]": {
    "key": "2026타경33[1]",
    "category": "상가",
@@ -29814,6 +29771,174 @@
     },
     {
      "date": "2026-12-22",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2025타경1180[1]": {
+   "key": "2025타경1180[1]",
+   "category": "상가",
+   "auction_id": "C95AGJYZ",
+   "region": "서울 서대문구",
+   "address": "서울특별시 서대문구 연희동 344-137 연희동성캐슬1차  지층비01호",
+   "emd": "연희동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "연립주택,다세대/빌라",
+   "appr_manwon": 28300,
+   "low_manwon": 11591,
+   "fails": 4,
+   "bidding_date": "2026-12-08",
+   "area": 42.53,
+   "land_area": 25.54,
+   "court": "서울서부지방법원",
+   "stations": [
+    {
+     "name": "홍대입구",
+     "distance_m": 616,
+     "walk_min": 11,
+     "lines": [
+      "경의중앙선",
+      "공항철도",
+      "2호선"
+     ]
+    },
+    {
+     "name": "신촌",
+     "distance_m": 889,
+     "walk_min": 15,
+     "lines": [
+      "2호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "홍대입구",
+    "distance_m": 616,
+    "walk_min": 11,
+    "lines": [
+     "경의중앙선",
+     "공항철도",
+     "2호선"
+    ]
+   },
+   "basis": "법원",
+   "court_list": {
+    "usage": "연립주택,다세대,빌라",
+    "dept": "경매6계",
+    "place": "신관209호경매법정",
+    "time": "1000",
+    "tel": "02-3271-1326",
+    "bldg": "연희동성캐슬1차",
+    "unit": "지층비01호",
+    "area": 42.53,
+    "bigo": "재매각임. 특별매각조건 매수신청보증금 최저매각가격의 20%"
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량출입이 가능하고 인근에 버스정류장, 근거리에 홍대입구역이 소재하여 제반 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 13020,
+    "p50_ratio_appr": 0.46,
+    "bid_by_prob_manwon": {
+     "40%": 12520,
+     "45%": 12750,
+     "50%": 13020,
+     "55%": 13320,
+     "60%": 13630
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 12000,
+      "prob": 26
+     },
+     {
+      "bid_manwon": 12500,
+      "prob": 40
+     },
+     {
+      "bid_manwon": 13000,
+      "prob": 50
+     },
+     {
+      "bid_manwon": 13500,
+      "prob": 58
+     },
+     {
+      "bid_manwon": 14000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 14500,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 15000,
+      "prob": 79
+     }
+    ],
+    "fail_pct": 50,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2022-10-17"
+   },
+   "history": [
+    {
+     "date": "2026-05-12",
+     "type": "매각기일",
+     "low_manwon": 28300,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-06-16",
+     "type": "매각기일",
+     "low_manwon": 22640,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-07-21",
+     "type": "매각기일",
+     "low_manwon": 18112,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-08-25",
+     "type": "매각기일",
+     "low_manwon": 14489,
+     "result": "매각"
+    },
+    {
+     "date": "2026-09-01",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": "최고가매각허가결정"
+    },
+    {
+     "date": "2026-10-07",
+     "type": "대금지급기한",
+     "low_manwon": null,
+     "result": "미납"
+    },
+    {
+     "date": "2026-11-03",
+     "type": "매각기일",
+     "low_manwon": 14489,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "매각기일",
+     "low_manwon": 11591,
+     "result": null
+    },
+    {
+     "date": "2026-12-15",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null
@@ -35839,6 +35964,536 @@
     }
    ]
   },
+  "2025타경52260[2]": {
+   "key": "2025타경52260[2]",
+   "category": "상가",
+   "auction_id": "C56ASCOU",
+   "region": "서울 송파구",
+   "address": "서울특별시 송파구 거여동 604-3 아피체  1층118호",
+   "emd": "거여동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 126000,
+   "low_manwon": 64512,
+   "fails": 3,
+   "bidding_date": "2027-01-25",
+   "area": 44.8,
+   "land_area": 10.42,
+   "court": "서울동부지방법원",
+   "stations": [
+    {
+     "name": "거여",
+     "distance_m": 841,
+     "walk_min": 14,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "거여",
+    "distance_m": 841,
+    "walk_min": 14,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 근거리에 지하철 5호선 \"거여역\"이 소재하는 등 제반 교통상황은 보통시됨.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 73522,
+    "p50_ratio_appr": 0.584,
+    "bid_by_prob_manwon": {
+     "40%": 70680,
+     "45%": 71980,
+     "50%": 73520,
+     "55%": 75220,
+     "60%": 76960
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 68000,
+      "prob": 28
+     },
+     {
+      "bid_manwon": 70000,
+      "prob": 37
+     },
+     {
+      "bid_manwon": 72000,
+      "prob": 45
+     },
+     {
+      "bid_manwon": 74000,
+      "prob": 51
+     },
+     {
+      "bid_manwon": 76000,
+      "prob": 57
+     },
+     {
+      "bid_manwon": 78000,
+      "prob": 64
+     },
+     {
+      "bid_manwon": 80000,
+      "prob": 68
+     },
+     {
+      "bid_manwon": 82000,
+      "prob": 74
+     },
+     {
+      "bid_manwon": 84000,
+      "prob": 78
+     }
+    ],
+    "fail_pct": 95,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-06-20"
+   },
+   "history": [
+    {
+     "date": "2026-09-21",
+     "type": "매각기일",
+     "low_manwon": 126000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-02",
+     "type": "매각기일",
+     "low_manwon": 100800,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "매각기일",
+     "low_manwon": 80640,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-25",
+     "type": "매각기일",
+     "low_manwon": 64512,
+     "result": null
+    },
+    {
+     "date": "2027-02-01",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2025타경52260[3]": {
+   "key": "2025타경52260[3]",
+   "category": "상가",
+   "auction_id": "C60DKFHF",
+   "region": "서울 송파구",
+   "address": "서울특별시 송파구 거여동 604-3 아피체  1층119호",
+   "emd": "거여동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 124000,
+   "low_manwon": 63488,
+   "fails": 3,
+   "bidding_date": "2027-01-25",
+   "area": 43.68,
+   "land_area": 10.42,
+   "court": "서울동부지방법원",
+   "stations": [
+    {
+     "name": "거여",
+     "distance_m": 841,
+     "walk_min": 14,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "거여",
+    "distance_m": 841,
+    "walk_min": 14,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 근거리에 지하철 5호선 \"거여역\"이 소재하는 등 제반 교통상황은 보통시됨.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 72442,
+    "p50_ratio_appr": 0.584,
+    "bid_by_prob_manwon": {
+     "40%": 69650,
+     "45%": 70920,
+     "50%": 72440,
+     "55%": 74120,
+     "60%": 75830
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 66000,
+      "prob": 23
+     },
+     {
+      "bid_manwon": 68000,
+      "prob": 33
+     },
+     {
+      "bid_manwon": 70000,
+      "prob": 41
+     },
+     {
+      "bid_manwon": 72000,
+      "prob": 49
+     },
+     {
+      "bid_manwon": 74000,
+      "prob": 55
+     },
+     {
+      "bid_manwon": 76000,
+      "prob": 61
+     },
+     {
+      "bid_manwon": 78000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 80000,
+      "prob": 72
+     },
+     {
+      "bid_manwon": 82000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 95,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-06-20"
+   },
+   "history": [
+    {
+     "date": "2026-09-21",
+     "type": "매각기일",
+     "low_manwon": 124000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-02",
+     "type": "매각기일",
+     "low_manwon": 99200,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "매각기일",
+     "low_manwon": 79360,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-25",
+     "type": "매각기일",
+     "low_manwon": 63488,
+     "result": null
+    },
+    {
+     "date": "2027-02-01",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2025타경52260[1]": {
+   "key": "2025타경52260[1]",
+   "category": "상가",
+   "auction_id": "C83EOPFL",
+   "region": "서울 송파구",
+   "address": "서울특별시 송파구 거여동 604-3 아피체  1층117호",
+   "emd": "거여동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 133000,
+   "low_manwon": 68096,
+   "fails": 3,
+   "bidding_date": "2027-01-25",
+   "area": 47.04,
+   "land_area": 10.42,
+   "court": "서울동부지방법원",
+   "stations": [
+    {
+     "name": "거여",
+     "distance_m": 841,
+     "walk_min": 14,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "거여",
+    "distance_m": 841,
+    "walk_min": 14,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 근거리에 지하철 5호선 \"거여역\"이 소재하는 등 제반 교통상황은 보통시됨.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 77623,
+    "p50_ratio_appr": 0.584,
+    "bid_by_prob_manwon": {
+     "40%": 74630,
+     "45%": 75990,
+     "50%": 77620,
+     "55%": 79420,
+     "60%": 81250
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 72000,
+      "prob": 28
+     },
+     {
+      "bid_manwon": 74000,
+      "prob": 37
+     },
+     {
+      "bid_manwon": 76000,
+      "prob": 45
+     },
+     {
+      "bid_manwon": 78000,
+      "prob": 51
+     },
+     {
+      "bid_manwon": 80000,
+      "prob": 57
+     },
+     {
+      "bid_manwon": 82000,
+      "prob": 63
+     },
+     {
+      "bid_manwon": 84000,
+      "prob": 67
+     },
+     {
+      "bid_manwon": 86000,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 88000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 95,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-06-20"
+   },
+   "history": [
+    {
+     "date": "2026-09-21",
+     "type": "매각기일",
+     "low_manwon": 133000,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-02",
+     "type": "매각기일",
+     "low_manwon": 106400,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "매각기일",
+     "low_manwon": 85120,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-25",
+     "type": "매각기일",
+     "low_manwon": 68096,
+     "result": null
+    },
+    {
+     "date": "2027-02-01",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2025타경51604[1]": {
+   "key": "2025타경51604[1]",
+   "category": "상가",
+   "auction_id": "C91RXCLV",
+   "region": "서울 송파구",
+   "address": "서울특별시 송파구 거여동 605-3 송파헤븐시티더테라스  1층115호",
+   "emd": "거여동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "근린",
+   "appr_manwon": 117800,
+   "low_manwon": 30880,
+   "fails": 6,
+   "bidding_date": "2027-01-25",
+   "area": 44.45,
+   "land_area": 10.82,
+   "court": "서울동부지방법원",
+   "stations": [
+    {
+     "name": "거여",
+     "distance_m": 846,
+     "walk_min": 14,
+     "lines": [
+      "5호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "거여",
+    "distance_m": 846,
+    "walk_min": 14,
+    "lines": [
+     "5호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량의 진출입이 가능하고 인근에 버스정류장 및 다소 근거리에 거여역(지하철 5호선) 이 소재하는 등 제반 교통상황은 보통임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 35313,
+    "p50_ratio_appr": 0.3,
+    "bid_by_prob_manwon": {
+     "40%": 33950,
+     "45%": 34570,
+     "50%": 35310,
+     "55%": 36130,
+     "60%": 36960
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 32000,
+      "prob": 21
+     },
+     {
+      "bid_manwon": 33000,
+      "prob": 32
+     },
+     {
+      "bid_manwon": 34000,
+      "prob": 40
+     },
+     {
+      "bid_manwon": 35000,
+      "prob": 48
+     },
+     {
+      "bid_manwon": 36000,
+      "prob": 54
+     },
+     {
+      "bid_manwon": 37000,
+      "prob": 60
+     },
+     {
+      "bid_manwon": 38000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 39000,
+      "prob": 72
+     },
+     {
+      "bid_manwon": 40000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 66,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2024-03-25"
+   },
+   "history": [
+    {
+     "date": "2026-05-11",
+     "type": "매각기일",
+     "low_manwon": 117800,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-07-06",
+     "type": "매각기일",
+     "low_manwon": 94240,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-08-10",
+     "type": "매각기일",
+     "low_manwon": 75392,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-09-21",
+     "type": "매각기일",
+     "low_manwon": 60313,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-11-02",
+     "type": "매각기일",
+     "low_manwon": 48250,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "매각기일",
+     "low_manwon": 38600,
+     "result": "유찰"
+    },
+    {
+     "date": "2027-01-25",
+     "type": "매각기일",
+     "low_manwon": 30880,
+     "result": null
+    },
+    {
+     "date": "2027-02-01",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2025타경51899[1]": {
    "key": "2025타경51899[1]",
    "category": "상가",
@@ -36169,112 +36824,6 @@
     }
    ]
   },
-  "2025타경52260[2]": {
-   "key": "2025타경52260[2]",
-   "category": "상가",
-   "auction_id": "C56ASCOU",
-   "region": "서울 송파구",
-   "address": "서울특별시 송파구 거여동 604-3 아피체  1층118호",
-   "emd": "거여동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 126000,
-   "low_manwon": 80640,
-   "fails": 2,
-   "bidding_date": "",
-   "area": 44.8,
-   "land_area": 10.42,
-   "court": "서울동부지방법원",
-   "stations": [
-    {
-     "name": "거여",
-     "distance_m": 841,
-     "walk_min": 14,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "거여",
-    "distance_m": 841,
-    "walk_min": 14,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 근거리에 지하철 5호선 \"거여역\"이 소재하는 등 제반 교통상황은 보통시됨.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 92422,
-    "p50_ratio_appr": 0.734,
-    "bid_by_prob_manwon": {
-     "40%": 88850,
-     "45%": 90480,
-     "50%": 92420,
-     "55%": 94560,
-     "60%": 96740
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 85000,
-      "prob": 26
-     },
-     {
-      "bid_manwon": 90000,
-      "prob": 43
-     },
-     {
-      "bid_manwon": 95000,
-      "prob": 56
-     },
-     {
-      "bid_manwon": 100000,
-      "prob": 67
-     },
-     {
-      "bid_manwon": 105000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 97,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-06-20"
-   },
-   "history": [
-    {
-     "date": "2026-09-21",
-     "type": "매각기일",
-     "low_manwon": 126000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-02",
-     "type": "매각기일",
-     "low_manwon": 100800,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-07",
-     "type": "매각기일",
-     "low_manwon": 80640,
-     "result": null
-    },
-    {
-     "date": "2026-12-14",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
   "2025타경240[1]": {
    "key": "2025타경240[1]",
    "category": "상가",
@@ -36414,112 +36963,6 @@
      "type": "매각기일",
      "low_manwon": 27221,
      "result": "유찰"
-    }
-   ]
-  },
-  "2025타경52260[3]": {
-   "key": "2025타경52260[3]",
-   "category": "상가",
-   "auction_id": "C60DKFHF",
-   "region": "서울 송파구",
-   "address": "서울특별시 송파구 거여동 604-3 아피체  1층119호",
-   "emd": "거여동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 124000,
-   "low_manwon": 79360,
-   "fails": 2,
-   "bidding_date": "",
-   "area": 43.68,
-   "land_area": 10.42,
-   "court": "서울동부지방법원",
-   "stations": [
-    {
-     "name": "거여",
-     "distance_m": 841,
-     "walk_min": 14,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "거여",
-    "distance_m": 841,
-    "walk_min": 14,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 근거리에 지하철 5호선 \"거여역\"이 소재하는 등 제반 교통상황은 보통시됨.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 90984,
-    "p50_ratio_appr": 0.734,
-    "bid_by_prob_manwon": {
-     "40%": 87470,
-     "45%": 89070,
-     "50%": 90980,
-     "55%": 93090,
-     "60%": 95240
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 85000,
-      "prob": 31
-     },
-     {
-      "bid_manwon": 90000,
-      "prob": 48
-     },
-     {
-      "bid_manwon": 95000,
-      "prob": 59
-     },
-     {
-      "bid_manwon": 100000,
-      "prob": 71
-     },
-     {
-      "bid_manwon": 105000,
-      "prob": 79
-     }
-    ],
-    "fail_pct": 97,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-06-20"
-   },
-   "history": [
-    {
-     "date": "2026-09-21",
-     "type": "매각기일",
-     "low_manwon": 124000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-02",
-     "type": "매각기일",
-     "low_manwon": 99200,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-07",
-     "type": "매각기일",
-     "low_manwon": 79360,
-     "result": null
-    },
-    {
-     "date": "2026-12-14",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
     }
    ]
   },
@@ -36976,236 +37419,6 @@
      "type": "매각기일",
      "low_manwon": 24620,
      "result": "유찰"
-    }
-   ]
-  },
-  "2025타경52260[1]": {
-   "key": "2025타경52260[1]",
-   "category": "상가",
-   "auction_id": "C83EOPFL",
-   "region": "서울 송파구",
-   "address": "서울특별시 송파구 거여동 604-3 아피체  1층117호",
-   "emd": "거여동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 133000,
-   "low_manwon": 85120,
-   "fails": 2,
-   "bidding_date": "",
-   "area": 47.04,
-   "land_area": 10.42,
-   "court": "서울동부지방법원",
-   "stations": [
-    {
-     "name": "거여",
-     "distance_m": 841,
-     "walk_min": 14,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "거여",
-    "distance_m": 841,
-    "walk_min": 14,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량 진출입이 가능하며, 인근에 노선버스정류장 및 근거리에 지하철 5호선 \"거여역\"이 소재하는 등 제반 교통상황은 보통시됨.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 97478,
-    "p50_ratio_appr": 0.733,
-    "bid_by_prob_manwon": {
-     "40%": 93720,
-     "45%": 95430,
-     "50%": 97480,
-     "55%": 99730,
-     "60%": 102040
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 90000,
-      "prob": 27
-     },
-     {
-      "bid_manwon": 95000,
-      "prob": 44
-     },
-     {
-      "bid_manwon": 100000,
-      "prob": 56
-     },
-     {
-      "bid_manwon": 105000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 110000,
-      "prob": 75
-     }
-    ],
-    "fail_pct": 97,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-06-20"
-   },
-   "history": [
-    {
-     "date": "2026-09-21",
-     "type": "매각기일",
-     "low_manwon": 133000,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-02",
-     "type": "매각기일",
-     "low_manwon": 106400,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-07",
-     "type": "매각기일",
-     "low_manwon": 85120,
-     "result": null
-    },
-    {
-     "date": "2026-12-14",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2025타경51604[1]": {
-   "key": "2025타경51604[1]",
-   "category": "상가",
-   "auction_id": "C91RXCLV",
-   "region": "서울 송파구",
-   "address": "서울특별시 송파구 거여동 605-3 송파헤븐시티더테라스  1층115호",
-   "emd": "거여동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "근린",
-   "appr_manwon": 117800,
-   "low_manwon": 38600,
-   "fails": 5,
-   "bidding_date": "",
-   "area": 44.45,
-   "land_area": 10.82,
-   "court": "서울동부지방법원",
-   "stations": [
-    {
-     "name": "거여",
-     "distance_m": 846,
-     "walk_min": 14,
-     "lines": [
-      "5호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "거여",
-    "distance_m": 846,
-    "walk_min": 14,
-    "lines": [
-     "5호선"
-    ]
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량의 진출입이 가능하고 인근에 버스정류장 및 다소 근거리에 거여역(지하철 5호선) 이 소재하는 등 제반 교통상황은 보통임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 44604,
-    "p50_ratio_appr": 0.379,
-    "bid_by_prob_manwon": {
-     "40%": 42880,
-     "45%": 43670,
-     "50%": 44600,
-     "55%": 45630,
-     "60%": 46690
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 42000,
-      "prob": 34
-     },
-     {
-      "bid_manwon": 44000,
-      "prob": 47
-     },
-     {
-      "bid_manwon": 46000,
-      "prob": 57
-     },
-     {
-      "bid_manwon": 48000,
-      "prob": 66
-     },
-     {
-      "bid_manwon": 50000,
-      "prob": 75
-     }
-    ],
-    "fail_pct": 84,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2024-03-25"
-   },
-   "history": [
-    {
-     "date": "2026-05-11",
-     "type": "매각기일",
-     "low_manwon": 117800,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-07-06",
-     "type": "매각기일",
-     "low_manwon": 94240,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-08-10",
-     "type": "매각기일",
-     "low_manwon": 75392,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-09-21",
-     "type": "매각기일",
-     "low_manwon": 60313,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-11-02",
-     "type": "매각기일",
-     "low_manwon": 48250,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-07",
-     "type": "매각기일",
-     "low_manwon": 38600,
-     "result": null
-    },
-    {
-     "date": "2026-12-14",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
     }
    ]
   },
@@ -39408,276 +39621,6 @@
     }
    ]
   },
-  "2025타경51673[3]": {
-   "key": "2025타경51673[3]",
-   "category": "건물",
-   "auction_id": "C48TECRA",
-   "region": "서울 은평구",
-   "address": "서울특별시 은평구 신사동 180-4 ",
-   "emd": "신사동",
-   "type_details": [
-    "근린시설",
-    "대지"
-   ],
-   "item_type": "근린",
-   "appr_manwon": 225882,
-   "low_manwon": 180705,
-   "fails": 1,
-   "bidding_date": "2026-12-08",
-   "area": 49.29,
-   "land_area": 309,
-   "court": "서울서부지방법원",
-   "stations": [
-    {
-     "name": "새절",
-     "distance_m": 685,
-     "walk_min": 12,
-     "lines": [
-      "6호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "새절",
-    "distance_m": 685,
-    "walk_min": 12,
-    "lines": [
-     "6호선"
-    ]
-   },
-   "basis": "법원",
-   "court_list": {
-    "usage": "근린시설",
-    "dept": "경매3계",
-    "place": "신관제209호경매법정",
-    "time": "1000",
-    "tel": "3271-1323(구내:1323)",
-    "bldg": null,
-    "unit": null,
-    "area": 49.29,
-    "bigo": "일괄매각. 제시외 건물 포함"
-   },
-   "construct_year": null,
-   "traffic": "본건 기호1 토지는 차량 진출입이 가능하며 인근에 노선버스정류장 및 지하철 6호선 '응암",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 190328,
-    "p50_ratio_appr": 0.843,
-    "bid_by_prob_manwon": {
-     "40%": 185040,
-     "45%": 188180,
-     "50%": 190330,
-     "55%": 194880,
-     "60%": 198260
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 185000,
-      "prob": 40
-     },
-     {
-      "bid_manwon": 190000,
-      "prob": 49
-     },
-     {
-      "bid_manwon": 195000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 200000,
-      "prob": 62
-     },
-     {
-      "bid_manwon": 205000,
-      "prob": 68
-     },
-     {
-      "bid_manwon": 210000,
-      "prob": 73
-     },
-     {
-      "bid_manwon": 215000,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 89,
-    "mape": 8.46,
-    "within10": 65.7
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2013-09-16"
-   },
-   "history": [
-    {
-     "date": "2026-11-03",
-     "type": "매각기일",
-     "low_manwon": 225882,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-08",
-     "type": "매각기일",
-     "low_manwon": 180705,
-     "result": null
-    },
-    {
-     "date": "2026-12-15",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
-  "2026타경50311[1]": {
-   "key": "2026타경50311[1]",
-   "category": "상가",
-   "auction_id": "C87JEQCF",
-   "region": "서울 은평구",
-   "address": "서울특별시 은평구 대조동 191-1 한경내담채  1층101호",
-   "emd": "대조동",
-   "type_details": [
-    "근린시설"
-   ],
-   "item_type": "상가,오피스텔,근린",
-   "appr_manwon": 25300,
-   "low_manwon": 20240,
-   "fails": 1,
-   "bidding_date": "2026-12-08",
-   "area": 18.69,
-   "land_area": 10.8,
-   "court": "서울서부지방법원",
-   "stations": [
-    {
-     "name": "연신내",
-     "distance_m": 448,
-     "walk_min": 8,
-     "lines": [
-      "6호선",
-      "GTX-A",
-      "3호선"
-     ]
-    },
-    {
-     "name": "불광",
-     "distance_m": 710,
-     "walk_min": 12,
-     "lines": [
-      "6호선",
-      "3호선"
-     ]
-    },
-    {
-     "name": "구산",
-     "distance_m": 735,
-     "walk_min": 12,
-     "lines": [
-      "6호선"
-     ]
-    }
-   ],
-   "station": {
-    "name": "연신내",
-    "distance_m": 448,
-    "walk_min": 8,
-    "lines": [
-     "6호선",
-     "GTX-A",
-     "3호선"
-    ]
-   },
-   "basis": "법원",
-   "court_list": {
-    "usage": "상가,오피스텔,근린시설",
-    "dept": "경매6계",
-    "place": "신관209호경매법정",
-    "time": "1000",
-    "tel": "02-3271-1326",
-    "bldg": "한경내담채",
-    "unit": "1층101호",
-    "area": 18.69,
-    "bigo": null
-   },
-   "construct_year": null,
-   "traffic": "본건까지 차량접근이 가능하고, 인근에 노선버스정류장과 지하철 3·6호선\"연신내역\"이 소재하는 등 대중교통사정은 무난한 편임.",
-   "pred": {
-    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
-    "p50_manwon": 21532,
-    "p50_ratio_appr": 0.851,
-    "bid_by_prob_manwon": {
-     "40%": 20700,
-     "45%": 21080,
-     "50%": 21530,
-     "55%": 22030,
-     "60%": 22540
-    },
-    "prob_by_bid": [
-     {
-      "bid_manwon": 20500,
-      "prob": 37
-     },
-     {
-      "bid_manwon": 21000,
-      "prob": 44
-     },
-     {
-      "bid_manwon": 21500,
-      "prob": 50
-     },
-     {
-      "bid_manwon": 22000,
-      "prob": 55
-     },
-     {
-      "bid_manwon": 22500,
-      "prob": 60
-     },
-     {
-      "bid_manwon": 23000,
-      "prob": 65
-     },
-     {
-      "bid_manwon": 23500,
-      "prob": 69
-     },
-     {
-      "bid_manwon": 24000,
-      "prob": 74
-     },
-     {
-      "bid_manwon": 24500,
-      "prob": 77
-     }
-    ],
-    "fail_pct": 95,
-    "mape": 9.56,
-    "within10": 58.9
-   },
-   "rights": {
-    "base_right": "근저당권",
-    "base_date": "2023-01-17"
-   },
-   "history": [
-    {
-     "date": "2026-11-03",
-     "type": "매각기일",
-     "low_manwon": 25300,
-     "result": "유찰"
-    },
-    {
-     "date": "2026-12-08",
-     "type": "매각기일",
-     "low_manwon": 20240,
-     "result": null
-    },
-    {
-     "date": "2026-12-15",
-     "type": "매각결정기일",
-     "low_manwon": null,
-     "result": null
-    }
-   ]
-  },
   "2026타경50390[1]": {
    "key": "2026타경50390[1]",
    "category": "상가",
@@ -40668,6 +40611,116 @@
     }
    ]
   },
+  "2025타경1760[1]": {
+   "key": "2025타경1760[1]",
+   "category": "상가",
+   "auction_id": "C48PDKZS",
+   "region": "서울 은평구",
+   "address": "서울특별시 은평구 응암동 376-35 파인빌라트  3층303호",
+   "emd": "응암동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 16000,
+   "low_manwon": 16000,
+   "fails": 0,
+   "bidding_date": "2026-12-22",
+   "area": 33.6,
+   "land_area": 31.6,
+   "court": "서울서부지방법원",
+   "stations": [
+    {
+     "name": "새절",
+     "distance_m": 399,
+     "walk_min": 7,
+     "lines": [
+      "6호선"
+     ]
+    },
+    {
+     "name": "응암",
+     "distance_m": 870,
+     "walk_min": 15,
+     "lines": [
+      "6호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "새절",
+    "distance_m": 399,
+    "walk_min": 7,
+    "lines": [
+     "6호선"
+    ]
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량접근 가능하고 인근에 버스정류장, 근거리에 지하철역 등이 소재하고 있음.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 16769,
+    "p50_ratio_appr": 1.048,
+    "bid_by_prob_manwon": {
+     "40%": 16120,
+     "45%": 16420,
+     "50%": 16770,
+     "55%": 17160,
+     "60%": 17550
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 16000,
+      "prob": 38
+     },
+     {
+      "bid_manwon": 16500,
+      "prob": 46
+     },
+     {
+      "bid_manwon": 17000,
+      "prob": 53
+     },
+     {
+      "bid_manwon": 17500,
+      "prob": 59
+     },
+     {
+      "bid_manwon": 18000,
+      "prob": 66
+     },
+     {
+      "bid_manwon": 18500,
+      "prob": 72
+     },
+     {
+      "bid_manwon": 19000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 94,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "강제경매",
+    "base_date": "2025-09-09"
+   },
+   "history": [
+    {
+     "date": "2026-12-22",
+     "type": "매각기일",
+     "low_manwon": 16000,
+     "result": null
+    },
+    {
+     "date": "2026-12-29",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
   "2026타경30[1]": {
    "key": "2026타경30[1]",
    "category": "상가",
@@ -41109,6 +41162,276 @@
     },
     {
      "date": "2027-01-12",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2025타경51673[3]": {
+   "key": "2025타경51673[3]",
+   "category": "건물",
+   "auction_id": "C48TECRA",
+   "region": "서울 은평구",
+   "address": "서울특별시 은평구 신사동 180-4 ",
+   "emd": "신사동",
+   "type_details": [
+    "근린시설",
+    "대지"
+   ],
+   "item_type": "근린",
+   "appr_manwon": 225882,
+   "low_manwon": 180705,
+   "fails": 1,
+   "bidding_date": "2026-12-08",
+   "area": 49.29,
+   "land_area": 309,
+   "court": "서울서부지방법원",
+   "stations": [
+    {
+     "name": "새절",
+     "distance_m": 685,
+     "walk_min": 12,
+     "lines": [
+      "6호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "새절",
+    "distance_m": 685,
+    "walk_min": 12,
+    "lines": [
+     "6호선"
+    ]
+   },
+   "basis": "법원",
+   "court_list": {
+    "usage": "근린시설",
+    "dept": "경매3계",
+    "place": "신관제209호경매법정",
+    "time": "1000",
+    "tel": "3271-1323(구내:1323)",
+    "bldg": null,
+    "unit": null,
+    "area": 49.29,
+    "bigo": "일괄매각. 제시외 건물 포함"
+   },
+   "construct_year": null,
+   "traffic": "본건 기호1 토지는 차량 진출입이 가능하며 인근에 노선버스정류장 및 지하철 6호선 '응암",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 190328,
+    "p50_ratio_appr": 0.843,
+    "bid_by_prob_manwon": {
+     "40%": 185040,
+     "45%": 188180,
+     "50%": 190330,
+     "55%": 194880,
+     "60%": 198260
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 185000,
+      "prob": 40
+     },
+     {
+      "bid_manwon": 190000,
+      "prob": 49
+     },
+     {
+      "bid_manwon": 195000,
+      "prob": 55
+     },
+     {
+      "bid_manwon": 200000,
+      "prob": 62
+     },
+     {
+      "bid_manwon": 205000,
+      "prob": 68
+     },
+     {
+      "bid_manwon": 210000,
+      "prob": 73
+     },
+     {
+      "bid_manwon": 215000,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 89,
+    "mape": 8.46,
+    "within10": 65.7
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2013-09-16"
+   },
+   "history": [
+    {
+     "date": "2026-11-03",
+     "type": "매각기일",
+     "low_manwon": 225882,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "매각기일",
+     "low_manwon": 180705,
+     "result": null
+    },
+    {
+     "date": "2026-12-15",
+     "type": "매각결정기일",
+     "low_manwon": null,
+     "result": null
+    }
+   ]
+  },
+  "2026타경50311[1]": {
+   "key": "2026타경50311[1]",
+   "category": "상가",
+   "auction_id": "C87JEQCF",
+   "region": "서울 은평구",
+   "address": "서울특별시 은평구 대조동 191-1 한경내담채  1층101호",
+   "emd": "대조동",
+   "type_details": [
+    "근린시설"
+   ],
+   "item_type": "상가,오피스텔,근린",
+   "appr_manwon": 25300,
+   "low_manwon": 20240,
+   "fails": 1,
+   "bidding_date": "2026-12-08",
+   "area": 18.69,
+   "land_area": 10.8,
+   "court": "서울서부지방법원",
+   "stations": [
+    {
+     "name": "연신내",
+     "distance_m": 448,
+     "walk_min": 8,
+     "lines": [
+      "6호선",
+      "GTX-A",
+      "3호선"
+     ]
+    },
+    {
+     "name": "불광",
+     "distance_m": 710,
+     "walk_min": 12,
+     "lines": [
+      "6호선",
+      "3호선"
+     ]
+    },
+    {
+     "name": "구산",
+     "distance_m": 735,
+     "walk_min": 12,
+     "lines": [
+      "6호선"
+     ]
+    }
+   ],
+   "station": {
+    "name": "연신내",
+    "distance_m": 448,
+    "walk_min": 8,
+    "lines": [
+     "6호선",
+     "GTX-A",
+     "3호선"
+    ]
+   },
+   "basis": "법원",
+   "court_list": {
+    "usage": "상가,오피스텔,근린시설",
+    "dept": "경매6계",
+    "place": "신관209호경매법정",
+    "time": "1000",
+    "tel": "02-3271-1326",
+    "bldg": "한경내담채",
+    "unit": "1층101호",
+    "area": 18.69,
+    "bigo": null
+   },
+   "construct_year": null,
+   "traffic": "본건까지 차량접근이 가능하고, 인근에 노선버스정류장과 지하철 3·6호선\"연신내역\"이 소재하는 등 대중교통사정은 무난한 편임.",
+   "pred": {
+    "model": "상가·건물 모델(LightGBM+랜덤포레스트, 과거 낙찰 2280건)",
+    "p50_manwon": 21532,
+    "p50_ratio_appr": 0.851,
+    "bid_by_prob_manwon": {
+     "40%": 20700,
+     "45%": 21080,
+     "50%": 21530,
+     "55%": 22030,
+     "60%": 22540
+    },
+    "prob_by_bid": [
+     {
+      "bid_manwon": 20500,
+      "prob": 37
+     },
+     {
+      "bid_manwon": 21000,
+      "prob": 44
+     },
+     {
+      "bid_manwon": 21500,
+      "prob": 50
+     },
+     {
+      "bid_manwon": 22000,
+      "prob": 55
+     },
+     {
+      "bid_manwon": 22500,
+      "prob": 60
+     },
+     {
+      "bid_manwon": 23000,
+      "prob": 65
+     },
+     {
+      "bid_manwon": 23500,
+      "prob": 69
+     },
+     {
+      "bid_manwon": 24000,
+      "prob": 74
+     },
+     {
+      "bid_manwon": 24500,
+      "prob": 77
+     }
+    ],
+    "fail_pct": 95,
+    "mape": 9.56,
+    "within10": 58.9
+   },
+   "rights": {
+    "base_right": "근저당권",
+    "base_date": "2023-01-17"
+   },
+   "history": [
+    {
+     "date": "2026-11-03",
+     "type": "매각기일",
+     "low_manwon": 25300,
+     "result": "유찰"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "매각기일",
+     "low_manwon": 20240,
+     "result": null
+    },
+    {
+     "date": "2026-12-15",
      "type": "매각결정기일",
      "low_manwon": null,
      "result": null

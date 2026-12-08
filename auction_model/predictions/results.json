@@ -1,4 +1,50 @@
 {
+ "2022타경6191[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2022타경6191[1]",
+  "auction_id": "C44TQNUO",
+  "category": "아파트",
+  "danji_name": "가람마을4단지한양수자인",
+  "area": 119.83,
+  "region": "경기 파주시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 38430,
+  "bid_by_prob_manwon": {
+   "40%": 39065,
+   "45%": 39274,
+   "50%": 39473,
+   "55%": 39674,
+   "60%": 39890
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   2,
+   4
+  ],
+  "sise_manwon": 41860,
+  "trade_manwon": 42070,
+  "kb_manwon": 44500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 40588,
+  "bidders": 2,
+  "second_manwon": 40399,
+  "diff_pct": 2.8,
+  "band": "최저가 단일",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 40%",
+   "manwon": 39500,
+   "pct_of_sise": 94.4,
+   "actual_pct_of_sise": 97.0,
+   "sise_basis": "M"
+  },
+  "rec_won": 394764333,
+  "model_diff_pct": 2.8,
+  "diff_basis": "추천"
+ },
  "2023타경113343[1]|2026-11-26": {
   "source": "리치고",
   "key": "2023타경113343[1]",
@@ -137,6 +183,98 @@
   "model_diff_pct": 6.1,
   "diff_basis": "추천"
  },
+ "2023타경5663[17]|2026-12-08": {
+  "source": "리치고",
+  "key": "2023타경5663[17]",
+  "auction_id": "C84ALQRQ",
+  "category": "오피스텔",
+  "danji_name": "대현",
+  "area": 16.64,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 10583,
+  "bid_by_prob_manwon": {
+   "40%": 11749,
+   "45%": 11857,
+   "50%": 11966,
+   "55%": 12085,
+   "60%": 12225
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   2,
+   2
+  ],
+  "sise_manwon": 18800,
+  "trade_manwon": null,
+  "kb_manwon": 16000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 11870,
+  "bidders": 2,
+  "second_manwon": null,
+  "diff_pct": -1.2,
+  "band": "45~50%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 45%",
+   "manwon": 11800,
+   "pct_of_sise": 62.8,
+   "actual_pct_of_sise": 63.1,
+   "sise_basis": "리치고"
+  },
+  "rec_won": 120087380,
+  "model_diff_pct": -0.8,
+  "diff_basis": "추천"
+ },
+ "2023타경5663[25]|2026-12-08": {
+  "source": "리치고",
+  "key": "2023타경5663[25]",
+  "auction_id": "C94JQWCG",
+  "category": "오피스텔",
+  "danji_name": "대현",
+  "area": 16.64,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 10583,
+  "bid_by_prob_manwon": {
+   "40%": 11749,
+   "45%": 11857,
+   "50%": 11966,
+   "55%": 12085,
+   "60%": 12225
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   2,
+   2
+  ],
+  "sise_manwon": 18800,
+  "trade_manwon": null,
+  "kb_manwon": 16000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 11760,
+  "bidders": 2,
+  "second_manwon": 11000,
+  "diff_pct": -2.1,
+  "band": "40~45%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 45%",
+   "manwon": 11800,
+   "pct_of_sise": 62.8,
+   "actual_pct_of_sise": 62.6,
+   "sise_basis": "리치고"
+  },
+  "rec_won": 120081594,
+  "model_diff_pct": -1.7,
+  "diff_basis": "추천"
+ },
  "2023타경80463[1]|2026-11-10": {
   "key": "2023타경80463[1]",
   "auction_id": "C55TFBSY",
@@ -255,6 +393,52 @@
   "model_diff_pct": 6.6,
   "diff_basis": "추천"
  },
+ "2024타경110654[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2024타경110654[1]",
+  "auction_id": "C34JSDDH",
+  "category": "아파트",
+  "danji_name": "상계주공16단지",
+  "area": 45.77,
+  "region": "서울 노원구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 39200,
+  "bid_by_prob_manwon": {
+   "40%": 44236,
+   "45%": 44539,
+   "50%": 44845,
+   "55%": 45167,
+   "60%": 45510
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   5,
+   8
+  ],
+  "sise_manwon": 48340,
+  "trade_manwon": 46260,
+  "kb_manwon": 50000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 47000,
+  "bidders": 6,
+  "second_manwon": 45488,
+  "diff_pct": 3.6,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 60%",
+   "manwon": 45300,
+   "pct_of_sise": 93.7,
+   "actual_pct_of_sise": 97.2,
+   "sise_basis": "M"
+  },
+  "rec_won": 453648725,
+  "model_diff_pct": 4.8,
+  "diff_basis": "추천"
+ },
  "2024타경111351[1]|2026-11-18": {
   "source": "리치고",
   "key": "2024타경111351[1]",
@@ -284,6 +468,52 @@
   "trade_manwon": 384920,
   "kb_manwon": 370000,
   "kb_date": "2026-11-13"
+ },
+ "2024타경113523[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2024타경113523[1]",
+  "auction_id": "C00NUGPV",
+  "category": "아파트",
+  "danji_name": "오동공원현대홈타운",
+  "area": 84.44,
+  "region": "서울 강북구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 41152,
+  "bid_by_prob_manwon": {
+   "40%": 52468,
+   "45%": 52827,
+   "50%": 53191,
+   "55%": 53572,
+   "60%": 53979
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 4,
+  "expected_range": [
+   4,
+   8
+  ],
+  "sise_manwon": 62070,
+  "trade_manwon": 61430,
+  "kb_manwon": 61500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 49677,
+  "bidders": 2,
+  "second_manwon": 47126,
+  "diff_pct": -5.9,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 40%",
+   "manwon": 52500,
+   "pct_of_sise": 84.6,
+   "actual_pct_of_sise": 80.0,
+   "sise_basis": "M"
+  },
+  "rec_won": 528042980,
+  "model_diff_pct": -6.6,
+  "diff_basis": "추천"
  },
  "2024타경116790[1]|2026-11-26": {
   "source": "리치고",
@@ -552,6 +782,36 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2024타경125923[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2024타경125923[1]",
+  "auction_id": "C57BREUX",
+  "category": "아파트",
+  "danji_name": "아크로비스타",
+  "area": 174.78,
+  "region": "서울 서초구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 370000,
+  "bid_by_prob_manwon": {
+   "40%": 370000,
+   "45%": 371099,
+   "50%": 372830,
+   "55%": 374550,
+   "60%": 376346
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 363840,
+  "trade_manwon": 360720,
+  "kb_manwon": 357500,
+  "kb_date": "2026-12-04"
  },
  "2024타경144784[1]|2026-11-04": {
   "key": "2024타경144784[1]",
@@ -924,6 +1184,36 @@
   "rec_won": 996305008,
   "model_diff_pct": 7.6,
   "diff_basis": "추천"
+ },
+ "2024타경4576[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2024타경4576[1]",
+  "auction_id": "C48PAICE",
+  "category": "아파트",
+  "danji_name": "삼성센트럴아이파크",
+  "area": 123.3,
+  "region": "서울 강남구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 412000,
+  "bid_by_prob_manwon": {
+   "40%": 412000,
+   "45%": 413223,
+   "50%": 415152,
+   "55%": 417066,
+   "60%": 419067
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 466450,
+  "trade_manwon": 482830,
+  "kb_manwon": 455000,
+  "kb_date": "2026-12-04"
  },
  "2024타경461[1]|2026-11-16": {
   "source": "리치고",
@@ -3130,6 +3420,52 @@
   "model_diff_pct": -0.1,
   "diff_basis": "추천"
  },
+ "2024타경69823[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2024타경69823[1]",
+  "auction_id": "C81EDKUS",
+  "category": "아파트",
+  "danji_name": "남수원현대",
+  "area": 84.98,
+  "region": "경기 화성시 병점구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 17780,
+  "bid_by_prob_manwon": {
+   "40%": 19556,
+   "45%": 19690,
+   "50%": 19825,
+   "55%": 19967,
+   "60%": 20119
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   4,
+   8
+  ],
+  "sise_manwon": 23110,
+  "trade_manwon": 23130,
+  "kb_manwon": 23000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 21600,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": 8.9,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 60%",
+   "manwon": 20000,
+   "pct_of_sise": 86.5,
+   "actual_pct_of_sise": 93.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 198267670,
+  "model_diff_pct": 9.0,
+  "diff_basis": "추천"
+ },
  "2024타경71282[1]|2026-11-12": {
   "source": "리치고",
   "key": "2024타경71282[1]",
@@ -3278,6 +3614,36 @@
   "rec_won": 336113784,
   "model_diff_pct": 5.1,
   "diff_basis": "추천"
+ },
+ "2024타경82878[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2024타경82878[1]",
+  "auction_id": "C96FHQEL",
+  "category": "아파트",
+  "danji_name": "일산두산위브더제니스",
+  "area": 59.91,
+  "region": "경기 고양시 일산서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 36610,
+  "bid_by_prob_manwon": {
+   "40%": 40490,
+   "45%": 40691,
+   "50%": 40881,
+   "55%": 41069,
+   "60%": 41266
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 4,
+  "expected_range": [
+   3,
+   5
+  ],
+  "sise_manwon": 45340,
+  "trade_manwon": 45460,
+  "kb_manwon": 46167,
+  "kb_date": "2026-12-04"
  },
  "2024타경83810[1]|2026-11-01": {
   "key": "2024타경83810[1]",
@@ -4851,6 +5217,36 @@
   "model_diff_pct": 3.5,
   "diff_basis": "추천"
  },
+ "2025타경104553[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경104553[1]",
+  "auction_id": "C37KORLW",
+  "category": "오피스텔",
+  "danji_name": "인스파이어",
+  "area": 12.57,
+  "region": "서울 종로구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 11400,
+  "bid_by_prob_manwon": {
+   "40%": 11400,
+   "45%": 11400,
+   "50%": 11400,
+   "55%": 11400,
+   "60%": 11400
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 9000,
+  "trade_manwon": null,
+  "kb_manwon": null,
+  "kb_date": null
+ },
  "2025타경104585[1]|2026-11-17": {
   "source": "리치고",
   "key": "2025타경104585[1]",
@@ -5221,6 +5617,36 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2025타경1078[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경1078[1]",
+  "auction_id": "C37SOUBY",
+  "category": "아파트",
+  "danji_name": "염광",
+  "area": 132.21,
+  "region": "서울 노원구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 79120,
+  "bid_by_prob_manwon": {
+   "40%": 84345,
+   "45%": 84926,
+   "50%": 85505,
+   "55%": 86098,
+   "60%": 86725
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 3,
+  "expected_range": [
+   3,
+   5
+  ],
+  "sise_manwon": 97690,
+  "trade_manwon": 94470,
+  "kb_manwon": 94000,
+  "kb_date": "2026-12-04"
+ },
  "2025타경11101[1]|2026-11-05": {
   "key": "2025타경11101[1]",
   "auction_id": "C40UQWXM",
@@ -5485,6 +5911,52 @@
   "model_diff_pct": -2.8,
   "diff_basis": "추천"
  },
+ "2025타경12640[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경12640[1]",
+  "auction_id": "C91GBTRD",
+  "category": "아파트",
+  "danji_name": "세진",
+  "area": 15.79,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 12656,
+  "bid_by_prob_manwon": {
+   "40%": 16209,
+   "45%": 16320,
+   "50%": 16432,
+   "55%": 16550,
+   "60%": 16676
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 4,
+  "expected_range": [
+   3,
+   6
+  ],
+  "sise_manwon": 22420,
+  "trade_manwon": null,
+  "actual_manwon": 14200,
+  "bidders": 2,
+  "second_manwon": null,
+  "diff_pct": -21.3,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 40%",
+   "manwon": 16200,
+   "pct_of_sise": 72.3,
+   "actual_pct_of_sise": 63.3,
+   "sise_basis": "M"
+  },
+  "rec_won": 180447539,
+  "model_diff_pct": -13.6,
+  "diff_basis": "추천",
+  "kb_manwon": null,
+  "kb_date": null
+ },
  "2025타경12896[1]|2026-12-01": {
   "source": "리치고",
   "key": "2025타경12896[1]",
@@ -5512,6 +5984,36 @@
   ],
   "sise_manwon": 23270,
   "trade_manwon": 23270
+ },
+ "2025타경13049[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경13049[1]",
+  "auction_id": "C19XZLMY",
+  "category": "아파트",
+  "danji_name": "한양2,3,4차",
+  "area": 76.92,
+  "region": "서울 도봉구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-02",
+  "low_manwon": 49600,
+  "bid_by_prob_manwon": {
+   "40%": 50766,
+   "45%": 51031,
+   "50%": 51277,
+   "55%": 51516,
+   "60%": 51755
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 51760,
+  "trade_manwon": 51330,
+  "kb_manwon": 53500,
+  "kb_date": "2026-11-27"
  },
  "2025타경13101[1]|2026-12-01": {
   "source": "리치고",
@@ -5570,6 +6072,52 @@
   ],
   "sise_manwon": 100220,
   "trade_manwon": 100220
+ },
+ "2025타경13256[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경13256[1]",
+  "auction_id": "C32EJWGZ",
+  "category": "아파트",
+  "danji_name": "경남,롯데,상아",
+  "area": 129.91,
+  "region": "서울 노원구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 81600,
+  "bid_by_prob_manwon": {
+   "40%": 99680,
+   "45%": 100367,
+   "50%": 101050,
+   "55%": 101752,
+   "60%": 102493
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 8,
+  "expected_range": [
+   6,
+   11
+  ],
+  "sise_manwon": 117370,
+  "trade_manwon": 113770,
+  "kb_manwon": 116500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 104572,
+  "bidders": 6,
+  "second_manwon": 102316,
+  "diff_pct": 3.5,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 102000,
+   "pct_of_sise": 86.9,
+   "actual_pct_of_sise": 89.1,
+   "sise_basis": "M"
+  },
+  "rec_won": 1010502813,
+  "model_diff_pct": 3.5,
+  "diff_basis": "추천"
  },
  "2025타경13275[1]|2026-12-01": {
   "source": "리치고",
@@ -5743,6 +6291,36 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2025타경13415[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경13415[1]",
+  "auction_id": "C66VIGKN",
+  "category": "아파트",
+  "danji_name": "장안삼성쉐르빌",
+  "area": 119.78,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 76200,
+  "bid_by_prob_manwon": {
+   "40%": 77314,
+   "45%": 77847,
+   "50%": 78376,
+   "55%": 78921,
+   "60%": 79495
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   4
+  ],
+  "sise_manwon": 88140,
+  "trade_manwon": 88130,
+  "kb_manwon": 85000,
+  "kb_date": "2026-12-04"
  },
  "2025타경13443[1]|2026-11-10": {
   "key": "2025타경13443[1]",
@@ -6240,6 +6818,34 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2025타경13673[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경13673[1]",
+  "auction_id": "C10QSUVP",
+  "category": "아파트",
+  "danji_name": "현대썬앤빌청계",
+  "area": 14.21,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 3670,
+  "bid_by_prob_manwon": {
+   "40%": 4700,
+   "45%": 4732,
+   "50%": 4765,
+   "55%": 4799,
+   "60%": 4835
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 10,
+  "expected_range": [
+   5,
+   11
+  ],
+  "sise_manwon": 12350,
+  "trade_manwon": 12350
+ },
  "2025타경13693[1]|2026-11-04": {
   "key": "2025타경13693[1]",
   "auction_id": "C38ZTCHJ",
@@ -6581,6 +7187,52 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2025타경13779[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경13779[1]",
+  "auction_id": "C83RMDTK",
+  "category": "아파트",
+  "danji_name": "창동금호어울림",
+  "area": 84.99,
+  "region": "서울 도봉구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 65600,
+  "bid_by_prob_manwon": {
+   "40%": 78994,
+   "45%": 79538,
+   "50%": 80080,
+   "55%": 80636,
+   "60%": 81223
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 11,
+  "expected_range": [
+   5,
+   11
+  ],
+  "sise_manwon": 90910,
+  "trade_manwon": 89330,
+  "kb_manwon": 93500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 80110,
+  "bidders": 4,
+  "second_manwon": 77479,
+  "diff_pct": 0.0,
+  "band": "50~55%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 50%",
+   "manwon": 80100,
+   "pct_of_sise": 88.1,
+   "actual_pct_of_sise": 88.1,
+   "sise_basis": "M"
+  },
+  "rec_won": 800803494,
+  "model_diff_pct": 0.0,
+  "diff_basis": "추천"
  },
  "2025타경13790[1]|2026-11-17": {
   "source": "리치고",
@@ -7463,6 +8115,82 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2025타경1691[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경1691[1]",
+  "auction_id": "C92OUZAB",
+  "category": "아파트",
+  "danji_name": "남광하우스토리1차",
+  "area": 84.97,
+  "region": "경기 수원시 권선구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 30380,
+  "bid_by_prob_manwon": {
+   "40%": 39724,
+   "45%": 39995,
+   "50%": 40271,
+   "55%": 40560,
+   "60%": 40868
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 10,
+  "expected_range": [
+   6,
+   14
+  ],
+  "sise_manwon": 45090,
+  "trade_manwon": 44750,
+  "kb_manwon": 44500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 41899,
+  "bidders": 18,
+  "second_manwon": 41232,
+  "diff_pct": 4.0,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 40700,
+   "pct_of_sise": 90.3,
+   "actual_pct_of_sise": 92.9,
+   "sise_basis": "M"
+  },
+  "rec_won": 402713526,
+  "model_diff_pct": 4.0,
+  "diff_basis": "추천"
+ },
+ "2025타경1807[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경1807[1]",
+  "auction_id": "C89UDBTC",
+  "category": "아파트",
+  "danji_name": "초원마을성원상떼빌",
+  "area": 164.63,
+  "region": "경기 용인시 기흥구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 72100,
+  "bid_by_prob_manwon": {
+   "40%": 72100,
+   "45%": 72314,
+   "50%": 72652,
+   "55%": 72987,
+   "60%": 73337
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 73720,
+  "trade_manwon": 74630,
+  "kb_manwon": 71500,
+  "kb_date": "2026-12-04"
  },
  "2025타경1884[1]|2026-11-11": {
   "source": "리치고",
@@ -8508,6 +9236,36 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2025타경42109[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경42109[1]",
+  "auction_id": "C33JEYSJ",
+  "category": "아파트",
+  "danji_name": "모아미래도1차",
+  "area": 59.97,
+  "region": "경기 평택시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 17100,
+  "bid_by_prob_manwon": {
+   "40%": 17100,
+   "45%": 17151,
+   "50%": 17231,
+   "55%": 17310,
+   "60%": 17393
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 14330,
+  "trade_manwon": 14500,
+  "kb_manwon": 15750,
+  "kb_date": "2026-12-04"
  },
  "2025타경430[1]|2026-11-06": {
   "key": "2025타경430[1]",
@@ -9620,6 +10378,34 @@
   "model_diff_pct": -7.7,
   "diff_basis": "추천"
  },
+ "2025타경51362[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경51362[1]",
+  "auction_id": "C23XAKSO",
+  "category": "아파트",
+  "danji_name": "시니어캐슬클라시온",
+  "area": 45.87,
+  "region": "서울 은평구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 31170,
+  "bid_by_prob_manwon": {
+   "40%": 40009,
+   "45%": 40284,
+   "50%": 40558,
+   "55%": 40840,
+   "60%": 41137
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 11,
+  "expected_range": [
+   6,
+   13
+  ],
+  "sise_manwon": 76190,
+  "trade_manwon": 76190
+ },
  "2025타경51381[1]|2026-11-03": {
   "key": "2025타경51381[1]",
   "auction_id": "C56RVYSG",
@@ -10234,6 +11020,36 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2025타경52060[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경52060[1]",
+  "auction_id": "C50MKXQS",
+  "category": "오피스텔",
+  "danji_name": "마하나임불광",
+  "area": 18.01,
+  "region": "서울 은평구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 13248,
+  "bid_by_prob_manwon": {
+   "40%": 14837,
+   "45%": 14974,
+   "50%": 15112,
+   "55%": 15261,
+   "60%": 15439
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 21000,
+  "trade_manwon": null,
+  "kb_manwon": 15750,
+  "kb_date": "2026-12-04"
  },
  "2025타경52083[1]|2026-12-07": {
   "source": "법원",
@@ -11687,6 +12503,98 @@
   "sise_manwon": 24540,
   "trade_manwon": 24540
  },
+ "2025타경56437[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경56437[1]",
+  "auction_id": "C88ISEBZ",
+  "category": "아파트",
+  "danji_name": "한진,현대",
+  "area": 99.88,
+  "region": "경기 수원시 팔달구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 43890,
+  "bid_by_prob_manwon": {
+   "40%": 56990,
+   "45%": 57379,
+   "50%": 57774,
+   "55%": 58189,
+   "60%": 58631
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 9,
+  "expected_range": [
+   7,
+   12
+  ],
+  "sise_manwon": 67670,
+  "trade_manwon": 63630,
+  "kb_manwon": 70000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 65259,
+  "bidders": 8,
+  "second_manwon": 56841,
+  "diff_pct": 13.2,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 58300,
+   "pct_of_sise": 86.2,
+   "actual_pct_of_sise": 96.4,
+   "sise_basis": "M"
+  },
+  "rec_won": 576655602,
+  "model_diff_pct": 13.0,
+  "diff_basis": "추천"
+ },
+ "2025타경57316[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경57316[1]",
+  "auction_id": "C31RDYLK",
+  "category": "아파트",
+  "danji_name": "향남시범넓은들마을에일린의뜰",
+  "area": 84.97,
+  "region": "경기 화성시 만세구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 27650,
+  "bid_by_prob_manwon": {
+   "40%": 30277,
+   "45%": 30483,
+   "50%": 30693,
+   "55%": 30914,
+   "60%": 31148
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 6,
+  "expected_range": [
+   3,
+   6
+  ],
+  "sise_manwon": 36450,
+  "trade_manwon": 39150,
+  "kb_manwon": 37500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 33300,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": 9.5,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 60%",
+   "manwon": 31000,
+   "pct_of_sise": 85.0,
+   "actual_pct_of_sise": 91.4,
+   "sise_basis": "M"
+  },
+  "rec_won": 304235692,
+  "model_diff_pct": 8.5,
+  "diff_basis": "추천"
+ },
  "2025타경5756[1]|2026-11-04": {
   "key": "2025타경5756[1]",
   "auction_id": "C53TAENC",
@@ -11731,6 +12639,80 @@
   "model_diff_pct": -2.8,
   "diff_basis": "추천"
  },
+ "2025타경58239[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경58239[1]",
+  "auction_id": "C22MKQVH",
+  "category": "아파트",
+  "danji_name": "호매실GS아파트",
+  "area": 59.77,
+  "region": "경기 수원시 권선구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 33000,
+  "bid_by_prob_manwon": {
+   "40%": 33886,
+   "45%": 34118,
+   "50%": 34353,
+   "55%": 34599,
+   "60%": 34862
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 3,
+  "expected_range": [
+   2,
+   5
+  ],
+  "sise_manwon": 36280,
+  "trade_manwon": 36280,
+  "actual_manwon": 38040,
+  "bidders": 11,
+  "second_manwon": 36780,
+  "diff_pct": 11.6,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 60%",
+   "manwon": 34800,
+   "pct_of_sise": 95.9,
+   "actual_pct_of_sise": 104.9,
+   "sise_basis": "M"
+  },
+  "rec_won": 340768006,
+  "model_diff_pct": 10.7,
+  "diff_basis": "추천"
+ },
+ "2025타경58709[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경58709[1]",
+  "auction_id": "C22NAPXH",
+  "category": "아파트",
+  "danji_name": "동탄역더힐",
+  "area": 84.52,
+  "region": "경기 화성시 동탄구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 63300,
+  "bid_by_prob_manwon": {
+   "40%": 72045,
+   "45%": 72402,
+   "50%": 72740,
+   "55%": 73076,
+   "60%": 73426
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 6,
+  "expected_range": [
+   5,
+   7
+  ],
+  "sise_manwon": 78750,
+  "trade_manwon": 71420,
+  "kb_manwon": 86000,
+  "kb_date": "2026-12-04"
+ },
  "2025타경58790[1]|2026-12-04": {
   "source": "리치고",
   "key": "2025타경58790[1]",
@@ -11774,6 +12756,36 @@
   "rec_won": 80628234,
   "model_diff_pct": -32.8,
   "diff_basis": "추천"
+ },
+ "2025타경649[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2025타경649[1]",
+  "auction_id": "C70ITWHK",
+  "category": "오피스텔",
+  "danji_name": "낙원",
+  "area": 24.73,
+  "region": "서울 종로구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-03",
+  "low_manwon": 15300,
+  "bid_by_prob_manwon": {
+   "40%": 15347,
+   "45%": 15489,
+   "50%": 15631,
+   "55%": 15786,
+   "60%": 15969
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 14980,
+  "trade_manwon": null,
+  "kb_manwon": 15400,
+  "kb_date": "2026-11-27"
  },
  "2025타경71670[1]|2026-10-31": {
   "key": "2025타경71670[1]",
@@ -15045,6 +16057,36 @@
   "kb_manwon": 36500,
   "kb_date": "2026-11-27"
  },
+ "2026타경100210[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경100210[1]",
+  "auction_id": "C32GAATO",
+  "category": "오피스텔",
+  "danji_name": "버넷하임1",
+  "area": 25.27,
+  "region": "서울 종로구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 13500,
+  "bid_by_prob_manwon": {
+   "40%": 13500,
+   "45%": 13500,
+   "50%": 13500,
+   "55%": 13599,
+   "60%": 13757
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 13000,
+  "trade_manwon": null,
+  "kb_manwon": null,
+  "kb_date": null
+ },
  "2026타경100240[1]|2026-11-10": {
   "source": "리치고",
   "key": "2026타경100240[1]",
@@ -15837,6 +16879,52 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2026타경10194[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10194[1]",
+  "auction_id": "C50KHFKU",
+  "category": "아파트",
+  "danji_name": "동신",
+  "area": 59.88,
+  "region": "서울 성북구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 70700,
+  "bid_by_prob_manwon": {
+   "40%": 76917,
+   "45%": 77447,
+   "50%": 77974,
+   "55%": 78515,
+   "60%": 79087
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 6,
+  "expected_range": [
+   5,
+   8
+  ],
+  "sise_manwon": 85720,
+  "trade_manwon": 83380,
+  "kb_manwon": 86000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 81300,
+  "bidders": 8,
+  "second_manwon": 80032,
+  "diff_pct": 4.3,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 60%",
+   "manwon": 78800,
+   "pct_of_sise": 91.9,
+   "actual_pct_of_sise": 94.8,
+   "sise_basis": "M"
+  },
+  "rec_won": 779746159,
+  "model_diff_pct": 4.3,
+  "diff_basis": "추천"
+ },
  "2026타경10231[1]|2026-11-10": {
   "key": "2026타경10231[1]",
   "auction_id": "C96RIGUO",
@@ -15880,6 +16968,52 @@
   "band_basis": "▶",
   "rec_won": 1221558469,
   "model_diff_pct": -9.3,
+  "diff_basis": "추천"
+ },
+ "2026타경10303[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10303[1]",
+  "auction_id": "C73KWORO",
+  "category": "아파트",
+  "danji_name": "중계주공6단지",
+  "area": 44.1,
+  "region": "서울 노원구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 48000,
+  "bid_by_prob_manwon": {
+   "40%": 48910,
+   "45%": 49153,
+   "50%": 49383,
+   "55%": 49610,
+   "60%": 49848
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 50790,
+  "trade_manwon": 48930,
+  "kb_manwon": 52000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 49449,
+  "bidders": 3,
+  "second_manwon": 49299,
+  "diff_pct": 0.1,
+  "band": "50~55%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 50%",
+   "manwon": 49400,
+   "pct_of_sise": 97.3,
+   "actual_pct_of_sise": 97.4,
+   "sise_basis": "M"
+  },
+  "rec_won": 493813092,
+  "model_diff_pct": 0.1,
   "diff_basis": "추천"
  },
  "2026타경10323[1]|2026-11-03": {
@@ -16043,6 +17177,50 @@
   "model_diff_pct": -7.3,
   "diff_basis": "추천"
  },
+ "2026타경10487[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10487[1]",
+  "auction_id": "C20OPGKL",
+  "category": "아파트",
+  "danji_name": "한일노벨리아",
+  "area": 14.76,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 8960,
+  "bid_by_prob_manwon": {
+   "40%": 10759,
+   "45%": 10833,
+   "50%": 10907,
+   "55%": 10985,
+   "60%": 11069
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 6,
+  "expected_range": [
+   4,
+   8
+  ],
+  "sise_manwon": 12360,
+  "trade_manwon": 12360,
+  "actual_manwon": 10159,
+  "bidders": 3,
+  "second_manwon": 9616,
+  "diff_pct": -4.3,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 40%",
+   "manwon": 10800,
+   "pct_of_sise": 87.4,
+   "actual_pct_of_sise": 82.2,
+   "sise_basis": "M"
+  },
+  "rec_won": 106146931,
+  "model_diff_pct": -6.9,
+  "diff_basis": "추천"
+ },
  "2026타경10488[1]|2026-12-01": {
   "source": "리치고",
   "key": "2026타경10488[1]",
@@ -16103,6 +17281,36 @@
   "kb_manwon": 64500,
   "kb_date": "2026-11-27"
  },
+ "2026타경10525[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10525[1]",
+  "auction_id": "C79NRDMI",
+  "category": "아파트",
+  "danji_name": "공릉해링턴플레이스",
+  "area": 134.91,
+  "region": "서울 노원구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 76160,
+  "bid_by_prob_manwon": {
+   "40%": 97754,
+   "45%": 98427,
+   "50%": 99097,
+   "55%": 99786,
+   "60%": 100512
+  },
+  "status": "연기",
+  "checked": "2026-12-09",
+  "expected_bidders": 7,
+  "expected_range": [
+   4,
+   10
+  ],
+  "sise_manwon": 115030,
+  "trade_manwon": 112230,
+  "kb_manwon": 117500,
+  "kb_date": "2026-12-04"
+ },
  "2026타경10685[1]|2026-12-01": {
   "source": "리치고",
   "key": "2026타경10685[1]",
@@ -16132,6 +17340,94 @@
   "trade_manwon": 41220,
   "kb_manwon": 41000,
   "kb_date": "2026-11-27"
+ },
+ "2026타경10762[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10762[1]",
+  "auction_id": "C09GYXUD",
+  "category": "아파트",
+  "danji_name": "갤럭시 더 정릉",
+  "area": 12.33,
+  "region": "서울 성북구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 12800,
+  "bid_by_prob_manwon": {
+   "40%": 16393,
+   "45%": 16505,
+   "50%": 16618,
+   "55%": 16738,
+   "60%": 16865
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 11,
+  "expected_range": [
+   7,
+   12
+  ],
+  "sise_manwon": 22860,
+  "trade_manwon": 22860
+ },
+ "2026타경10819[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10819[1]",
+  "auction_id": "C12GUGGK",
+  "category": "아파트",
+  "danji_name": "장안에스아이팰리스",
+  "area": 13.88,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 22600,
+  "bid_by_prob_manwon": {
+   "40%": 22600,
+   "45%": 22667,
+   "50%": 22773,
+   "55%": 22878,
+   "60%": 22988
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 21160,
+  "trade_manwon": 21590,
+  "kb_manwon": null,
+  "kb_date": null
+ },
+ "2026타경10841[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10841[1]",
+  "auction_id": "C15KIDFE",
+  "category": "아파트",
+  "danji_name": "휘경리오포레2단지",
+  "area": 59.79,
+  "region": "서울 동대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 73680,
+  "bid_by_prob_manwon": {
+   "40%": 82970,
+   "45%": 83541,
+   "50%": 84110,
+   "55%": 84694,
+   "60%": 85310
+  },
+  "status": "연기",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   4,
+   7
+  ],
+  "sise_manwon": 92910,
+  "trade_manwon": 88620,
+  "kb_manwon": 95500,
+  "kb_date": "2026-12-04"
  },
  "2026타경10907[1]|2026-11-03": {
   "key": "2026타경10907[1]",
@@ -16188,6 +17484,82 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2026타경10988[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경10988[1]",
+  "auction_id": "C94NHKXW",
+  "category": "아파트",
+  "danji_name": "삼환도봉",
+  "area": 73.89,
+  "region": "서울 도봉구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 57700,
+  "bid_by_prob_manwon": {
+   "40%": 57700,
+   "45%": 57871,
+   "50%": 58141,
+   "55%": 58409,
+   "60%": 58690
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 57520,
+  "trade_manwon": 57540,
+  "kb_manwon": 55500,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경11097[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경11097[1]",
+  "auction_id": "C46QZLXO",
+  "category": "아파트",
+  "danji_name": "삼각산아이원",
+  "area": 84.7,
+  "region": "서울 강북구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 73400,
+  "bid_by_prob_manwon": {
+   "40%": 78399,
+   "45%": 78940,
+   "50%": 79477,
+   "55%": 80029,
+   "60%": 80611
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 3,
+  "expected_range": [
+   2,
+   4
+  ],
+  "sise_manwon": 86560,
+  "trade_manwon": 81750,
+  "kb_manwon": 92500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 78600,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": -1.1,
+  "band": "40~45%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 40%",
+   "manwon": 78500,
+   "pct_of_sise": 90.7,
+   "actual_pct_of_sise": 90.8,
+   "sise_basis": "M"
+  },
+  "rec_won": 794742215,
+  "model_diff_pct": -1.1,
+  "diff_basis": "추천"
  },
  "2026타경117[1]|2026-12-01": {
   "source": "리치고",
@@ -16309,6 +17681,34 @@
   "kb_manwon": 18000,
   "kb_date": "2026-12-04"
  },
+ "2026타경138[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경138[1]",
+  "auction_id": "C62WLULN",
+  "category": "아파트",
+  "danji_name": "양도마을서해아파트",
+  "area": 196.74,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 38500,
+  "bid_by_prob_manwon": {
+   "40%": 44152,
+   "45%": 44456,
+   "50%": 44759,
+   "55%": 45070,
+   "60%": 45398
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   3,
+   8
+  ],
+  "sise_manwon": 52320,
+  "trade_manwon": 52320
+ },
  "2026타경13[1]|2026-11-19": {
   "source": "리치고",
   "key": "2026타경13[1]",
@@ -16384,6 +17784,64 @@
   "rec_won": 1354859503,
   "model_diff_pct": -1.5,
   "diff_basis": "추천"
+ },
+ "2026타경169[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경169[1]",
+  "auction_id": "C69GWJAW",
+  "category": "아파트",
+  "danji_name": "창동2차현대아파트",
+  "area": null,
+  "region": "서울 도봉구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 95000,
+  "bid_by_prob_manwon": {
+   "40%": 95000,
+   "45%": 95282,
+   "50%": 95727,
+   "55%": 96168,
+   "60%": 96629
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 94120,
+  "trade_manwon": 94120
+ },
+ "2026타경172[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경172[1]",
+  "auction_id": "C68UDWEB",
+  "category": "아파트",
+  "danji_name": "역곡e편한세상2차",
+  "area": 109.15,
+  "region": "경기 부천시 원미구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 46480,
+  "bid_by_prob_manwon": {
+   "40%": 53967,
+   "45%": 54338,
+   "50%": 54708,
+   "55%": 55088,
+   "60%": 55489
+  },
+  "status": "취하",
+  "checked": "2026-12-09",
+  "expected_bidders": 4,
+  "expected_range": [
+   3,
+   6
+  ],
+  "sise_manwon": 64540,
+  "trade_manwon": 64620,
+  "kb_manwon": 64000,
+  "kb_date": "2026-12-04"
  },
  "2026타경176[1]|2026-11-04": {
   "key": "2026타경176[1]",
@@ -18005,6 +19463,306 @@
   "kb_manwon": 20650,
   "kb_date": "2026-11-27"
  },
+ "2026타경26[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경26[1]",
+  "auction_id": "C59WTNPS",
+  "category": "아파트",
+  "danji_name": "대호프라자",
+  "area": 41.22,
+  "region": "서울 은평구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 29600,
+  "bid_by_prob_manwon": {
+   "40%": 30010,
+   "45%": 30159,
+   "50%": 30300,
+   "55%": 30440,
+   "60%": 30586
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 34480,
+  "trade_manwon": 33760,
+  "kb_manwon": 35500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 30500,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": 0.7,
+  "band": "55~60%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 60%",
+   "manwon": 30500,
+   "pct_of_sise": 88.5,
+   "actual_pct_of_sise": 88.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 303027893,
+  "model_diff_pct": 0.7,
+  "diff_basis": "추천"
+ },
+ "2026타경303[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경303[1]",
+  "auction_id": "C21LCSKI",
+  "category": "아파트",
+  "danji_name": "동두천에코휴먼빌2차",
+  "area": 84.98,
+  "region": "경기 동두천시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 20230,
+  "bid_by_prob_manwon": {
+   "40%": 20946,
+   "45%": 21090,
+   "50%": 21235,
+   "55%": 21387,
+   "60%": 21550
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 3,
+  "expected_range": [
+   3,
+   5
+  ],
+  "sise_manwon": 25000,
+  "trade_manwon": 24980,
+  "kb_manwon": 25000,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경30438[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경30438[1]",
+  "auction_id": "C71XRFJV",
+  "category": "아파트",
+  "danji_name": "로얄",
+  "area": 39.42,
+  "region": "경기 부천시 소사구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 8771,
+  "bid_by_prob_manwon": {
+   "40%": 10776,
+   "45%": 10850,
+   "50%": 10925,
+   "55%": 11003,
+   "60%": 11087
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   2,
+   9
+  ],
+  "sise_manwon": 14170,
+  "trade_manwon": 14720,
+  "kb_manwon": 15500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 9501,
+  "bidders": 2,
+  "second_manwon": 8772,
+  "diff_pct": -13.0,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 40%",
+   "manwon": 10800,
+   "pct_of_sise": 76.2,
+   "actual_pct_of_sise": 67.1,
+   "sise_basis": "M"
+  },
+  "rec_won": 109257869,
+  "model_diff_pct": -13.0,
+  "diff_basis": "추천"
+ },
+ "2026타경3044[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경3044[1]",
+  "auction_id": "C87SOAAQ",
+  "category": "오피스텔",
+  "danji_name": "양지샤인빌",
+  "area": 24.18,
+  "region": "서울 강서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 23200,
+  "bid_by_prob_manwon": {
+   "40%": 23200,
+   "45%": 23200,
+   "50%": 23200,
+   "55%": 23200,
+   "60%": 23200
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 6800,
+  "trade_manwon": null,
+  "kb_manwon": 20550,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경30608[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경30608[1]",
+  "auction_id": "C36MOFLS",
+  "category": "아파트",
+  "danji_name": "한강현대성우오스타",
+  "area": 122.61,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 36890,
+  "bid_by_prob_manwon": {
+   "40%": 41786,
+   "45%": 41994,
+   "50%": 42189,
+   "55%": 42384,
+   "60%": 42587
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   3,
+   6
+  ],
+  "sise_manwon": 48280,
+  "trade_manwon": 48360,
+  "kb_manwon": 54500,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경30964[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경30964[1]",
+  "auction_id": "C21YOODH",
+  "category": "아파트",
+  "danji_name": "다정한마을",
+  "area": 84.94,
+  "region": "경기 부천시 원미구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 44660,
+  "bid_by_prob_manwon": {
+   "40%": 60146,
+   "45%": 60557,
+   "50%": 60974,
+   "55%": 61411,
+   "60%": 61878
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 11,
+  "expected_range": [
+   8,
+   12
+  ],
+  "sise_manwon": 68720,
+  "trade_manwon": 68720,
+  "actual_manwon": 54787,
+  "bidders": 5,
+  "second_manwon": 53800,
+  "diff_pct": -10.1,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 40%",
+   "manwon": 60400,
+   "pct_of_sise": 87.9,
+   "actual_pct_of_sise": 79.7,
+   "sise_basis": "M"
+  },
+  "rec_won": 609746730,
+  "model_diff_pct": -10.1,
+  "diff_basis": "추천"
+ },
+ "2026타경30969[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경30969[1]",
+  "auction_id": "C58RLWVN",
+  "category": "아파트",
+  "danji_name": "심곡베스트빌",
+  "area": 69.99,
+  "region": "경기 부천시 원미구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 30600,
+  "bid_by_prob_manwon": {
+   "40%": 30600,
+   "45%": 30691,
+   "50%": 30834,
+   "55%": 30976,
+   "60%": 31125
+  },
+  "status": "연기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 29680,
+  "trade_manwon": 29680
+ },
+ "2026타경31107[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31107[1]",
+  "auction_id": "C81YZQYM",
+  "category": "아파트",
+  "danji_name": "풍무자이1단지",
+  "area": 84.73,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 33180,
+  "bid_by_prob_manwon": {
+   "40%": 39185,
+   "45%": 39394,
+   "50%": 39594,
+   "55%": 39796,
+   "60%": 40012
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 7,
+  "expected_range": [
+   4,
+   8
+  ],
+  "sise_manwon": 44740,
+  "trade_manwon": 44580,
+  "kb_manwon": 46000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 35569,
+  "bidders": 3,
+  "second_manwon": 35045,
+  "diff_pct": -9.7,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 40%",
+   "manwon": 39100,
+   "pct_of_sise": 87.4,
+   "actual_pct_of_sise": 79.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 393718486,
+  "model_diff_pct": -10.2,
+  "diff_basis": "추천"
+ },
  "2026타경3114[1]|2026-11-17": {
   "source": "리치고",
   "key": "2026타경3114[1]",
@@ -18051,6 +19809,260 @@
   "model_diff_pct": 11.7,
   "diff_basis": "추천"
  },
+ "2026타경31175[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31175[1]",
+  "auction_id": "C55TTKAD",
+  "category": "아파트",
+  "danji_name": "북변대우",
+  "area": 59.98,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 26600,
+  "bid_by_prob_manwon": {
+   "40%": 26600,
+   "45%": 26679,
+   "50%": 26803,
+   "55%": 26927,
+   "60%": 27056
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 25660,
+  "trade_manwon": 25750,
+  "kb_manwon": 28000,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경31213[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31213[1]",
+  "auction_id": "C67QUUCH",
+  "category": "아파트",
+  "danji_name": "청송마을현대아파트",
+  "area": 84.28,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 22960,
+  "bid_by_prob_manwon": {
+   "40%": 31682,
+   "45%": 31899,
+   "50%": 32118,
+   "55%": 32349,
+   "60%": 32594
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 10,
+  "expected_range": [
+   6,
+   12
+  ],
+  "sise_manwon": 38640,
+  "trade_manwon": 38640,
+  "actual_manwon": 29200,
+  "bidders": 9,
+  "second_manwon": 29100,
+  "diff_pct": -8.3,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 40%",
+   "manwon": 31800,
+   "pct_of_sise": 82.3,
+   "actual_pct_of_sise": 75.6,
+   "sise_basis": "M"
+  },
+  "rec_won": 318525286,
+  "model_diff_pct": -9.1,
+  "diff_basis": "추천"
+ },
+ "2026타경31371[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31371[1]",
+  "auction_id": "C09YFBEN",
+  "category": "아파트",
+  "danji_name": "한강신도시 동일스위트 더파크뷰 1단지",
+  "area": null,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 31710,
+  "bid_by_prob_manwon": {
+   "40%": 36647,
+   "45%": 36898,
+   "50%": 37152,
+   "55%": 37418,
+   "60%": 37702
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 6,
+  "expected_range": [
+   4,
+   8
+  ],
+  "sise_manwon": 42830,
+  "trade_manwon": 42830,
+  "actual_manwon": 36612,
+  "bidders": 11,
+  "second_manwon": 36577,
+  "diff_pct": -2.0,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 40%",
+   "manwon": 36700,
+   "pct_of_sise": 85.7,
+   "actual_pct_of_sise": 85.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 373604019,
+  "model_diff_pct": -1.5,
+  "diff_basis": "추천"
+ },
+ "2026타경31491[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31491[1]",
+  "auction_id": "C69ZTKQN",
+  "category": "아파트",
+  "danji_name": "송내대우",
+  "area": 80.67,
+  "region": "경기 부천시 소사구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 31500,
+  "bid_by_prob_manwon": {
+   "40%": 39356,
+   "45%": 39566,
+   "50%": 39767,
+   "55%": 39969,
+   "60%": 40186
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 8,
+  "expected_range": [
+   8,
+   8
+  ],
+  "sise_manwon": 44550,
+  "trade_manwon": 44900,
+  "kb_manwon": 45000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 41200,
+  "bidders": 11,
+  "second_manwon": 38590,
+  "diff_pct": 4.3,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 40200,
+   "pct_of_sise": 90.2,
+   "actual_pct_of_sise": 92.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 395048992,
+  "model_diff_pct": 3.6,
+  "diff_basis": "추천"
+ },
+ "2026타경31553[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31553[1]",
+  "auction_id": "C88SFVTL",
+  "category": "아파트",
+  "danji_name": "한강메트로자이3단지",
+  "area": 99.86,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 77000,
+  "bid_by_prob_manwon": {
+   "40%": 77000,
+   "45%": 77229,
+   "50%": 77589,
+   "55%": 77947,
+   "60%": 78321
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 73900,
+  "trade_manwon": 78920,
+  "kb_manwon": 76500,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경31674[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31674[1]",
+  "auction_id": "C25BZXKL",
+  "category": "아파트",
+  "danji_name": "김포마송대방엘리움센트럴파크1차",
+  "area": 75.89,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 38500,
+  "bid_by_prob_manwon": {
+   "40%": 38500,
+   "45%": 38614,
+   "50%": 38795,
+   "55%": 38973,
+   "60%": 39160
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 36140,
+  "trade_manwon": 36220,
+  "kb_manwon": 37250,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경31759[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경31759[1]",
+  "auction_id": "C16RTOSB",
+  "category": "아파트",
+  "danji_name": "전원월드3단지",
+  "area": 164.97,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 53300,
+  "bid_by_prob_manwon": {
+   "40%": 53300,
+   "45%": 53458,
+   "50%": 53708,
+   "55%": 53955,
+   "60%": 54214
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 40680,
+  "trade_manwon": 40160,
+  "kb_manwon": 48500,
+  "kb_date": "2026-12-04"
+ },
  "2026타경3189[1]|2026-11-17": {
   "source": "리치고",
   "key": "2026타경3189[1]",
@@ -18096,6 +20108,80 @@
   "rec_won": 239623367,
   "model_diff_pct": 17.5,
   "diff_basis": "추천"
+ },
+ "2026타경32010[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경32010[1]",
+  "auction_id": "C43SHYJP",
+  "category": "아파트",
+  "danji_name": "덕유마을",
+  "area": 39.48,
+  "region": "경기 부천시 원미구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 26300,
+  "bid_by_prob_manwon": {
+   "40%": 26769,
+   "45%": 26952,
+   "50%": 27138,
+   "55%": 27332,
+   "60%": 27540
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 3,
+  "expected_range": [
+   2,
+   5
+  ],
+  "sise_manwon": 29680,
+  "trade_manwon": 29680,
+  "actual_manwon": 26820,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": -1.2,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 40%",
+   "manwon": 26800,
+   "pct_of_sise": 90.3,
+   "actual_pct_of_sise": 90.4,
+   "sise_basis": "M"
+  },
+  "rec_won": 271382470,
+  "model_diff_pct": -1.2,
+  "diff_basis": "추천"
+ },
+ "2026타경32101[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경32101[1]",
+  "auction_id": "C56GNWSS",
+  "category": "아파트",
+  "danji_name": "풍경마을한강한라비발디",
+  "area": 106.06,
+  "region": "경기 김포시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 63000,
+  "bid_by_prob_manwon": {
+   "40%": 63000,
+   "45%": 63187,
+   "50%": 63482,
+   "55%": 63775,
+   "60%": 64081
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 58330,
+  "trade_manwon": 58450,
+  "kb_manwon": 60000,
+  "kb_date": "2026-12-04"
  },
  "2026타경3271[1]|2026-12-04": {
   "source": "리치고",
@@ -18480,6 +20566,36 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2026타경368[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경368[1]",
+  "auction_id": "C04CCYWR",
+  "category": "아파트",
+  "danji_name": "현대아이파크",
+  "area": 84.68,
+  "region": "경기 의정부시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 40700,
+  "bid_by_prob_manwon": {
+   "40%": 40700,
+   "45%": 40793,
+   "50%": 41000,
+   "55%": 41209,
+   "60%": 41433
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 39890,
+  "trade_manwon": 39740,
+  "kb_manwon": 39000,
+  "kb_date": "2026-12-04"
  },
  "2026타경3706[1]|2026-11-26": {
   "source": "리치고",
@@ -19141,6 +21257,66 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2026타경410[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경410[1]",
+  "auction_id": "C60EKIWH",
+  "category": "아파트",
+  "danji_name": "동화옥시죤6차",
+  "area": 85,
+  "region": "경기 양주시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 25400,
+  "bid_by_prob_manwon": {
+   "40%": 25400,
+   "45%": 25475,
+   "50%": 25594,
+   "55%": 25712,
+   "60%": 25836
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 23550,
+  "trade_manwon": 25500,
+  "kb_manwon": 25000,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경4180[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경4180[1]",
+  "auction_id": "C14RVVIY",
+  "category": "오피스텔",
+  "danji_name": "소윤스타빌",
+  "area": 29.45,
+  "region": "서울 영등포구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 33500,
+  "bid_by_prob_manwon": {
+   "40%": 33500,
+   "45%": 33713,
+   "50%": 34022,
+   "55%": 34359,
+   "60%": 34758
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   1
+  ],
+  "sise_manwon": 37750,
+  "trade_manwon": null,
+  "kb_manwon": 38450,
+  "kb_date": "2026-12-04"
+ },
  "2026타경4197[1]|2026-11-24": {
   "source": "리치고",
   "key": "2026타경4197[1]",
@@ -19170,6 +21346,34 @@
   "trade_manwon": null,
   "kb_manwon": 14000,
   "kb_date": "2026-11-20"
+ },
+ "2026타경4203[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경4203[1]",
+  "auction_id": "C08WGBUT",
+  "category": "아파트",
+  "danji_name": "하이펠리스",
+  "area": 34.91,
+  "region": "서울 금천구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 29800,
+  "bid_by_prob_manwon": {
+   "40%": 29800,
+   "45%": 29868,
+   "50%": 30020,
+   "55%": 30173,
+   "60%": 30337
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 30320,
+  "trade_manwon": 30320
  },
  "2026타경4265[1]|2026-11-24": {
   "source": "리치고",
@@ -19337,6 +21541,34 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2026타경4316[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경4316[1]",
+  "auction_id": "C46KXMDU",
+  "category": "아파트",
+  "danji_name": "앤프라2",
+  "area": 15.26,
+  "region": "서울 강서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 10000,
+  "bid_by_prob_manwon": {
+   "40%": 10119,
+   "45%": 10174,
+   "50%": 10225,
+   "55%": 10277,
+   "60%": 10333
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 10550,
+  "trade_manwon": 10550
+ },
  "2026타경4371[1]|2026-11-12": {
   "source": "리치고",
   "key": "2026타경4371[1]",
@@ -19498,6 +21730,36 @@
   "model_diff_pct": -1.7,
   "diff_basis": "추천"
  },
+ "2026타경4644[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경4644[1]",
+  "auction_id": "C03FSAKX",
+  "category": "오피스텔",
+  "danji_name": "쌍떼포레",
+  "area": 27.71,
+  "region": "서울 강서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 37500,
+  "bid_by_prob_manwon": {
+   "40%": 37500,
+   "45%": 37500,
+   "50%": 37500,
+   "55%": 37500,
+   "60%": 37500
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 24500,
+  "trade_manwon": null,
+  "kb_manwon": 22850,
+  "kb_date": "2026-12-04"
+ },
  "2026타경4672[1]|2026-11-26": {
   "source": "리치고",
   "key": "2026타경4672[1]",
@@ -19554,6 +21816,36 @@
    1
   ],
   "sise_manwon": 28000,
+  "trade_manwon": null,
+  "kb_manwon": null,
+  "kb_date": null
+ },
+ "2026타경4697[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경4697[1]",
+  "auction_id": "C85VRIHE",
+  "category": "오피스텔",
+  "danji_name": "목동트라움시티",
+  "area": 27.96,
+  "region": "서울 양천구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 33000,
+  "bid_by_prob_manwon": {
+   "40%": 33000,
+   "45%": 33000,
+   "50%": 33104,
+   "55%": 33432,
+   "60%": 33820
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   1
+  ],
+  "sise_manwon": 31670,
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
@@ -20826,6 +23118,36 @@
   "kb_manwon": 22000,
   "kb_date": "2026-12-04"
  },
+ "2026타경50289[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50289[1]",
+  "auction_id": "C36QICTE",
+  "category": "아파트",
+  "danji_name": "동산",
+  "area": 59.4,
+  "region": "경기 평택시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 14000,
+  "bid_by_prob_manwon": {
+   "40%": 14000,
+   "45%": 14042,
+   "50%": 14107,
+   "55%": 14172,
+   "60%": 14240
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   4
+  ],
+  "sise_manwon": 15020,
+  "trade_manwon": 15640,
+  "kb_manwon": 16000,
+  "kb_date": "2026-12-04"
+ },
  "2026타경50297[1]|2026-11-17": {
   "source": "법원",
   "key": "2026타경50297[1]",
@@ -20856,6 +23178,96 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2026타경50304[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50304[1]",
+  "auction_id": "C83BZAGN",
+  "category": "오피스텔",
+  "danji_name": "우정마샹스",
+  "area": 13.52,
+  "region": "서울 마포구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 9100,
+  "bid_by_prob_manwon": {
+   "40%": 9100,
+   "45%": 9100,
+   "50%": 9181,
+   "55%": 9272,
+   "60%": 9380
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 9500,
+  "trade_manwon": null,
+  "kb_manwon": 9350,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경50364[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50364[1]",
+  "auction_id": "C72DZADB",
+  "category": "오피스텔",
+  "danji_name": "삼부골든타워",
+  "area": 32.49,
+  "region": "서울 마포구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 31900,
+  "bid_by_prob_manwon": {
+   "40%": 31900,
+   "45%": 31900,
+   "50%": 31900,
+   "55%": 32172,
+   "60%": 32545
+  },
+  "status": "연기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 35500,
+  "trade_manwon": null,
+  "kb_manwon": 31000,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경50397[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50397[1]",
+  "auction_id": "C08WONJH",
+  "category": "아파트",
+  "danji_name": "홍은풍림아이원",
+  "area": 130.54,
+  "region": "서울 서대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 100000,
+  "bid_by_prob_manwon": {
+   "40%": 100000,
+   "45%": 100297,
+   "50%": 100765,
+   "55%": 101230,
+   "60%": 101715
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 89650,
+  "trade_manwon": 87720,
+  "kb_manwon": 89000,
+  "kb_date": "2026-12-04"
+ },
  "2026타경50430[1]|2026-11-17": {
   "source": "리치고",
   "key": "2026타경50430[1]",
@@ -20885,6 +23297,80 @@
   "trade_manwon": null,
   "kb_manwon": null,
   "kb_date": null
+ },
+ "2026타경50447[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50447[1]",
+  "auction_id": "C42RXMXY",
+  "category": "아파트",
+  "danji_name": "넥서스빌",
+  "area": 141.51,
+  "region": "서울 서대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 77000,
+  "bid_by_prob_manwon": {
+   "40%": 79410,
+   "45%": 79957,
+   "50%": 80501,
+   "55%": 81060,
+   "60%": 81650
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   4
+  ],
+  "sise_manwon": 85120,
+  "trade_manwon": 85120
+ },
+ "2026타경50455[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50455[1]",
+  "auction_id": "C16DKSWS",
+  "category": "아파트",
+  "danji_name": "은평뉴타운제각말5-3단지",
+  "area": 84.89,
+  "region": "서울 은평구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-03",
+  "low_manwon": 66560,
+  "bid_by_prob_manwon": {
+   "40%": 76992,
+   "45%": 77537,
+   "50%": 78092,
+   "55%": 78680,
+   "60%": 79310
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 6,
+  "expected_range": [
+   4,
+   7
+  ],
+  "sise_manwon": 89540,
+  "trade_manwon": 88320,
+  "kb_manwon": 87500,
+  "kb_date": "2026-11-27",
+  "actual_manwon": 78486,
+  "bidders": 5,
+  "second_manwon": 74699,
+  "diff_pct": 0.4,
+  "band": "50~55%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 55%",
+   "manwon": 78500,
+   "pct_of_sise": 87.7,
+   "actual_pct_of_sise": 87.7,
+   "sise_basis": "M"
+  },
+  "rec_won": 781705217,
+  "model_diff_pct": 0.5,
+  "diff_basis": "추천"
  },
  "2026타경5046[1]|2026-11-17": {
   "source": "리치고",
@@ -21180,6 +23666,52 @@
   "kb_manwon": null,
   "kb_date": null
  },
+ "2026타경50588[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50588[1]",
+  "auction_id": "C57BGPMO",
+  "category": "오피스텔",
+  "danji_name": "디우아르떼",
+  "area": 56.15,
+  "region": "서울 은평구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 21248,
+  "bid_by_prob_manwon": {
+   "40%": 23080,
+   "45%": 23294,
+   "50%": 23507,
+   "55%": 23740,
+   "60%": 24016
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 34000,
+  "trade_manwon": null,
+  "actual_manwon": 24635,
+  "bidders": 3,
+  "second_manwon": 24521,
+  "diff_pct": 4.8,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "1명 60%",
+   "manwon": 24000,
+   "pct_of_sise": 70.6,
+   "actual_pct_of_sise": 72.5,
+   "sise_basis": "리치고"
+  },
+  "rec_won": 235074211,
+  "model_diff_pct": 4.8,
+  "diff_basis": "추천",
+  "kb_manwon": null,
+  "kb_date": null
+ },
  "2026타경50641[1]|2026-12-07": {
   "source": "법원",
   "key": "2026타경50641[1]",
@@ -21254,6 +23786,82 @@
   },
   "rec_won": 639415687,
   "model_diff_pct": 3.7,
+  "diff_basis": "추천"
+ },
+ "2026타경50645[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50645[1]",
+  "auction_id": "C33PJZXM",
+  "category": "아파트",
+  "danji_name": "안성수창해뜨레(민간임대)",
+  "area": 84.35,
+  "region": "경기 안성시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 30000,
+  "bid_by_prob_manwon": {
+   "40%": 30000,
+   "45%": 30089,
+   "50%": 30229,
+   "55%": 30369,
+   "60%": 30515
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 25180,
+  "trade_manwon": null,
+  "kb_manwon": null,
+  "kb_date": null
+ },
+ "2026타경50703[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50703[1]",
+  "auction_id": "C55NVEUP",
+  "category": "아파트",
+  "danji_name": "은평뉴타운우물골7단지",
+  "area": 167.71,
+  "region": "서울 은평구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 109600,
+  "bid_by_prob_manwon": {
+   "40%": 112537,
+   "45%": 113312,
+   "50%": 114083,
+   "55%": 114876,
+   "60%": 115712
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 120850,
+  "trade_manwon": 109180,
+  "kb_manwon": 124500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 109639,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": -3.9,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 40%",
+   "manwon": 113100,
+   "pct_of_sise": 93.6,
+   "actual_pct_of_sise": 90.7,
+   "sise_basis": "M"
+  },
+  "rec_won": 1141007530,
+  "model_diff_pct": -3.9,
   "diff_basis": "추천"
  },
  "2026타경5074[1]|2026-11-17": {
@@ -21343,6 +23951,36 @@
   "trade_manwon": 202210,
   "kb_manwon": 200000,
   "kb_date": "2026-11"
+ },
+ "2026타경50769[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50769[1]",
+  "auction_id": "C32KPJSD",
+  "category": "아파트",
+  "danji_name": "힐스테이트송담",
+  "area": 84.95,
+  "region": "경기 평택시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 36000,
+  "bid_by_prob_manwon": {
+   "40%": 36000,
+   "45%": 36107,
+   "50%": 36275,
+   "55%": 36443,
+   "60%": 36617
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 29790,
+  "trade_manwon": 30400,
+  "kb_manwon": 31250,
+  "kb_date": "2026-12-04"
  },
  "2026타경50800[1]|2026-11-19": {
   "source": "법원",
@@ -21533,6 +24171,36 @@
   "rec_won": 1430767634,
   "model_diff_pct": -5.2,
   "diff_basis": "추천"
+ },
+ "2026타경50835[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경50835[1]",
+  "auction_id": "C58FYPQQ",
+  "category": "아파트",
+  "danji_name": "연희성원",
+  "area": 84.95,
+  "region": "서울 서대문구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 95200,
+  "bid_by_prob_manwon": {
+   "40%": 95200,
+   "45%": 95483,
+   "50%": 95928,
+   "55%": 96371,
+   "60%": 96833
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 91210,
+  "trade_manwon": 90400,
+  "kb_manwon": 91000,
+  "kb_date": "2026-12-04"
  },
  "2026타경50841[1]|2026-12-04": {
   "source": "리치고",
@@ -22351,6 +25019,52 @@
   "model_diff_pct": -26.8,
   "diff_basis": "추천"
  },
+ "2026타경54[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경54[1]",
+  "auction_id": "C39WVVWA",
+  "category": "아파트",
+  "danji_name": "호반써밋고덕국제신도시에듀파크",
+  "area": 84.44,
+  "region": "경기 평택시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 44450,
+  "bid_by_prob_manwon": {
+   "40%": 56096,
+   "45%": 56396,
+   "50%": 56681,
+   "55%": 56970,
+   "60%": 57280
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 10,
+  "expected_range": [
+   6,
+   11
+  ],
+  "sise_manwon": 62060,
+  "trade_manwon": 61590,
+  "kb_manwon": 64750,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 59222,
+  "bidders": 7,
+  "second_manwon": 56777,
+  "diff_pct": 4.5,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 57200,
+   "pct_of_sise": 92.2,
+   "actual_pct_of_sise": 95.4,
+   "sise_basis": "M"
+  },
+  "rec_won": 566812861,
+  "model_diff_pct": 4.5,
+  "diff_basis": "추천"
+ },
  "2026타경5593[1]|2026-11-19": {
   "source": "리치고",
   "key": "2026타경5593[1]",
@@ -22613,6 +25327,52 @@
   "kb_manwon": 59000,
   "kb_date": "2026-11-20"
  },
+ "2026타경60150[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경60150[1]",
+  "auction_id": "C07EDBKB",
+  "category": "아파트",
+  "danji_name": "일산두산위브더제니스",
+  "area": 95.5,
+  "region": "경기 고양시 일산서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 62700,
+  "bid_by_prob_manwon": {
+   "40%": 62700,
+   "45%": 62844,
+   "50%": 63162,
+   "55%": 63484,
+   "60%": 63829
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 56960,
+  "trade_manwon": 58340,
+  "kb_manwon": 59667,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 63300,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": 0.2,
+  "band": "최저가 단일",
+  "band_basis": "▶",
+  "closest": {
+   "label": "1명 40%",
+   "manwon": 63200,
+   "pct_of_sise": 111.0,
+   "actual_pct_of_sise": 111.1,
+   "sise_basis": "M"
+  },
+  "rec_won": 631623920,
+  "model_diff_pct": 0.2,
+  "diff_basis": "추천"
+ },
  "2026타경6073[1]|2026-11-26": {
   "source": "리치고",
   "key": "2026타경6073[1]",
@@ -22642,6 +25402,214 @@
   "trade_manwon": 94700,
   "kb_manwon": 106000,
   "kb_date": "2026-11-20"
+ },
+ "2026타경60935[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경60935[1]",
+  "auction_id": "C12XCBFQ",
+  "category": "아파트",
+  "danji_name": "팜스프링",
+  "area": 140.34,
+  "region": "경기 파주시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 20930,
+  "bid_by_prob_manwon": {
+   "40%": 22857,
+   "45%": 23014,
+   "50%": 23172,
+   "55%": 23338,
+   "60%": 23516
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 4,
+  "expected_range": [
+   2,
+   7
+  ],
+  "sise_manwon": 28640,
+  "trade_manwon": 29510,
+  "kb_manwon": 30500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 23770,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": 2.7,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 60%",
+   "manwon": 23500,
+   "pct_of_sise": 82.1,
+   "actual_pct_of_sise": 83.0,
+   "sise_basis": "M"
+  },
+  "rec_won": 231528528,
+  "model_diff_pct": 2.6,
+  "diff_basis": "추천"
+ },
+ "2026타경61281[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경61281[1]",
+  "auction_id": "C03LIHHE",
+  "category": "아파트",
+  "danji_name": "해오름마을3단지제일풍경채그랑베뉴2차",
+  "area": 84.96,
+  "region": "경기 파주시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 30030,
+  "bid_by_prob_manwon": {
+   "40%": 41037,
+   "45%": 41318,
+   "50%": 41602,
+   "55%": 41901,
+   "60%": 42219
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 10,
+  "expected_range": [
+   6,
+   11
+  ],
+  "sise_manwon": 47600,
+  "trade_manwon": 47800,
+  "kb_manwon": 48000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 40577,
+  "bidders": 17,
+  "second_manwon": 40250,
+  "diff_pct": -2.5,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 40%",
+   "manwon": 41200,
+   "pct_of_sise": 86.6,
+   "actual_pct_of_sise": 85.2,
+   "sise_basis": "M"
+  },
+  "rec_won": 416021726,
+  "model_diff_pct": -2.5,
+  "diff_basis": "추천"
+ },
+ "2026타경61357[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경61357[1]",
+  "auction_id": "C38TZDIX",
+  "category": "아파트",
+  "danji_name": "어울림마을3단지아파트",
+  "area": 57,
+  "region": "경기 고양시 덕양구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 29100,
+  "bid_by_prob_manwon": {
+   "40%": 29100,
+   "45%": 29186,
+   "50%": 29323,
+   "55%": 29458,
+   "60%": 29599
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 26820,
+  "trade_manwon": 26820
+ },
+ "2026타경61410[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경61410[1]",
+  "auction_id": "C90YJOXT",
+  "category": "아파트",
+  "danji_name": "큰마을대림,현대",
+  "area": 59.82,
+  "region": "경기 고양시 일산서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 26400,
+  "bid_by_prob_manwon": {
+   "40%": 26400,
+   "45%": 26478,
+   "50%": 26602,
+   "55%": 26725,
+   "60%": 26853
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 24060,
+  "trade_manwon": 24210,
+  "kb_manwon": 25250,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경61470[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경61470[1]",
+  "auction_id": "C12VUMOG",
+  "category": "아파트",
+  "danji_name": "동양라파크",
+  "area": 129.88,
+  "region": "경기 고양시 일산서구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 47200,
+  "bid_by_prob_manwon": {
+   "40%": 47200,
+   "45%": 47340,
+   "50%": 47561,
+   "55%": 47780,
+   "60%": 48010
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 38530,
+  "trade_manwon": 34000,
+  "kb_manwon": 43000,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경61726[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경61726[1]",
+  "auction_id": "C42VSBQB",
+  "category": "아파트",
+  "danji_name": "햇빛마을21단지",
+  "area": 134.64,
+  "region": "경기 고양시 덕양구",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 59300,
+  "bid_by_prob_manwon": {
+   "40%": 59300,
+   "45%": 59476,
+   "50%": 59754,
+   "55%": 60029,
+   "60%": 60317
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 1,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 56700,
+  "trade_manwon": 56700
  },
  "2026타경6218[1]|2026-12-03": {
   "source": "리치고",
@@ -22702,5 +25670,291 @@
   "trade_manwon": 57040,
   "kb_manwon": 55000,
   "kb_date": "2026-11-27"
+ },
+ "2026타경70887[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경70887[1]",
+  "auction_id": "C75PJIFN",
+  "category": "아파트",
+  "danji_name": "백의아느칸빌",
+  "area": 59.35,
+  "region": "경기 연천군",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 3675,
+  "bid_by_prob_manwon": {
+   "40%": 5068,
+   "45%": 5103,
+   "50%": 5138,
+   "55%": 5175,
+   "60%": 5214
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 10,
+  "expected_range": [
+   3,
+   11
+  ],
+  "sise_manwon": 7010,
+  "trade_manwon": 7340,
+  "actual_manwon": 4266,
+  "bidders": 3,
+  "second_manwon": null,
+  "diff_pct": -16.2,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 40%",
+   "manwon": 5100,
+   "pct_of_sise": 72.8,
+   "actual_pct_of_sise": 60.9,
+   "sise_basis": "M"
+  },
+  "rec_won": 50882468,
+  "model_diff_pct": -17.0,
+  "diff_basis": "추천",
+  "kb_manwon": null,
+  "kb_date": null
+ },
+ "2026타경70974[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경70974[1]",
+  "auction_id": "C22YABJN",
+  "category": "아파트",
+  "danji_name": "가람채",
+  "area": 58.66,
+  "region": "경기 연천군",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 5243,
+  "bid_by_prob_manwon": {
+   "40%": 6761,
+   "45%": 6807,
+   "50%": 6854,
+   "55%": 6903,
+   "60%": 6955
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 5,
+  "expected_range": [
+   3,
+   8
+  ],
+  "sise_manwon": 8900,
+  "trade_manwon": 8830,
+  "kb_manwon": 9500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 6879,
+  "bidders": 6,
+  "second_manwon": null,
+  "diff_pct": 0.3,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "5명 50%",
+   "manwon": 6900,
+   "pct_of_sise": 77.5,
+   "actual_pct_of_sise": 77.3,
+   "sise_basis": "M"
+  },
+  "rec_won": 68571334,
+  "model_diff_pct": 0.4,
+  "diff_basis": "추천"
+ },
+ "2026타경71391[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경71391[1]",
+  "auction_id": "C94PYSCT",
+  "category": "아파트",
+  "danji_name": "의정부역 코아루 퍼스트원",
+  "area": 42.36,
+  "region": "경기 의정부시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-07",
+  "low_manwon": 16380,
+  "bid_by_prob_manwon": {
+   "40%": 16504,
+   "45%": 16593,
+   "50%": 16677,
+   "55%": 16762,
+   "60%": 16853
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   2,
+   5
+  ],
+  "sise_manwon": 18820,
+  "trade_manwon": 18820
+ },
+ "2026타경71404[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경71404[1]",
+  "auction_id": "C30GXBLN",
+  "category": "아파트",
+  "danji_name": "금광포란재이너스",
+  "area": 84.62,
+  "region": "경기 의정부시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 21420,
+  "bid_by_prob_manwon": {
+   "40%": 24213,
+   "45%": 24380,
+   "50%": 24545,
+   "55%": 24716,
+   "60%": 24896
+  },
+  "status": "매각",
+  "checked": "2026-12-09",
+  "expected_bidders": 4,
+  "expected_range": [
+   2,
+   7
+  ],
+  "sise_manwon": 30060,
+  "trade_manwon": 29970,
+  "kb_manwon": 30500,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 27210,
+  "bidders": 2,
+  "second_manwon": null,
+  "diff_pct": 10.9,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "3명 60%",
+   "manwon": 24900,
+   "pct_of_sise": 82.8,
+   "actual_pct_of_sise": 90.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 245453062,
+  "model_diff_pct": 10.9,
+  "diff_basis": "추천"
+ },
+ "2026타경71584[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경71584[1]",
+  "auction_id": "C66BZVNO",
+  "category": "아파트",
+  "danji_name": "태봉마을주공3단지",
+  "area": 59.06,
+  "region": "경기 포천시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 17000,
+  "bid_by_prob_manwon": {
+   "40%": 17000,
+   "45%": 17050,
+   "50%": 17130,
+   "55%": 17209,
+   "60%": 17292
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 17300,
+  "trade_manwon": 17460,
+  "kb_manwon": 18500,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경71596[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경71596[1]",
+  "auction_id": "C47LDGDU",
+  "category": "아파트",
+  "danji_name": "민락엘레트19단지",
+  "area": 51.91,
+  "region": "경기 의정부시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-04",
+  "low_manwon": 28800,
+  "bid_by_prob_manwon": {
+   "40%": 28800,
+   "45%": 28861,
+   "50%": 29002,
+   "55%": 29148,
+   "60%": 29311
+  },
+  "status": "연기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   3
+  ],
+  "sise_manwon": 28060,
+  "trade_manwon": 28160,
+  "kb_manwon": 28000,
+  "kb_date": "2026-11-27"
+ },
+ "2026타경71765[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경71765[1]",
+  "auction_id": "C12KLCJQ",
+  "category": "아파트",
+  "danji_name": "양주옥정유림노르웨이숲",
+  "area": 84.99,
+  "region": "경기 양주시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 41800,
+  "bid_by_prob_manwon": {
+   "40%": 41800,
+   "45%": 41924,
+   "50%": 42120,
+   "55%": 42314,
+   "60%": 42517
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 38980,
+  "trade_manwon": 39010,
+  "kb_manwon": 39500,
+  "kb_date": "2026-12-04"
+ },
+ "2026타경71796[1]|2026-12-08": {
+  "source": "리치고",
+  "key": "2026타경71796[1]",
+  "auction_id": "C04HSNJE",
+  "category": "아파트",
+  "danji_name": "동안마을주공3단지",
+  "area": 83.45,
+  "region": "경기 양주시",
+  "bidding_date": "2026-12-08",
+  "pred_date": "2026-12-08",
+  "low_manwon": 24900,
+  "bid_by_prob_manwon": {
+   "40%": 24900,
+   "45%": 24974,
+   "50%": 25090,
+   "55%": 25206,
+   "60%": 25327
+  },
+  "status": "결과대기",
+  "checked": "2026-12-09",
+  "expected_bidders": 2,
+  "expected_range": [
+   1,
+   2
+  ],
+  "sise_manwon": 22170,
+  "trade_manwon": 22120,
+  "kb_manwon": 21500,
+  "kb_date": "2026-12-04"
  }
 }
