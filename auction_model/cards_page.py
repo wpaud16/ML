@@ -141,16 +141,20 @@ def sise_lines(v, appr, low):
     return []
 
 
-def exp_row(cat, n):
+def exp_row(cat, n, bb=None):
     if n is None: return None
     if cat == '오피스텔':
         return '1명' if n <= 1 else '2명' if n <= 2 else '3명' if n <= 4 else '5명' if n <= 7 else '8명 이상'
-    return '1명' if n <= 1 else '2명' if n <= 2 else '3명' if n <= 4 else '5명' if n <= 7 else '8명' if n <= 12 else '13명'
+    k = '1명' if n <= 1 else '2명' if n <= 2 else '3명' if n <= 4 else '5명' if n <= 7 else '8명' if n <= 12 else '13명' if n <= 19 else '25명'
+    rows = (bb or {}).get('bid_by_prob_eok') or {}
+    if k == '25명' and rows and k not in rows: k = '13명'   # 2026-12-08 이전 예측 파일은 '13명 이상' 한 줄
+    return k
 
 
 # 인원 표 행 = 대표 인원 키 → (구간 최소, 최대, 표시 라벨). 모델 학습 구간(auction_predictor.bid_group / officetel_model.ot_bid_group)과 같음 (2026-11-25)
+# 2026-12-08 사용자 요청: '13명 이상' → '13~19명'(대표 13) + '20명 이상'(대표 25 = 20명 이상 물건 인원 중앙값)
 _BINS_APT = [('1명', 1, 1, '1명'), ('2명', 2, 2, '2명'), ('3명', 3, 4, '3~4명'), ('5명', 5, 7, '5~7명'),
-             ('8명', 8, 12, '8~12명'), ('13명', 13, None, '13명 이상')]
+             ('8명', 8, 12, '8~12명'), ('13명', 13, 19, '13~19명'), ('25명', 20, None, '20명 이상')]
 _BINS_OT = [('1명', 1, 1, '1명'), ('2명', 2, 2, '2명'), ('3명', 3, 4, '3~4명'), ('5명', 5, 7, '5~7명'), ('8명 이상', 8, None, '8명 이상')]
 
 
@@ -161,8 +165,8 @@ def _bins(cat):
 def exp_prices(cat, bb, p50_manwon, n=None):
     """A안(2026-11-28) ▶ 예상 인원 줄 확률표(만원), 50% = 추천가(p50)가 되게 맞춘 값. 이전 기록(맞추기 전)은 줄 전체를 같은 비율로 옮김.
     성적표 구간(40~60%) 계산용 (2026-11-29 사용자 요청: 종합 행이 사라져 성적표도 ▶ 줄 기준으로)."""
-    lab = exp_row(cat, n if n is not None else (bb or {}).get('expected_bidders'))
-    row = ((bb or {}).get('bid_by_prob_eok') or {}).get(lab) if lab else None
+    lab = exp_row(cat, n if n is not None else (bb or {}).get('expected_bidders'), bb)
+    row =((bb or {}).get('bid_by_prob_eok') or {}).get(lab) if lab else None
     if not row or not row.get('50%') or not p50_manwon: return None
     s = p50_manwon / (row['50%'] * 1e4)
     return {q: v * 1e4 * s for q, v in row.items() if v}
@@ -355,7 +359,7 @@ def bidder_table(v, seoul):
         if n is not None:
             head += f' <span class="n">· 예상 약 {n}명' + (f' (보통 {r[0]}~{r[1]}명)' if len(r) == 2 else '') + '</span>'
         cat = v.get('category')
-        rows = list(bb['bid_by_prob_eok'].items()); ex = exp_row(cat, n); nr = near_row(cat, n, r)
+        rows = list(bb['bid_by_prob_eok'].items()); ex = exp_row(cat, n, bb); nr = near_row(cat, n, r)
         anch = bool(bb.get('anchored'))   # 2026-11-28 A안: ▶ 예상 인원 줄 = 추천가 → 종합 행은 같은 값이라 뺌
         if v.get('bid_by_prob_eok') and not anch:   # 인원 가정 없는 종합 예측 = 성적표 '예상(50%)' 기준 (2026-11-08 사용자 요청)
             rows = [('종합', v['bid_by_prob_eok'])] + rows
@@ -838,7 +842,7 @@ def scorecard(rows, cat, tracked=None):
         sold_ = r.get('status') == '매각' and r.get('actual_manwon')
         b = r.get('bidders'); x = r.get('expected_bidders')
         bb = bb_of(r)
-        lab = exp_row(r['category'], x if x is not None else bb.get('expected_bidders'))
+        lab = exp_row(r['category'], x if x is not None else bb.get('expected_bidders'), bb)
         d1 = (r.get('diff_pct') or 0) if sold_ else None
         # 2026-11-29 A안: ▶ 예상 인원 줄 50% = 추천가 → 물건마다 한 줄 (기준 칸 = 예상 인원 구간)
         tg = E(row_label(r['category'], lab, bb)) if lab else '추천가'

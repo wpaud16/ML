@@ -82,7 +82,7 @@ def summary_row(v, today, new=False, court=None):
     🎯 예상 낙찰가 50%: 29.38억 (시세 대비 93.5%) · 👥 2명 입찰 예상"""
     gw = cp.gap_warn(v)
     bb = v.get('by_bidders') or {}
-    n = bb.get('expected_bidders'); ex = cp.exp_row(v['category'], n)
+    n = bb.get('expected_bidders'); ex = cp.exp_row(v['category'], n, bb)
     p50 = ((bb.get('bid_by_prob_eok') or {}).get(ex) or v['bid_by_prob_eok'])['50%']
     st = v.get('station') or {}
     f = v.get('fail') or {}

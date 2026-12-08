@@ -271,7 +271,7 @@ def closest_cell(it, actual_manwon):
     인원별 표가 없으면 전체 확률표. 시세 = 그 예측에 쓴 모델 시세."""
     import cards_page as _cp
     bb = it.get('by_bidders') or {}
-    row = _cp.exp_row(it.get('category') or '아파트', bb.get('expected_bidders'))
+    row = _cp.exp_row(it.get('category') or '아파트', bb.get('expected_bidders'), bb)
     tbl = (bb.get('bid_by_prob_eok') or {}).get(row) if row else None
     if tbl:
         cells = [(f'{row} {pk}', v * 1e4) for pk, v in tbl.items() if v]
