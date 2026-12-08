@@ -1,0 +1,153 @@
+{
+ "date": "12월 9일 (수)",
+ "tmin": "5",
+ "tmax": "7",
+ "sky": "🌦 이슬비",
+ "sub": "일교차 2°",
+ "rain_title": "☔ 오늘 비 — 약한 비",
+ "rain": [
+  [
+   "시작",
+   "오전 10시"
+  ],
+  [
+   "그침",
+   "오후 14시쯤"
+  ],
+  [
+   "예상 강수량",
+   "약 0.8mm (강동구)"
+  ],
+  [
+   "예상 수준",
+   "약한 비 → 우산 챙기기"
+  ]
+ ],
+ "level": "약한 비",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 6,
+   "icon": "☁️",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 6,
+   "icon": "☁️",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 5,
+   "icon": "🌦",
+   "rain": true
+  },
+  {
+   "h": 15,
+   "t": 6,
+   "icon": "☁️",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 6,
+   "icon": "☁️",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": 5,
+   "icon": "☁️",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 5°, 낮 7°.</b> 하루 종일 기온 차가 크지 않아요. 오전부터 비 — <b>우산</b> 챙기세요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "피코트 + 크림 터틀넥",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "터틀넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "피코트 · 네이비",
+     "color": "#2B3247",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "더비 슈즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "피코트는 단추 잠그면 더 단정해요. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "navy peacoat cream turtleneck charcoal trousers men winter outfit korean style"
+  },
+  {
+   "title": "봄버 재킷 + 크림 니트",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "봄버 재킷 · 올리브",
+     "color": "#5E6146",
+     "role": "outer"
+    },
+    {
+     "name": "와이드 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "봄버는 허리선 기장, 니트 밑단이 살짝 보이게. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "olive bomber jacket cream crewneck sweater charcoal trousers men winter outfit minimal"
+  },
+  {
+   "title": "울 코트 + 터틀넥",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "터틀넥 니트 · 블랙",
+     "color": "#242424",
+     "role": "top"
+    },
+    {
+     "name": "싱글 울 코트 · 카멜",
+     "color": "#A88456",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "더비 슈즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "코트는 무릎 위 기장, 단추 열고 걸치기. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "camel wool overcoat black turtleneck charcoal trousers men winter outfit korean style"
+  }
+ ]
+}
