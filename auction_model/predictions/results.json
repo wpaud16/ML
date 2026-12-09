@@ -18928,7 +18928,23 @@
   "sise_manwon": 52910,
   "trade_manwon": 52130,
   "kb_manwon": 53500,
-  "kb_date": "2026-12-04"
+  "kb_date": "2026-12-04",
+  "actual_manwon": 48287,
+  "bidders": 13,
+  "second_manwon": 48110,
+  "diff_pct": 1.9,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 47800,
+   "pct_of_sise": 90.3,
+   "actual_pct_of_sise": 91.3,
+   "sise_basis": "M"
+  },
+  "rec_won": 473672513,
+  "model_diff_pct": 2.0,
+  "diff_basis": "추천"
  },
  "2026타경17[1]|2026-11-10": {
   "key": "2026타경17[1]",
@@ -20333,7 +20349,23 @@
   "sise_manwon": 32060,
   "trade_manwon": 31960,
   "kb_manwon": 33750,
-  "kb_date": "2026-12-04"
+  "kb_date": "2026-12-04",
+  "actual_manwon": 28499,
+  "bidders": 9,
+  "second_manwon": 27389,
+  "diff_pct": 3.1,
+  "band": "60% 초과",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 60%",
+   "manwon": 27900,
+   "pct_of_sise": 87.0,
+   "actual_pct_of_sise": 88.9,
+   "sise_basis": "M"
+  },
+  "rec_won": 276326859,
+  "model_diff_pct": 3.1,
+  "diff_basis": "추천"
  },
  "2026타경20966[1]|2026-12-09": {
   "source": "법원",
@@ -20555,7 +20587,23 @@
   "sise_manwon": 45500,
   "trade_manwon": 43290,
   "kb_manwon": 47500,
-  "kb_date": "2026-12-04"
+  "kb_date": "2026-12-04",
+  "actual_manwon": 43188,
+  "bidders": 1,
+  "second_manwon": null,
+  "diff_pct": -3.4,
+  "band": "40% 미만",
+  "band_basis": "▶",
+  "closest": {
+   "label": "2명 40%",
+   "manwon": 44300,
+   "pct_of_sise": 97.4,
+   "actual_pct_of_sise": 94.9,
+   "sise_basis": "M"
+  },
+  "rec_won": 447197085,
+  "model_diff_pct": -3.4,
+  "diff_basis": "추천"
  },
  "2026타경23[1]|2026-12-09": {
   "source": "법원",
