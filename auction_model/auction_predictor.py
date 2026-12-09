@@ -691,11 +691,17 @@ def predict_dict(danji, auction_id, df=None, cfg=None, prebuilt=None):
     c = c_raw + (np.log(1 + SMALL_ADJ) if small else 0.0)
     # 정확도 개선 앙상블 (2026-11-15, acc_model.py): 위 운영 예측 + 추가 피처 모델 8개 평균, 최저가 +1% 바닥, '3% 안 확률'·정밀 표시.
     # 확률표는 새 중심의 최근 12개월 오차 분포(정밀 물건은 정밀 그룹 분포) — 백테스트에서 보정 없이 맞아서 a=1, b=0
-    acc, acc_err = None, None
+    acc, acc_err, rinfo = None, None, None
     if USE_ACC:
+        try:   # 기일 이력: 오래된 유찰·매각 취소 → 유찰 상한 끔 (2026-12-09, 센트라스). 상세 페이지는 batch_predict 캐시 재사용
+            import acc_model, batch_predict as _bp
+            if auction_id and int(row.fails.iloc[0] or 0) >= 1:
+                rinfo = acc_model.round_info((_bp.auction_detail(auction_id) or {}).get('historyList'), T.date())
+        except Exception:
+            rinfo = None
         try:
             import acc_model
-            acc = acc_model.predict(df, row, c)
+            acc = acc_model.predict(df, row, c, cap_off=bool(rinfo and rinfo['stale']))
         except Exception as e:
             acc_err = f'{type(e).__name__}: {str(e)[:120]}'
     if acc:
@@ -723,6 +729,11 @@ def predict_dict(danji, auction_id, df=None, cfg=None, prebuilt=None):
     if info['appr_vs_sise'] < 0.6:
         warn.append('감정가가 시세의 60% 미만 — 지분경매 의심, 예측 부적합')
     notes = []
+    if rinfo and rinfo['stale']:
+        why = (f"직전 유찰({rinfo['last_fail']})이 {rinfo['gap_days'] // 30}개월 전" if rinfo['gap_days'] > acc_model.STALE_D else '')
+        if rinfo['sold_after']:
+            why += (' · ' if why else '') + f"그 뒤 {', '.join(rinfo['sold_after'])} 매각" + (' → ' + ', '.join(x.split(' ', 1)[1] for x in rinfo['cancel']) if rinfo['cancel'] else '')
+        notes.append(f'⏳ 오래된 유찰·매각 취소 이력 — {why}. 최저가가 지금 시세보다 낮게 굳어 있어 유찰 상한을 끄고 예측')
     if small:
         notes.append(f'소규모 단지({int(hh)}세대) — 모델 가격 {SMALL_ADJ * 100:.0f}% 보정 적용. '
                      f'시세가 높게 잡히기 쉬우니 최근 실거래가·과거 낙찰가로 한 번 더 확인')
@@ -743,7 +754,7 @@ def predict_dict(danji, auction_id, df=None, cfg=None, prebuilt=None):
                prob_by_bid_5m=table,
                p50_ensemble_manwon=prices['50%'], p50_ensemble_eok=round(prices['50%'] / 1e4, 2),
                model_error_note=f"평균 오차 약 {cfg['mape_recent']}% (최근 12개월 롤링), 확률 보정 오차 약 ±5%p",
-               warnings=warn, notes=notes)
+               warnings=warn, notes=notes, round_info=rinfo)
     if acc:
         ac = acc_model._RUN.get('cfg') or {}
         out.update(model='앙상블(운영+랜덤포레스트·LightGBM 8개)', within3_pct=int(round(acc['within3'] * 100)), precise=acc['precise'],

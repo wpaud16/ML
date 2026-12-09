@@ -689,6 +689,13 @@ def card(v, today, cid=None, res=None):
     sa = v.get('small_danji_adj') or {}
     if sa.get('applied'):
         L.append('<span class="g s">🏘 소규모 단지(300세대 미만) −3% 보정 적용</span>')
+    ri = v.get('round_info') or {}
+    if ri.get('stale'):   # 2026-12-09 사용자 요청 (센트라스): 오래된 유찰·매각 취소 이력 → 유찰 상한 끔
+        why = [f"직전 유찰 {E(ri.get('last_fail') or '')} ({(ri.get('gap_days') or 0) // 30}개월 전)"]
+        if ri.get('sold_after'): why.append('그 뒤 ' + E(', '.join(ri['sold_after'])) + ' 매각')
+        if ri.get('cancel'): why.append(E(', '.join(x.split(' ', 1)[-1] for x in ri['cancel'])))
+        L.append('<span class="warn">⏳ 오래된 유찰·매각취소 이력 — ' + ' · '.join(why)
+                 + ' · 최저가가 지금 시세보다 낮게 굳어 있어 유찰 상한 없이 예측, 경쟁 많을 수 있음</span>')
     if (v.get('risk') or {}).get('resale'):
         L.append('<span class="s">🔁 재매각 물건 — 이전 낙찰자 잔금 미납 · 보증금(보통 20%)·사유 확인 · 모델은 일반 물건 기준이라 참고용</span>')
     body = ''.join(x if x.startswith('<div') else f'<div>{x}</div>' for x in L)
@@ -1115,7 +1122,8 @@ function sumOf(x,unit){var c=x.e,t=c.querySelector('.t'),tx=c.textContent,nm=nmO
  var sz=t&&(t.textContent.match(/전용 ([0-9.]+)㎡/)||t.textContent.match(/([0-9.]+)㎡/));
  if(!sz&&!isNaN(x.ar))sz=['전용 '+x.ar+'㎡',x.ar];
  if(x.nt)tags.push('🔍실거래 없음');if(x.um)tags.push(!c.getAttribute('data-p50')?'🔍예측 없음':tx.indexOf('⚠ 대략 예측')>=0?'🔍대략 예측':'🔍국토부 예측');if(tx.indexOf('✅ 정밀(낙찰 시)')>=0)tags.push('✅정밀(낙찰 시)');else if(tx.indexOf('✅ 정밀')>=0)tags.push('✅정밀');if(t&&t.textContent.indexOf('🛡 안전')>=0)tags.push('🛡안전');
- if(tx.indexOf('명세서 미공개')>=0&&tx.indexOf('📊 결과')<0)tags.push('📄명세서 미공개');   /* 2026-12-07 사용자: 명세서 공개 전이면 입찰 피함 */
+ if(tx.indexOf('명세서 미공개')>=0&&tx.indexOf('📊 결과')<0)tags.push('📄명세서 미공개');
+ if(tx.indexOf('오래된 유찰·매각취소')>=0)tags.push('⏳매각취소·오래된 유찰');   /* 2026-12-09 사용자 요청 (센트라스) */   /* 2026-12-07 사용자: 명세서 공개 전이면 입찰 피함 */
  var cs=c.getAttribute('data-case')||'',p5=c.getAttribute('data-p50');
  var sub=[unit?'':x.g].concat(sz?[(/전용/.test(sz[0])?'전용 ':'')+(+sz[1]).toFixed(1).replace(/\\.0$/,'')+'㎡']:[]).concat(st&&!unit?['🚇 '+st]:[]).concat(tags).filter(Boolean).join(' · ');
  var lo=tx.match(/최저가? ([0-9.]+억)/),pc=tx.match(/최저가 [0-9.]+억 [(]시세 대비 ([0-9]+)%/),pa=tx.match(/최저 [0-9.]+억 [(]([0-9]+)%[)]/);

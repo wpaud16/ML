@@ -157,6 +157,28 @@ def _prev_cap(d):
     return pd.Series(np.where(f >= 1, np.log(prev * PREV_CAP / d.mkt), np.inf), index=d.index)
 
 
+# 오래된 유찰·매각 취소 이력 (2026-12-09 사용자 요청, 계기: 센트라스 2024-12 감정가 유찰 → 2025-02 매각 → 허가 취소 → 2026-12 재매각,
+# 2년 전 유찰 기준 상한 16.95억에 막혀 추천 16.76억 / 실제 19.41억, 모델 9개 평균은 19.64억).
+# 직전 유찰이 90일 넘게 지났거나 그 뒤에 매각(불허가·취소·잔금 미납)이 끼었으면 '아무도 안 샀다'는 근거가 낡음 → 유찰 상한 끔.
+# 백테스트(dev/cap_stale.py, 2024-07~ 1,065건): 전체 4.149→4.149%, 최근12 4.720→4.711%, 90일↑ 42건 치우침 +1.3→+0.8% (나빠지는 구간 없음).
+STALE_D = 90
+
+
+def round_info(hist, T):
+    """리치고 historyList + 이번 기일 T → 직전 유찰 날짜·간격·그 뒤 매각/취소 이력, stale(상한 끔) 여부."""
+    T = str(T)[:10]
+    hs = sorted([h for h in hist or [] if (h.get('appointedDayAt') or '') and h['appointedDayAt'][:10] < T], key=lambda h: h['appointedDayAt'])
+    sale = [h for h in hs if h.get('appointedDayType') == '매각기일' and h.get('results') in ('유찰', '매각')]
+    fl = [h['appointedDayAt'][:10] for h in sale if h['results'] == '유찰']
+    last = fl[-1] if fl else None
+    sold = [h['appointedDayAt'][:10] for h in sale if h['results'] == '매각' and (last is None or h['appointedDayAt'][:10] > last)]
+    cancel = [f"{h['appointedDayAt'][:10]} {h['results']}" for h in hs if h.get('appointedDayType') == '매각결정기일'
+              and any(w in (h.get('results') or '') for w in ('불허가', '취소'))]
+    gap = (pd.Timestamp(T) - pd.Timestamp(last)).days if last else None
+    return dict(last_fail=last, gap_days=gap, sold_after=sold, cancel=cancel,
+                stale=bool(last) and (gap > STALE_D or bool(sold)))
+
+
 # 잔차 보정 층 (2026-12-08 사용자 결정): 최종 추천가의 과거 잔차(실제-예측)를 Ridge 로 배워 0.5배 보정.
 # 백테스트(dev/final_corr.py, 2024-07~ 1,065건): 전체 4.210→4.149%, 최근12 4.796→4.720%, ±3% 46.8→48.2%, 4구간 모두 개선.
 # 배운 경향: ㎡당 시세 싼 곳·전세가율 높은 곳 과대예측, 최근 시세 오른 곳 과소예측.
@@ -190,8 +212,9 @@ def _rc_apply(fit, X):
     return fit['shrink'] * (Z.values @ np.array(fit['coef']) + fit['b'])
 
 
-def predict(df, row, c_op):
+def predict(df, row, c_op, cap_off=False):
     """df: 학습 데이터(load_train), row: target_row 결과(1행, danji·s_* 포함), c_op: 운영 최종 중심(log 낙찰가/시세).
+    cap_off: 오래된 유찰·매각 취소 이력(round_info stale) → 유찰 상한 끔 (2026-12-09).
     반환 dict(c_new, members, within3, precise, pool, note)."""
     cfg = _RUN.get('cfg')
     if cfg is None:
@@ -211,15 +234,16 @@ def predict(df, row, c_op):
     c_new = max(float(np.mean(list(Pm.iloc[0].values) + [c_op])), fl)
     if bool(_gap(row).iloc[0]): c_new = max(c_new, float(c_op))   # 상승형 보정 (2026-12-07)
     if pd.isna(te.s_tr3.iloc[0]): c_new += NO_TR3                 # 3개월 실거래 없음 (2026-12-07)
-    c_new = max(min(c_new, float(_prev_cap(te).iloc[0])), fl)     # 유찰 상한 (2026-12-07)
+    cap = np.inf if cap_off else float(_prev_cap(te).iloc[0])
+    c_new = max(min(c_new, cap), fl)                               # 유찰 상한 (2026-12-07, 오래된 유찰은 끔 2026-12-09)
     rc = cfg.get('resid_corr'); rc_adj = 0.0
     if rc:                                                         # 잔차 보정 층 (2026-12-08)
         rc_adj = float(_rc_apply(rc, _rc_frame(te, Pm, [c_new], [c_op]))[0])
-        c_new = max(min(c_new + rc_adj, float(_prev_cap(te).iloc[0])), fl)
+        c_new = max(min(c_new + rc_adj, cap), fl)
     Pm2 = Pm.assign(op=c_op)
     p3 = float(_RUN['w3'].predict_proba(w3_frame(te, Pm2, c_new))[0, 1])
     precise = p3 >= cfg['within3_th']
-    return dict(c_new=c_new, floor_applied=bool(c_new == fl), rc_adj=round(rc_adj, 4), members={k: round(float(v), 4) for k, v in Pm2.iloc[0].items()},
+    return dict(c_new=c_new, floor_applied=bool(c_new == fl), rc_adj=round(rc_adj, 4), cap_off=bool(cap_off), members={k: round(float(v), 4) for k, v in Pm2.iloc[0].items()},
                 within3=round(p3, 3), precise=bool(precise), pool=cfg['pool_precise'] if precise else cfg['pool_all'],
                 within3_th=cfg['within3_th'])
 
