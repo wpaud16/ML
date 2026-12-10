@@ -542,6 +542,9 @@ def officetel_items(items, skipped, failed, cache, now, workers=8, C=None):
             pg = auction_detail(it['id']) or {}
             if sold_already(pg):
                 return 'skip', dict(base, danji_id=dj, reason='매각완료')
+            if how_c != 'court':
+                try: fill_round(base, pg, today, over=False)   # 오피스텔 모델은 OVER 안 씀 → 표시 값만
+                except Exception: pass
             sd_ = sold_recent(key, base['bidding_date'])
             if sd_:
                 return 'skip', dict(base, danji_id=dj, reason=f'매각완료 ({sd_[5:]} 매각, 리치고 미반영)')
@@ -562,7 +565,7 @@ def officetel_items(items, skipped, failed, cache, now, workers=8, C=None):
                 sts2 = []
             return 'ok', no_fake_date(dict(base, danji_id=dj, danji_name=p.get('name'), court=pg.get('caseSite'),
                               station=dict(name=st_name, distance_m=st_m, walk_min=int(-(-st_m * 1.3 // 80))), stations=sts2,
-                              **{k: v for k, v in p.items() if k not in ('address', 'area', 'category')}, risk=rk), base)
+                              **{k: v for k, v in p.items() if k not in ('address', 'area', 'category') + (('fails', 'low_eok', 'appr_eok') if base.get('date_basis') else ())}, risk=rk), base)
         except SystemExit as e:
             return 'fail', dict(base, reason=f'예측 실패: {e}')
         except Exception as e:
@@ -601,6 +604,41 @@ def recent_sgg_adj(cfg, today):
         g = next((x for x in keys if reg.startswith(x)), ' '.join(reg.split()[:2]))
         acc.setdefault(g, []).append(np.log(r['actual_manwon'] / p))
     return {g: float(np.clip(np.mean(v) * len(v) / (len(v) + RECENT_K), -RECENT_CAP, RECENT_CAP)) for g, v in acc.items()}
+
+
+def detail_round(pg, today_s):
+    """2026-12-10 사용자 지적('기일 나와 있는데 왜 미정?'): 리치고 지역 목록은 유찰 직후 기일을 비우고 이전 회차 최저가를 남겨 둠
+    (미정 130건 중 81건은 물건 상세에 다음 기일·새 최저가가 이미 있었음) → 물건 상세(biddingDate·historyList) 값.
+    반환 dict(date, low, appr, fails, past) 또는 None.  past=True: 지난 기일 결과가 아직 안 올라옴(결과 확인 중).
+    직전 회차 기록도 함께(prev = 'MM/DD 유찰')."""
+    hs = sorted([h for h in pg.get('historyList') or [] if h.get('appointedDayType') == '매각기일' and h.get('appointedDayAt')],
+                key=lambda h: h['appointedDayAt'])
+    done = [h for h in hs if h.get('results')]
+    prev = f"{done[-1]['appointedDayAt'][5:10].replace('-', '/')} {done[-1]['results']}" if done else None
+    bd = (pg.get('biddingDate') or '')[:10]
+    fut = [h for h in hs if h['appointedDayAt'][:10] >= today_s and not h.get('results')]
+    if not bd and fut: bd = fut[0]['appointedDayAt'][:10]
+    out = dict(prev=prev, low=pg.get('lowestSellingPrice'), appr=pg.get('appraisedPrice'), fails=pg.get('numberOfFailures'))
+    if bd and bd >= today_s: return dict(out, date=bd, past=False)
+    lo = str((datetime.strptime(today_s, '%Y-%m-%d') - timedelta(days=30)).date())
+    pend = [h for h in hs if lo <= h['appointedDayAt'][:10] < today_s and not h.get('results')]
+    if pend: return dict(out, date=pend[-1]['appointedDayAt'][:10], past=True)
+    return dict(out, date=None, past=False)
+
+
+def fill_round(base, pg, today_s, over=True):
+    """목록 기일이 비었을 때 상세 값으로 기일·최저가·유찰 채움 (아파트는 예측 입력도 ap.OVER 로). 채웠으면 True."""
+    if (base.get('bidding_date') or '') and not base['bidding_date'].startswith('9999'): return False
+    r = detail_round(pg, today_s)
+    if not r: return False
+    if r['prev']: base['prev_round'] = r['prev']
+    if not r['date']: return False
+    base['bidding_date'] = r['date']; base['date_basis'] = '리치고 상세' + (' · 결과 확인 중' if r['past'] else '')
+    if r['low']: base['low_manwon'] = int(r['low'] / 1e4)
+    if r['appr']: base['appr_manwon'] = int(r['appr'] / 1e4)
+    if r['fails'] is not None: base['fails'] = r['fails']
+    if over: ap.OVER[base['auction_id']] = dict(appr=r['appr'], low=r['low'], fails=r['fails'], date=r['date'])
+    return True
 
 
 def no_fake_date(rec, base):
@@ -674,6 +712,9 @@ def main():
                 pg = {}
             if sold_already(pg):
                 skipped.append(dict(base, reason='매각완료')); continue
+            if how_c != 'court':
+                try: fill_round(base, pg, str(now.date()))
+                except Exception: pass
             sd_ = sold_recent(key, base['bidding_date'])
             if sd_:
                 skipped.append(dict(base, reason=f'매각완료 ({sd_[5:]} 매각, 리치고 미반영)')); continue

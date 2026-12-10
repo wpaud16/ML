@@ -641,7 +641,10 @@ def card(v, today, cid=None, res=None):
     bd = v.get('bidding_date') or ''
     hl, hn = hall_compact(key, bd, v)
     L[-1] = L[-1][:-len('</div>')] + basis_tag(v) + '</div>'
-    L.append(kv('📅', (f'<b>{md(bd)}{(" " + E(hl[0])) if hl and hl[0] else ""}</b> · <span class="dday" data-d="{bd}"></span>' if bd else '매각기일 미정')
+    # 2026-12-10: 목록에 기일이 비면 리치고 상세 값(date_basis) · 정말 없으면 다음 기일 아직 안 잡힘 + 직전 회차
+    und = '다음 매각기일 아직 안 잡힘' + (f' (직전 {E(v["prev_round"])})' if v.get('prev_round') else '')
+    pend = ' · <b class="warn">결과 확인 중</b>' if '결과 확인 중' in (v.get('date_basis') or '') else ''
+    L.append(kv('📅', (f'<b>{md(bd)}{(" " + E(hl[0])) if hl and hl[0] else ""}</b> · <span class="dday" data-d="{bd}"></span>{pend}' if bd else und)
                 + (' · ' + ' · '.join(E(x) for x in hl[1:] if x) if hl and any(hl[1:]) else '')))
     L += hn
     cl = court_line(key, bd)
@@ -1197,7 +1200,7 @@ function rows(o,xs,day){var es=[],gm={};
 /* 2026-12-03: 매각기일 미정 물건 (달력에 칸이 없어 따로) */
 var UND=[],SHOWUND=false;
 function undated(box){if(!UND.length)return;var b=D.createElement('button');b.type='button';b.className='cal-past';
- b.textContent=(SHOWUND?'▾ ':'▸ ')+'📌 매각기일 미정 '+UND.length+'건';b.onclick=function(){SHOWUND=!SHOWUND;cal();setH();};box.appendChild(b);
+ b.textContent=(SHOWUND?'▾ ':'▸ ')+'📌 다음 매각기일 아직 안 잡힘 '+UND.length+'건';b.onclick=function(){SHOWUND=!SHOWUND;cal();setH();};box.appendChild(b);
  if(SHOWUND){var o=D.createElement('div');o.className='cal-open';rows(o,UND,'und');box.appendChild(o);}}
 function pass(x){var o=F.c[x.c];return !!o&&o.on&&(!o.gus.length||o.gus.indexOf(x.g)>=0)&&inR(x.lw,o.lo,o.hi)&&inR(x.ar,o.amin,o.amax);}
 function condTxt(o){var gs=o.gus.length?(o.gus.length>2?o.gus.slice(0,2).join('·')+' 외 '+(o.gus.length-2):o.gus.join('·')):'';
