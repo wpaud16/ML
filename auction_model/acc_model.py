@@ -104,17 +104,35 @@ def _model(kind, p):
                                      colsample_bytree=0.8, reg_lambda=2.0, verbose=-1, random_state=0), **p})
 
 
+# 시세·실거래 그룹 가중치 2배 (2026-12-10, dev/factor_wt2.py: 열 복제 → 트리가 시세 열을 더 자주 고름.
+#  8개 모델 백테스트 4.149→4.131%, 최근12 4.720→4.699%, 4분기 모두 개선. 감정가 그룹 ×2~4는 전부 악화)
+MKT_G = ['x_l_mkt', 'l_richgo', 'l_tr12f', 'l_last', 'last_age', 'l_tr3', 'n12', 'neff', 'disp', 'l_mktm2']
+MKT_W = 2
+
+
+def _wcols(cols):
+    out = []
+    for c in cols: out += [c] * (MKT_W if c in MKT_G else 1)
+    return out
+
+
+def _X(d, cols, med=None):
+    X = d[cols].astype(float); X.columns = range(len(cols))   # 복제 열 이름 겹침 방지 (LightGBM)
+    if med is None: med = X.median()
+    return X.fillna(med), med
+
+
 def fit_members(tr, T):
     fits = {}
     for nm, (kind, cols, decay, p) in MEMBERS.items():
-        X = tr[cols].astype(float); med = X.median()
+        cs = _wcols(cols); X, med = _X(tr, cs)
         wt = np.exp(-((pd.Timestamp(T) - tr.date).dt.days.values) / decay)
-        fits[nm] = (cols, med, _model(kind, p).fit(X.fillna(med), tr.y.values, sample_weight=wt))
+        fits[nm] = (cs, med, _model(kind, p).fit(X, tr.y.values, sample_weight=wt))
     return fits
 
 
 def predict_members(fits, te):
-    return pd.DataFrame({nm: m.predict(te[cols].astype(float).fillna(med)) for nm, (cols, med, m) in fits.items()}, index=te.index)
+    return pd.DataFrame({nm: m.predict(_X(te, cs, med)[0]) for nm, (cs, med, m) in fits.items()}, index=te.index)
 
 
 def w3_frame(te, Pm, c_new):
