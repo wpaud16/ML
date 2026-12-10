@@ -1,0 +1,136 @@
+{
+ "date": "12월 11일 (금)",
+ "tmin": "1",
+ "tmax": "7",
+ "sky": "⛅ 구름 많음",
+ "sub": "일교차 6°",
+ "rain_title": "☀️ 오늘 비·눈 소식 없음",
+ "rain": [
+  [
+   "오늘",
+   "비·눈 소식 없음"
+  ]
+ ],
+ "level": "없음",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 2,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 3,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 6,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 7,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 5,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": 3,
+   "icon": "🌤",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 1°, 낮 7°.</b> 하루 종일 기온 차가 크지 않아요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "보아 플리스 재킷 + 맨투맨",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "맨투맨 · 네이비",
+     "color": "#2B3247",
+     "role": "top"
+    },
+    {
+     "name": "보아 플리스 재킷 · 크림",
+     "color": "#E8E1D0",
+     "role": "outer"
+    },
+    {
+     "name": "스트레이트 데님 · 인디고",
+     "color": "#34425E",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "보아 재킷은 지퍼 반쯤 열기.",
+   "pin": "cream sherpa fleece jacket navy sweatshirt indigo jeans men winter outfit casual"
+  },
+  {
+   "title": "플리스 + 블랙 데님",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "하프집 플리스 · 오프화이트",
+     "color": "#F1EFE8",
+     "role": "top"
+    },
+    {
+     "name": "스트레이트 데님 · 블랙",
+     "color": "#2F3134",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 그레이",
+     "color": "#9C9B97",
+     "role": "shoes"
+    }
+   ],
+   "tip": "플리스 지퍼는 반쯤 내려서.",
+   "pin": "off white half zip fleece black jeans men winter outfit street style"
+  },
+  {
+   "title": "숏 패딩 + 그레이 니트",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 그레이",
+     "color": "#A9A9A6",
+     "role": "top"
+    },
+    {
+     "name": "숏 패딩 · 블랙",
+     "color": "#242424",
+     "role": "outer"
+    },
+    {
+     "name": "와이드 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 화이트",
+     "color": "#ECEBE6",
+     "role": "shoes"
+    }
+   ],
+   "tip": "숏 패딩은 엉덩이 위 기장, 바지는 넉넉하게.",
+   "pin": "black short puffer jacket grey crewneck sweater charcoal trousers men winter outfit korean style"
+  }
+ ]
+}
