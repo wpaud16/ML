@@ -64,7 +64,7 @@
   "announce": "2026-12-10",
   "where": "https://mcfamily.or.kr/posts/notice",
   "status": "pending",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "result_url": null,
   "note": null,
   "reported": false
@@ -134,7 +134,7 @@
   "announce": "2026-12-04",
   "where": "문자(추첨 12/1~12/4)",
   "status": "pending",
-  "checked": "2026-12-09",
+  "checked": "2026-12-11",
   "result_url": null,
   "note": null,
   "reported": false
@@ -386,7 +386,7 @@
   "announce": "2026-12-04",
   "where": "유튜브 고정댓글",
   "status": "pending",
-  "checked": "2026-12-09",
+  "checked": "2026-12-11",
   "result_url": null,
   "note": null,
   "reported": false
