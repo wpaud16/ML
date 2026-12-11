@@ -56,7 +56,8 @@
    "title": "미래의 나의 일상을 부탁해 (헤이 자이)",
    "url": "https://beyondapartment.kr/events/xi-292",
    "winners": 104
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://blog.naver.com/PostView.naver": {
   "deadline": "2026-12-15",
@@ -75,7 +76,8 @@
    "title": "디지털존 댓글 한 줄 치킨 이벤트",
    "url": "https://blog.naver.com/PostView.naver?blogId=digital_zone&logNo=224474016040",
    "winners": 13
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://blog.naver.com/eunpyeonggu/224478794877": {
   "deadline": "2026-11-22",
@@ -174,6 +176,26 @@
    "title": "2026년 소방청 공식 SNS 채널 만족도 조사",
    "url": "https://blog.naver.com/safeppy/224502361358",
    "winners": 590
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://bukgu.gwangju.kr/menu.es": {
+  "deadline": null,
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "북구청 홈페이지 참여마당 > 정책퀴즈에서 정답 응모 (매주 월요일 새 문제)",
+   "kind": "공공기관",
+   "org": "광주광역시 북구청",
+   "prize": "모바일 상품권 5,000원 30명 (회차별)",
+   "start": "2026-01-19",
+   "title": "광주 북구 정책퀴즈 (매주)",
+   "url": "https://bukgu.gwangju.kr/menu.es?mid=a10202140500",
+   "winners": 30
   }
  },
  "https://campaign.daum-kg.net/2026sse": {
@@ -233,6 +255,25 @@
    "winners": 35
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://culture.mpva.go.kr/actv/cult/198": {
+  "deadline": "2026-12-22",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-23",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-22",
+   "entry": "form",
+   "how": "참여 링크(naver.me 폼)에서 퀴즈 정답 제출",
+   "kind": "공공기관",
+   "org": "국가보훈부",
+   "prize": "선물 100명 (품목 미기재)",
+   "start": "2026-12-07",
+   "title": "12월 보훈문화 종합 포털 퀴즈 이벤트",
+   "url": "https://culture.mpva.go.kr/actv/cult/198",
+   "winners": 100
+  }
  },
  "https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do": {
   "deadline": "2026-11-30",
@@ -413,6 +454,26 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://economist.co.kr/article/view/ecn202612040038": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "NH올원뱅크 앱 이용",
+   "deadline": "2026-12-13",
+   "entry": "app",
+   "how": "NH올원뱅크 앱에서 추첨 응모 (지인 공유 시 기회 추가)",
+   "kind": "금융",
+   "org": "NH농협은행",
+   "prize": "2027년 달력 20,000명",
+   "start": null,
+   "title": "2027년 달력 증정 이벤트",
+   "url": "https://economist.co.kr/article/view/ecn202612040038",
+   "winners": 20000
+  },
+  "soon_sent": "2026-12-12"
+ },
  "https://edu.sbiz.or.kr/edu/board/noticeView.do": {
   "deadline": "2026-12-06",
   "first": "2026-11-27",
@@ -529,7 +590,8 @@
    "title": "SBS 앱 설치 이벤트 (SBS play)",
    "url": "https://event.sbs.co.kr/app/m/musical_event.html",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://event.yes24.com/template": {
   "deadline": "2026-12-31",
@@ -567,7 +629,8 @@
    "title": "2026 국가인권위원회 SNS 만족도 조사 이벤트",
    "url": "https://facebook.com/nhrckr/posts/pfbid02p8KPMwMkhfvxcTsYnaMfP628G1ZR8fNTmuEsx98TAQab5x4jgGRRKsi1JphKqDvkl",
    "winners": 20
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://form.naver.com/response/5RJbFtDBf7Z": {
   "deadline": null,
@@ -663,7 +726,8 @@
    "title": "전통시장 AI 영상 공유 이벤트",
    "url": "https://form.naver.com/response/UccJOCvqsd",
    "winners": 25
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://forms.gle/2ShbkgbMqfi1okhCA": {
   "deadline": "2026-11-27",
@@ -982,6 +1046,26 @@
   },
   "soon_sent": "2026-12-06"
  },
+ "https://history.seoul.go.kr/bbsctt/view.do": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-14",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-13",
+   "entry": "form",
+   "how": "서울사료총서 중 가장 흥미로운 책을 신청서(링크·QR)로 제출",
+   "kind": "공공기관",
+   "org": "서울역사편찬원",
+   "prize": "고양이 사쉐 방향제 50명",
+   "start": "2026-12-09",
+   "title": "서울사료총서, 최애 도서 찾기!",
+   "url": "https://history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612090001&key=2210200045",
+   "winners": 50
+  },
+  "soon_sent": "2026-12-12"
+ },
  "https://isurvey.panel.co.kr/": {
   "deadline": "2026-12-09",
   "first": "2026-12-08",
@@ -1177,6 +1261,25 @@
    "winners": 5
   },
   "soon_sent": "2026-11-22"
+ },
+ "https://love.seoul.go.kr/event/20173": {
+  "deadline": "2026-12-25",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "휴대폰·민간인증서 본인인증",
+   "deadline": "2026-12-25",
+   "entry": "form",
+   "how": "서울사랑 이벤트 > 퀴즈 풀고 응모하기에서 정답 제출",
+   "kind": "공공기관",
+   "org": "서울특별시 (서울사랑)",
+   "prize": "2027 서울사랑 달력 5명",
+   "start": "2026-12-04",
+   "title": "알아두면 도움이 되는 12월의 서울퀴즈",
+   "url": "https://love.seoul.go.kr/event/20173",
+   "winners": 5
+  }
  },
  "https://m.site.naver.com/2keax": {
   "deadline": null,
@@ -1454,6 +1557,25 @@
    "winners": 200
   }
  },
+ "https://news.mtn.co.kr/article/2026120810305418177": {
+  "deadline": "2026-12-24",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "비고객도 참여 가능, 계좌 불필요",
+   "deadline": "2026-12-24",
+   "entry": "form",
+   "how": "홈페이지 이벤트 페이지에 12/30 코스피·코스닥 예상 종가 입력 (주 1회)",
+   "kind": "금융",
+   "org": "한양증권",
+   "prize": "매주 코스피·코스닥 1·2위 각 100만원 (총 1,500만원), 매주 커피 쿠폰 100명",
+   "start": "2026-11-23",
+   "title": "HY SIGNAL 연말 종가 예측 이벤트",
+   "url": "https://news.mtn.co.kr/article/2026120810305418177",
+   "winners": null
+  }
+ },
  "https://news.sbs.co.kr/news/shorts.do": {
   "deadline": "2026-12-22",
   "first": "2026-12-04",
@@ -1471,6 +1593,44 @@
    "title": "매일 추천하는 숏폼 10개 보고, 연말 선물 받자! (숏뉴스 챌린지)",
    "url": "https://news.sbs.co.kr/news/shorts.do",
    "winners": 20
+  }
+ },
+ "https://news.sktelecom.com/233220": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "SKT 고객",
+   "deadline": "2026-12-18",
+   "entry": "login",
+   "how": "프로모션 페이지(skt-100day.com)에서 희망 날짜 골라 응모 (공유 시 응모권 추가)",
+   "kind": "기업",
+   "org": "SK텔레콤",
+   "prize": "SBS 가요대전 방청권 (12/24~25 킨텍스) 150명",
+   "start": "2026-11-19",
+   "title": "2026 SBS 가요대전 30주년 방청권 응모",
+   "url": "https://news.sktelecom.com/233220",
+   "winners": 150
+  }
+ },
+ "https://news.sktelecom.com/233595": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "T다이렉트샵 로그인",
+   "deadline": "2026-12-31",
+   "entry": "login",
+   "how": "이벤트 페이지에서 서클 투 서치·나우 넛지 미션 완료 후 추첨",
+   "kind": "기업",
+   "org": "SK텔레콤",
+   "prize": "T다이렉트샵 상품권 30만원",
+   "start": "2026-12-04",
+   "title": "Wish Your Galaxy Merry T-Mas! (T다이렉트샵 미션)",
+   "url": "https://news.sktelecom.com/233595",
+   "winners": null
   }
  },
  "https://nongsaro.go.kr/portal/ps/psx/psxn/eventSurveyDtl.ps": {
@@ -1744,7 +1904,8 @@
    "title": "식품이력퀴즈 이벤트, 이력제품 찾아보자!",
    "url": "https://tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966&menuCd=0001",
    "winners": 100
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://timeetf.co.kr/board/board.php": {
   "deadline": "2026-12-15",
@@ -1763,7 +1924,8 @@
    "title": "TIME 액티브 ETF 연금 고민 질문 이벤트",
    "url": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
    "winners": 200
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://touredu.visitkorea.or.kr/home/support/promotions/prgs/14567": {
   "deadline": "2026-12-13",
@@ -1782,7 +1944,8 @@
    "title": "2026년 관광e배움터 하반기 수료왕 이벤트",
    "url": "https://touredu.visitkorea.or.kr/home/support/promotions/prgs/14567",
    "winners": 107
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://url.kr/h7497m": {
   "deadline": "2026-11-29",
@@ -1882,6 +2045,65 @@
    "winners": 50
   }
  },
+ "https://www.all-con.co.kr/view/event/545852": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": false,
+   "condition": "인스타그램 팔로우",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "인스타그램 @bcgf_official 팔로우 후 설문 폼 제출",
+   "kind": "공공기관",
+   "org": "부산신용보증재단",
+   "prize": "투썸 떠먹는 스초생 기프티콘 10명",
+   "start": "2026-12-03",
+   "title": "SNS 만족도조사 이벤트",
+   "url": "https://www.all-con.co.kr/view/event/545852",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.businesskorea.co.kr/news/articleView.html": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": false,
+   "condition": "만 14세 이상 슈퍼SOL 이용자",
+   "deadline": "2026-12-13",
+   "entry": "app",
+   "how": "신한 슈퍼SOL 앱 이벤트에서 매일 참여",
+   "kind": "금융",
+   "org": "신한은행",
+   "prize": "매일 랜덤 선물, 추첨 LG그램 5명·Z폴드8 10명·에어팟맥스2 15명·다이슨 20명·상품권 250명",
+   "start": "2026-11-24",
+   "title": "2026 슈퍼감사제",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282048",
+   "winners": 300
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.culture.go.kr/portal/bbs/B0000101/view.do": {
+  "deadline": "2026-12-22",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "문화포털 회원가입, 1인 1회",
+   "deadline": "2026-12-22",
+   "entry": "login",
+   "how": "문화포털 로그인 후 문화취향·관심정보 등록하고 응모",
+   "kind": "공공기관",
+   "org": "문화포털 (문화체육관광부)",
+   "prize": "네이버페이 1만원권 350명",
+   "start": "2026-12-09",
+   "title": "[회원대상 이벤트] 문화취향 및 관심정보 등록 이벤트",
+   "url": "https://www.culture.go.kr/portal/bbs/B0000101/view.do?menuNo=200031&nttId=2510",
+   "winners": 350
+  }
+ },
  "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do": {
   "deadline": "2026-12-06",
   "first": "2026-12-04",
@@ -1919,7 +2141,8 @@
    "title": "「우리 가족, 행복 한 컷!」 시설 이용 인증 이벤트",
    "url": "https://www.cwsisul.or.kr/bbs/board.php?bo_table=sub06_04_01&wr_id=7078",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.ddm.go.kr/health/selectBbsNttView.do": {
   "deadline": "2026-12-09",
@@ -2294,6 +2517,26 @@
   },
   "soon_sent": "2026-11-26"
  },
+ "https://www.instagram.com/p/Df3R10xE10D": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 공개 계정",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "@samlip.official 팔로우, 호빵 화면 광고 촬영 후 태그해 업로드, 네이버폼 인증 + 댓글",
+   "kind": "기업",
+   "org": "SPC삼립",
+   "prize": "에어팟 맥스2 1명, 에어팟5 1명, 백화점상품권 5만원 10명, 삼립호빵 20명",
+   "start": "2026-11-18",
+   "title": "삼립호빵을 찾아라 (FIND THE HOPPANG)",
+   "url": "https://www.instagram.com/p/Df3R10xE10D",
+   "winners": 32
+  },
+  "soon_sent": "2026-12-12"
+ },
  "https://www.instagram.com/p/Df4QSy4mcou": {
   "deadline": "2026-11-30",
   "first": "2026-11-19",
@@ -2572,6 +2815,26 @@
    "winners": 300
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://www.instagram.com/p/DfYb2dlhgkK": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "팔로우 + 좋아요 + 감사 메시지 댓글",
+   "kind": "유통·쇼핑",
+   "org": "광주신세계",
+   "prize": "러쉬 홀리데이 기프트세트 10명",
+   "start": "2026-11-06",
+   "title": "광주신세계 Holiday Gift Event",
+   "url": "https://www.instagram.com/p/DfYb2dlhgkK",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DfoD0ULmCby": {
   "deadline": "2026-11-30",
@@ -2930,7 +3193,8 @@
    "title": "힐링 명소 추천 이벤트",
    "url": "https://www.instagram.com/p/DgL1buEyY1N",
    "winners": 30
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DgLx8iWIRap": {
   "deadline": "2026-12-06",
@@ -3069,7 +3333,8 @@
    "title": "역량진단·평생학습 수요조사",
    "url": "https://www.instagram.com/p/DgO3gtbuCb3/",
    "winners": 200
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DgO4QL-k54w": {
   "deadline": "2026-12-07",
@@ -3428,7 +3693,28 @@
    "title": "SNS 만족도 조사",
    "url": "https://www.instagram.com/p/DgPTulEn1BE/",
    "winners": 200
-  }
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DgWLwgkE79x": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": true,
+   "condition": "인스타그램 계정, 5만원 초과 경품 제세공과금 22%",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "공식 계정 팔로우 + 20주년 축하 댓글",
+   "kind": "기업",
+   "org": "서가앤쿡",
+   "prize": "갤럭시 Z플립8 1명, 아이패드 A16 1명, 모바일상품권 3만원 20명",
+   "start": "2026-11-30",
+   "title": "서가앤쿡 20주년 축하 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgWLwgkE79x",
+   "winners": 22
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DgWNxc-PtLD": {
   "deadline": "2026-12-06",
@@ -3547,7 +3833,48 @@
    "title": "경상북도개발공사 콘텐츠 댓글 추천 이벤트",
    "url": "https://www.instagram.com/p/DgY1xcPmNBa/",
    "winners": 141
-  }
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DgY3vtWD2ZP": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "@kyowon_official 팔로우 + 좋아요 + 퀴즈 정답 댓글",
+   "kind": "기업",
+   "org": "교원그룹",
+   "prize": "투썸플레이스 아메리카노 70명",
+   "start": "2026-12-01",
+   "title": "교원라이프 상품명 퀴즈 이벤트",
+   "url": "https://www.instagram.com/p/DgY3vtWD2ZP",
+   "winners": 70
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DgZSSkNn2S1": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-17",
+   "checked": true,
+   "condition": "인스타그램 계정 (비공개·이벤트 계정 제외)",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "효성 인스타그램 팔로우 + 겨울 필수템과 이유 댓글",
+   "kind": "기업",
+   "org": "효성그룹",
+   "prize": "배민 1만원권 5명, 컴포즈커피 5천원권 10명",
+   "start": "2026-12-01",
+   "title": "효성 겨울 필수템 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DgZSSkNn2S1",
+   "winners": 15
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DgZgHOUEj11": {
   "deadline": "2026-12-06",
@@ -3586,7 +3913,8 @@
    "title": "금산군 공식 SNS 팔로우 인증 이벤트",
    "url": "https://www.instagram.com/p/DgZmNk-Gd2S/",
    "winners": 50
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DgbbusrEkHW": {
   "deadline": "2026-12-08",
@@ -3728,6 +4056,66 @@
   },
   "soon_sent": "2026-12-07"
  },
+ "https://www.instagram.com/p/DghFtpdTuxQ": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-21",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "공식 계정 팔로우 + 좋아요 + 연말 계획 댓글",
+   "kind": "기업",
+   "org": "비발디파크(소노)",
+   "prize": "뚜레쥬르 생우유 케이크 10명",
+   "start": "2026-12-04",
+   "title": "비발디파크 연말 계획 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DghFtpdTuxQ",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DghOgMKEfzI": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 계정, 제세공과금 22% 본인 부담",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "@thenorthface__edition 팔로우 + 좋아요 + 걷고 싶은 산·숲길 댓글",
+   "kind": "기업",
+   "org": "노스페이스 에디션",
+   "prize": "노스페이스 아우터 1명, 커피쿠폰 3만원 5명",
+   "start": "2026-12-04",
+   "title": "노스페이스 에디션 겨울 산행지 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DghOgMKEfzI",
+   "winners": 6
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/Dgo6dpeSz6u": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-17",
+   "checked": true,
+   "condition": "인스타그램 계정, 1등 제세공과금 22% 본인 부담",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "@coway.kr 팔로우 + 게시물 좋아요 + 받고 싶은 코웨이 제품 댓글",
+   "kind": "기업",
+   "org": "코웨이",
+   "prize": "노블 공기청정기 Plus 70㎡ 1명, CGV 영화관람권 2매 50명",
+   "start": "2026-12-07",
+   "title": "코웨이 팔로워 감사 이벤트",
+   "url": "https://www.instagram.com/p/Dgo6dpeSz6u",
+   "winners": 51
+  },
+  "soon_sent": "2026-12-12"
+ },
  "https://www.instagram.com/p/Dgo8x7-EVv8": {
   "deadline": "2026-12-10",
   "first": "2026-12-08",
@@ -3765,7 +4153,8 @@
    "title": "닭다리너겟 양념치킨맛 '달라진 점' 댓글 이벤트",
    "url": "https://www.instagram.com/p/DgoF8V6kVcv/",
    "winners": 10
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/p/DgohWm7kTM2": {
   "deadline": "2026-12-13",
@@ -3784,7 +4173,88 @@
    "title": "너구링 별점 5점 리뷰 이벤트",
    "url": "https://www.instagram.com/p/DgohWm7kTM2/",
    "winners": 3
-  }
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DgpBYSKDwPZ": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 팔로워, 1인 1회",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "@zigzag_korea 팔로우, '직잭어워즈' 댓글로 링크 받아 믹스테이프 제작 후 스토리 공유·태그",
+   "kind": "유통·쇼핑",
+   "org": "지그재그(카카오스타일)",
+   "prize": "지그재그 포인트 1만점 100명, 참여자 전원 쿠폰팩",
+   "start": "2026-12-07",
+   "title": "지그재그 연말 믹스테이프 이벤트(직잭어워즈)",
+   "url": "https://www.instagram.com/p/DgpBYSKDwPZ",
+   "winners": 100
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/Dgq4dWSh0JK": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 계정 (우리아이통장 화면 캡처 DM은 선택 사항)",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "공식 계정 팔로우 + 아이가 준 올해의 명장면 댓글",
+   "kind": "금융",
+   "org": "카카오뱅크",
+   "prize": "맞춤 한컷 그림 액자 5명, 투썸 홀케이크 교환권 30명",
+   "start": "2026-12-08",
+   "title": "카카오뱅크 올해의 명장면 댓글 이벤트",
+   "url": "https://www.instagram.com/p/Dgq4dWSh0JK",
+   "winners": 35
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DgrWqRPA32S": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-13",
+   "entry": "form",
+   "how": "프로필 링크의 신청서 작성",
+   "kind": "기업",
+   "org": "동서식품 맥심",
+   "prize": "윈터 모카라떼 홈카페 키트",
+   "start": "2026-12-08",
+   "title": "맥심 #홈카페놀이 윈터 모카라떼 키트 신청",
+   "url": "https://www.instagram.com/p/DgrWqRPA32S",
+   "winners": null
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.instagram.com/p/DgwoNc4P_zL": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 계정, 1계정 1회",
+   "deadline": "2026-12-13",
+   "entry": "sns",
+   "how": "공식 계정 팔로우 + 캐릭터 이름 댓글",
+   "kind": "기업",
+   "org": "또래오래",
+   "prize": "또래오래 앱 5만원권 3명(채택), 올리브영 5천원권 50명(추첨)",
+   "start": "2026-12-10",
+   "title": "또래오래 캐릭터 네이밍 이벤트",
+   "url": "https://www.instagram.com/p/DgwoNc4P_zL",
+   "winners": 53
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/reel/Df4DYOcz2Q3": {
   "deadline": "2026-11-29",
@@ -3843,7 +4313,8 @@
    "title": "전통시장 AI 홍보영상 수상작 공유 이벤트",
    "url": "https://www.instagram.com/semas_2014/",
    "winners": 25
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.instagram.com/yamazaki.home.korea": {
   "deadline": "2026-12-16",
@@ -3903,6 +4374,25 @@
    "winners": 200
   }
  },
+ "https://www.kebhana.com/cont/news/news02/1510569_115431.jsp": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "하나원큐 로그인, 돈통 보유, 일 선착순 10만명",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "하나원큐 앱에서 매일 OX 퀴즈 풀기",
+   "kind": "금융",
+   "org": "하나은행",
+   "prize": "랜덤 캐시 1~10,000원 (돈통 적립)",
+   "start": "2026-01-01",
+   "title": "슬기로운 금융생활 OX게임",
+   "url": "https://www.kebhana.com/cont/news/news02/1510569_115431.jsp",
+   "winners": null
+  }
+ },
  "https://www.kebhana.com/cont/news/news02/1529258_115431.jsp": {
   "deadline": "2026-11-30",
   "first": "2026-11-21",
@@ -3922,6 +4412,44 @@
    "winners": null
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://www.kebhana.com/cont/news/news02/1529760_115431.jsp": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-12",
+  "item": {
+   "announce": "2027-01-22",
+   "checked": true,
+   "condition": "만 14세 이상 하나원큐 고객, 놀이터 구독",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "하나원큐 앱에서 매일 '오늘의 도장 찍기'",
+   "kind": "금융",
+   "org": "하나은행",
+   "prize": "이디야 씨앗호떡 모바일 쿠폰 750명",
+   "start": "2026-12-01",
+   "title": "[놀이터] 12월 출석체크 이벤트",
+   "url": "https://www.kebhana.com/cont/news/news02/1529760_115431.jsp",
+   "winners": 750
+  }
+ },
+ "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp": {
+  "deadline": "2026-12-27",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "만 14세 이상, 하나원큐 이용 등록·돈통 보유·놀이터 구독",
+   "deadline": "2026-12-27",
+   "entry": "app",
+   "how": "하나원큐 앱 이벤트에서 '연말 선물 뽑기' (주 1회, 최대 3회)",
+   "kind": "금융",
+   "org": "하나은행",
+   "prize": "투썸 떠먹는 스초생 (주 300명), 포스텔러 2027 운세 쿠폰 1,000명, 랜덤 캐시",
+   "start": "2026-12-07",
+   "title": "[놀이터] 100% 당첨 연말 선물 뽑기 이벤트",
+   "url": "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp",
+   "winners": null
+  }
  },
  "https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371": {
   "deadline": "2026-12-06",
@@ -3980,7 +4508,8 @@
    "title": "11월 장애통계데이터포털 방문자 참여 퀴즈 이벤트",
    "url": "https://www.koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431013",
    "winners": 70
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.korea.kr/etc/byulbyulList.do": {
   "deadline": "2026-12-06",
@@ -4019,7 +4548,8 @@
    "title": "대한민국 정부 SNS 디지털 소통 온라인 조사",
    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976837&pWise=sub&pWiseSub=R2",
    "winners": 500
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.lexus.co.kr/content/2026-nov-test-drive": {
   "deadline": "2026-11-30",
@@ -4077,6 +4607,25 @@
    "title": "12월 U+one 앱 출석체크 이벤트",
    "url": "https://www.lguplus.com/benefit-event/ongoing",
    "winners": null
+  }
+ },
+ "https://www.metroseoul.co.kr/article/20261101500136": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "KB스타뱅킹 가입",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "KB스타뱅킹에서 여자프로농구 공식 대회명 퀴즈 정답 제출",
+   "kind": "금융",
+   "org": "KB국민은행",
+   "prize": "KB스타즈 유니폼·후드티·사인볼 등 165명",
+   "start": "2026-11-01",
+   "title": "국민 여농 시즌이 왔다! 퀴즈 풀고, 굿즈 겟!!",
+   "url": "https://www.metroseoul.co.kr/article/20261101500136",
+   "winners": 165
   }
  },
  "https://www.miryang.go.kr": {
@@ -4233,6 +4782,25 @@
    "title": "2026년 국민연금 홈페이지 만족도 조사",
    "url": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do",
    "winners": null
+  }
+ },
+ "https://www.npsonair.kr/nps_event/4048": {
+  "deadline": "2026-12-17",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "1인 1회",
+   "deadline": "2026-12-17",
+   "entry": "form",
+   "how": "NPS ON AIR 사이트의 새 이름 초성 퀴즈 정답을 네이버폼으로 제출",
+   "kind": "공공기관",
+   "org": "국민연금공단 (NPS ON AIR)",
+   "prize": "다이소 모바일 금액권 5,000원 60명",
+   "start": "2026-12-11",
+   "title": "국민연금 새 단장 기념 초성 퀴즈 이벤트",
+   "url": "https://www.npsonair.kr/nps_event/4048",
+   "winners": 60
   }
  },
  "https://www.npswebzine.kr/html/vol206/event-02.php": {
@@ -4429,7 +4997,8 @@
    "title": "2026 사이언스올 하반기 이용 만족도 조사 EVENT",
    "url": "https://www.scienceall.com/brd/board/367/L/menu/299?brdType=R&bbsSn=416515",
    "winners": 210
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do": {
   "deadline": "2026-12-20",
@@ -4467,6 +5036,26 @@
    "title": "성남시 홈페이지 오류 찾기·개선의견 제안 이벤트",
    "url": "https://www.seongnam.go.kr/bbs010501/406156",
    "winners": 50
+  },
+  "soon_sent": "2026-12-12"
+ },
+ "https://www.shinhancard.com/pconts/html/benefit/event/2014671_2239.html": {
+  "deadline": "2026-12-27",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "신한SOL페이 쇼핑혜택 가입 (기부 불필요)",
+   "deadline": "2026-12-27",
+   "entry": "sns",
+   "how": "이벤트 링크와 해시태그로 SNS에 글을 올린 뒤 게시글 URL 제출",
+   "kind": "금융",
+   "org": "신한카드 (신한SOL페이)",
+   "prize": "룰렛 티켓 (배달앱·편의점·커피 쿠폰 또는 포인트, 100% 당첨) 900명",
+   "start": "2026-10-22",
+   "title": "고향사랑기부 SNS 공유 응모 이벤트",
+   "url": "https://www.shinhancard.com/pconts/html/benefit/event/2014671_2239.html",
+   "winners": 900
   }
  },
  "https://www.skt-100day.com": {
@@ -4486,6 +5075,44 @@
    "title": "2026 SBS 가요대전 30주년 방청권 응모",
    "url": "https://www.skt-100day.com/",
    "winners": 150
+  }
+ },
+ "https://www.spotvnews.co.kr/news/articleView.html": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "KOVO 홈페이지 회원가입",
+   "deadline": "2026-12-18",
+   "entry": "login",
+   "how": "KOVO 홈페이지 로그인 후 하루 1회 올스타 투표",
+   "kind": "스포츠",
+   "org": "한국배구연맹 (KOVO)",
+   "prize": "투표 참여자 추첨 경품 (기프트세트·키링 등)",
+   "start": "2026-12-12",
+   "title": "진에어 2026-27 V-리그 올스타전 팬 투표",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024810",
+   "winners": null
+  }
+ },
+ "https://www.srtimes.kr/news/articleView.html": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "NH올원뱅크 앱 이용",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "NH올원뱅크 앱에서 경품 응모 + 격려 메시지 댓글",
+   "kind": "금융",
+   "org": "NH농협은행",
+   "prize": "반클리프 펜던트 1명, 골드바 3돈 1명, 닌텐도 스위치2 4명, 투썸 케이크 500명 등 총 2,026명",
+   "start": null,
+   "title": "올원 연말 감사제",
+   "url": "https://www.srtimes.kr/news/articleView.html?idxno=219787",
+   "winners": 2026
   }
  },
  "https://www.v1365.or.kr/news/events/read/201": {
@@ -4527,6 +5154,26 @@
    "winners": 600
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://www.withpeople.go.kr/npps/dsc/mbnagnd/2611-0000339/qstrJoinDetail.do": {
+  "deadline": "2026-12-13",
+  "first": "2026-12-12",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "개인정보 제공 동의",
+   "deadline": "2026-12-13",
+   "entry": "form",
+   "how": "국민생각함에서 설문 응답 후 이름·연락처 입력",
+   "kind": "공공기관",
+   "org": "국민권익위원회 (국민생각함)",
+   "prize": "모바일 온누리상품권 1만원 20명",
+   "start": "2026-11-30",
+   "title": "KTX 유아동반칸 표시 개선 의견 설문",
+   "url": "https://www.withpeople.go.kr/npps/dsc/mbnagnd/2611-0000339/qstrJoinDetail.do",
+   "winners": 20
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.wonju.go.kr/survey": {
   "deadline": "2026-12-08",
@@ -4604,7 +5251,8 @@
    "title": "최애 유튜브 영상 댓글 이벤트",
    "url": "https://www.youtube.com/@hahaKEAD",
    "winners": 15
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.youtube.com/@uljugun": {
   "deadline": "2026-12-13",
@@ -4623,7 +5271,8 @@
    "title": "서생면 맛집 추천 댓글 이벤트",
    "url": "https://www.youtube.com/@uljugun",
    "winners": 20
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://www.youtube.com/post/Ugkx4hrtnX1DzvLCTSXohuPWWoaixIeUTByy": {
   "deadline": "2026-12-06",
@@ -4801,7 +5450,8 @@
    "title": "용산 곳곳 다른 그림 찾기",
    "url": "https://yongsannews.com/vol602/sub17.html",
    "winners": 10
-  }
+  },
+  "soon_sent": "2026-12-12"
  },
  "https://youth.seoul.go.kr/bbs/view.do": {
   "deadline": "2026-12-04",

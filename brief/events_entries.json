@@ -81,7 +81,7 @@
   "checked": "2026-12-12",
   "result_url": null,
   "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://mediahub.seoul.go.kr/missions/2000319",
@@ -277,7 +277,7 @@
   "checked": "2026-12-12",
   "result_url": null,
   "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://forms.gle/huw2GuxqUbHNsWNt5",
@@ -347,7 +347,7 @@
   "checked": "2026-12-12",
   "result_url": null,
   "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://linkmix.co.kr/edunia202422",
@@ -431,7 +431,7 @@
   "checked": "2026-12-12",
   "result_url": "https://www.korea.kr/etc/noticeView.do?newsId=132039281",
   "note": "명단에 없음",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do",
