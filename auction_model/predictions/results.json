@@ -2786,7 +2786,7 @@
    "60%": 337135
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 17,
   "expected_range": [
    5,
@@ -9863,7 +9863,7 @@
    "60%": 26729
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -12051,7 +12051,7 @@
    "60%": 21322
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -17027,7 +17027,7 @@
    "60%": 41287
   },
   "status": "매각",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 4,
   "expected_range": [
    3,
@@ -21854,7 +21854,7 @@
    "60%": 286860
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -24659,7 +24659,7 @@
    "60%": 81105
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -25493,7 +25493,7 @@
    "60%": 110950
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 3,
   "expected_range": [
    1,
@@ -27676,7 +27676,7 @@
    "60%": 9931
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -27706,7 +27706,7 @@
    "60%": 10223
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -27736,7 +27736,7 @@
    "60%": 20474
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -27766,7 +27766,7 @@
    "60%": 20474
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -27796,7 +27796,7 @@
    "60%": 10142
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -47833,7 +47833,7 @@
    "60%": 156142
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 10,
   "expected_range": [
    5,
@@ -50194,6 +50194,52 @@
   "pre_mkt2_rec_won": 304235692,
   "rec_won": 302075692
  },
+ "2025타경57336[1]|2026-12-11": {
+  "source": "법원",
+  "key": "2025타경57336[1]",
+  "auction_id": "C23DGHAG",
+  "category": "아파트",
+  "danji_name": "삼성쉐르빌구성역플랫폼시티",
+  "area": 184.43,
+  "region": "경기 용인시 기흥구",
+  "bidding_date": "2026-12-11",
+  "pred_date": "2026-12-11",
+  "low_manwon": 56000,
+  "bid_by_prob_manwon": {
+   "40%": 69435,
+   "45%": 69905,
+   "50%": 70370,
+   "55%": 70839,
+   "60%": 71328
+  },
+  "status": "매각",
+  "checked": "2026-12-12",
+  "expected_bidders": 11,
+  "expected_range": [
+   5,
+   12
+  ],
+  "sise_manwon": 80850,
+  "trade_manwon": 81160,
+  "kb_manwon": 79000,
+  "kb_date": "2026-12-04",
+  "actual_manwon": 69900,
+  "bidders": 6,
+  "second_manwon": 65680,
+  "diff_pct": -0.7,
+  "band": "40~45%",
+  "band_basis": "▶",
+  "closest": {
+   "label": "8명 45%",
+   "manwon": 70000,
+   "pct_of_sise": 86.6,
+   "actual_pct_of_sise": 86.5,
+   "sise_basis": "M"
+  },
+  "rec_won": 703701553,
+  "model_diff_pct": -0.7,
+  "diff_basis": "추천"
+ },
  "2025타경57463[1]|2026-12-09": {
   "source": "법원",
   "key": "2025타경57463[1]",
@@ -50776,7 +50822,7 @@
    "60%": 74746
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 6,
   "expected_range": [
    5,
@@ -55072,7 +55118,7 @@
    "60%": 18710
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 3,
   "expected_range": [
    1,
@@ -65643,7 +65689,7 @@
    "60%": 107053
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -68366,7 +68412,7 @@
    "60%": 11304
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -70679,7 +70725,7 @@
    "60%": 59472
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 4,
   "expected_range": [
    4,
@@ -70926,7 +70972,7 @@
    "60%": 99352
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 7,
   "expected_range": [
    4,
@@ -71925,7 +71971,7 @@
    "60%": 85261
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 5,
   "expected_range": [
    4,
@@ -81839,7 +81885,7 @@
    "60%": 63300
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 5,
   "expected_range": [
    5,
@@ -84583,7 +84629,7 @@
    "60%": 31218
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 2,
   "expected_range": [
    1,
@@ -91069,7 +91115,7 @@
    "60%": 62537
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -96730,7 +96776,7 @@
    "60%": 143846
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -100233,7 +100279,7 @@
    "60%": 102019
   },
   "status": "결과대기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -103142,7 +103188,7 @@
    "60%": 181331
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 3,
   "expected_range": [
    3,
@@ -105593,7 +105639,7 @@
    "60%": 96918
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -106410,7 +106456,7 @@
    "60%": 134820
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 1,
   "expected_range": [
    1,
@@ -114821,7 +114867,7 @@
    "60%": 54061
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 3,
   "expected_range": [
    2,
@@ -118121,7 +118167,7 @@
    "60%": 29381
   },
   "status": "연기",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "expected_bidders": 2,
   "expected_range": [
    1,
