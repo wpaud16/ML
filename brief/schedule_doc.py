@@ -178,6 +178,9 @@ def _verify(today, items, res):
         res['warnings'].append('오늘 섹션 생성 확인 실패 — 문서를 확인해 주세요')
 
 
+HOME_WORKOUT = '※ 헬스장 못 가는 날 홈트: 팔굽혀펴기,스쿼트, 마운틴 클라이머 (쉬지 않고 1라운드, 라운드 사이 1분 휴식, 3~5라운드)'
+
+
 def render(r):
     g_ = 'color:#777;font-size:12px'
     nd = r['day'] % 4 + 1
@@ -191,11 +194,13 @@ def render(r):
          '<div>🙏 큐티 15분 (밤 10시)</div><div>📚 독서 30분 — 지금 읽는 책: 경매 책</div></div>')
     if yy:
         h += f'<div style="{g_};margin-top:6px">어제 루틴: 운동 {ok("운동")} · 큐티 {ok("큐티")} · 독서 {ok("독서")}</div>'
+    h += f'<div style="font-size:12px;color:#777;margin-top:4px">{html.escape(HOME_WORKOUT)}</div>'
     h += '<ol style="padding-left:22px;line-height:1.6">' + ''.join(f'<li style="margin-bottom:4px">{html.escape(t)}</li>' for t in r['todos']) + '</ol>'
     h += f'<div style="{g_}">어제 완료: {r["done_n"]}개 / 이월: {r["carry_n"]}개</div>'
     t = (f'✅ 오늘의 할 일 · {r["label"]}\n🍽 식사 가능: {r["meal"]["ok"]}부터 ({r["meal"]["note"]})\n'
          f'💪 오늘 운동: {DAYS[r["day"]]} (Day {r["day"]}) · 다음: {DAYS[nd]}\n🙏 큐티 15분 (밤 10시)\n📚 독서 30분 — 지금 읽는 책: 경매 책\n')
     if yy:
         t += f'어제 루틴: 운동 {ok("운동")} · 큐티 {ok("큐티")} · 독서 {ok("독서")}\n'
+    t += HOME_WORKOUT + '\n'
     t += '\n' + '\n'.join(f'{i}. {x}' for i, x in enumerate(r['todos'], 1)) + f'\n\n어제 완료: {r["done_n"]}개 / 이월: {r["carry_n"]}개'
     return h, t
