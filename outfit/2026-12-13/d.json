@@ -1,0 +1,141 @@
+{
+ "date": "12월 13일 (일)",
+ "tmin": "-1",
+ "tmax": "6",
+ "sky": "☁️ 흐림",
+ "sub": "일교차 7°",
+ "rain_title": "☀️ 오늘 비·눈 소식 없음",
+ "rain": [
+  [
+   "오늘",
+   "비·눈 소식 없음"
+  ]
+ ],
+ "level": "없음",
+ "hourly": [
+  {
+   "h": 6,
+   "t": -1,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 0,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 4,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 6,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 5,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": 4,
+   "icon": "☁️",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 -1°, 낮 6°.</b> 하루 종일 기온 차가 크지 않아요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "울 코트 + 터틀넥",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "터틀넥 니트 · 블랙",
+     "color": "#242424",
+     "role": "top"
+    },
+    {
+     "name": "싱글 울 코트 · 카멜",
+     "color": "#A88456",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "더비 슈즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "코트는 무릎 위 기장, 단추 열고 걸치기.",
+   "pin": "camel wool overcoat black turtleneck charcoal trousers men winter outfit casual"
+  },
+  {
+   "title": "울 블레이저 + 니트",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 그레이",
+     "color": "#A9A9A6",
+     "role": "top"
+    },
+    {
+     "name": "울 블레이저 · 차콜",
+     "color": "#45474B",
+     "role": "outer"
+    },
+    {
+     "name": "와이드 슬랙스 · 블랙",
+     "color": "#242424",
+     "role": "bottom"
+    },
+    {
+     "name": "로퍼 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "두꺼운 니트 위라 블레이저는 한 치수 여유 있게.",
+   "pin": "charcoal blazer grey crewneck sweater black trousers men winter outfit street style"
+  },
+  {
+   "title": "경량 패딩 + 니트",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "경량 패딩 재킷 · 네이비",
+     "color": "#2B3247",
+     "role": "outer"
+    },
+    {
+     "name": "치노 팬츠 · 베이지",
+     "color": "#C8B79A",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 화이트",
+     "color": "#ECEBE6",
+     "role": "shoes"
+    }
+   ],
+   "tip": "경량 패딩은 니트 위로 딱 맞게 M.",
+   "pin": "navy light down jacket cream crewneck sweater beige chinos men winter outfit street style"
+  }
+ ]
+}
