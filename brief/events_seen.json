@@ -59,6 +59,26 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://blog.hanabank.com/entry/hana-narasarang-card-g-dragon-edition-pre-launch-alert-event": {
+  "deadline": "2026-12-15",
+  "first": "2026-12-14",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "하나원큐 앱 설치 (카드·계좌 필요 여부는 페이지에 없음)",
+   "deadline": "2026-12-15",
+   "entry": "app",
+   "how": "하나원큐 앱에서 '알림 받기' 신청",
+   "kind": "금융",
+   "org": "하나은행",
+   "prize": "아이패드 프로 13 1명, 20만원 외식이용권 3명, 메가MGC 아메리카노 500명",
+   "start": "2026-12-01",
+   "title": "하나 나라사랑카드 G-DRAGON 에디션 사전 알림 이벤트",
+   "url": "https://blog.hanabank.com/entry/hana-narasarang-card-g-dragon-edition-pre-launch-alert-event",
+   "winners": 504
+  },
+  "soon_sent": "2026-12-14"
+ },
  "https://blog.naver.com/PostView.naver": {
   "deadline": "2026-12-15",
   "first": "2026-11-20",
@@ -118,6 +138,26 @@
    "winners": 200
   },
   "soon_sent": "2026-12-04"
+ },
+ "https://blog.naver.com/kfdazzang/224510867180": {
+  "deadline": "2026-12-17",
+  "first": "2026-12-14",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-17",
+   "entry": "form",
+   "how": "공식 블로그 게시물의 퀴즈 참여",
+   "kind": "공공기관",
+   "org": "식품의약품안전처",
+   "prize": null,
+   "start": "2026-12-10",
+   "title": "GMO 완전표시제 얼마나 알고 계신가요? 퀴즈",
+   "url": "https://blog.naver.com/kfdazzang/224510867180",
+   "winners": null
+  },
+  "soon_sent": "2026-12-14"
  },
  "https://blog.naver.com/kins20/224480163208": {
   "deadline": "2026-11-24",
@@ -1433,7 +1473,8 @@
    "title": "[나인 투 식스] 밸런스 게임 이벤트",
    "url": "https://m.programs.sbs.co.kr/drama/ninetosix/vote/91106/10000001222",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-12-14"
  },
  "https://m.programs.sbs.co.kr/plus/solo2/basicinfo/91134": {
   "deadline": "2026-12-14",
@@ -1711,6 +1752,25 @@
    "winners": 1500
   },
   "soon_sent": "2026-12-05"
+ },
+ "https://naver.me/GdTOhnoC": {
+  "deadline": null,
+  "first": "2026-12-14",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "홈페이지 팝업의 네이버폼 설문 응답",
+   "kind": "공공기관",
+   "org": "국가미세먼지정보센터",
+   "prize": null,
+   "start": null,
+   "title": "2026년 국가미세먼지정보센터 대표홈페이지 이용자 만족도 조사",
+   "url": "https://naver.me/GdTOhnoC",
+   "winners": null
+  }
  },
  "https://naver.me/xoG9HPGN": {
   "deadline": null,
@@ -2257,6 +2317,26 @@
    "winners": 50
   }
  },
+ "https://www.all-con.co.kr/view/event/545821": {
+  "deadline": "2026-12-16",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-17",
+   "checked": true,
+   "condition": "인스타그램 계정, 만 10세 이상",
+   "deadline": "2026-12-16",
+   "entry": "sns",
+   "how": "@allcon_·@thebestplay2017 팔로우, 희망 날짜 댓글과 친구 태그 후 구글폼 제출",
+   "kind": "방송·언론",
+   "org": "한국경제신문 올콘·연극열전",
+   "prize": "R석 초대권 1인 2매, 10명",
+   "start": "2026-12-07",
+   "title": "올콘X연극열전 뮤지컬 <윌리엄과 윌리엄의 윌리엄들> 초대 관람 이벤트",
+   "url": "https://www.all-con.co.kr/view/event/545821",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-14"
+ },
  "https://www.all-con.co.kr/view/event/545852": {
   "deadline": "2026-12-13",
   "first": "2026-12-12",
@@ -2316,6 +2396,25 @@
    "winners": 300
   },
   "soon_sent": "2026-12-12"
+ },
+ "https://www.cnse.kr/app/board/view": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-14",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-20",
+   "entry": "form",
+   "how": "구글폼 만족도 설문 응답",
+   "kind": "공공기관",
+   "org": "충남사회적경제지원센터",
+   "prize": "커피 쿠폰 200명",
+   "start": "2026-12-09",
+   "title": "2026년 충남사회적경제지원센터 만족도 조사",
+   "url": "https://www.cnse.kr/app/board/view?md_id=center_news&code=2434",
+   "winners": 200
+  }
  },
  "https://www.culture.go.kr/portal/bbs/B0000101/view.do": {
   "deadline": "2026-12-22",
@@ -2567,6 +2666,25 @@
    "title": "나의 경기도 핫 연말 퀴즈 이벤트 (구독자 현상 수배)",
    "url": "https://www.gg.go.kr/myggd_hot/user/event26.do/",
    "winners": 200
+  }
+ },
+ "https://www.gift-car.kr": {
+  "deadline": "2027-01-10",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2027-01-21",
+   "checked": true,
+   "condition": "유튜브 계정, 이벤트 3은 네이버·카카오 로그인",
+   "deadline": "2027-01-10",
+   "entry": "sns",
+   "how": "영상 시청 후 유튜브 댓글(이벤트 1·2), 스포츠 카드 제작 후 인스타그램 공유(이벤트 3)",
+   "kind": "기업",
+   "org": "현대자동차그룹",
+   "prize": "네이버페이 1만원 100명, 올리브영 1만원 100명, 애플워치 SE3 1명, 로지텍 키보드 3명, 다이소 1만원 50명",
+   "start": "2026-11-09",
+   "title": "기프트카 PLAY ON 2",
+   "url": "https://www.gift-car.kr/",
+   "winners": 254
   }
  },
  "https://www.goodprice.go.kr/cmnt/boardInfo.do": {
@@ -4567,6 +4685,45 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://www.instagram.com/p/Dgt7GAqR8N7": {
+  "deadline": "2026-12-14",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-16",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-14",
+   "entry": "sns",
+   "how": "@touslesjours_kr 팔로우·좋아요 후 원하는 케이크를 댓글로 남기기",
+   "kind": "기업",
+   "org": "뚜레쥬르 (CJ푸드빌)",
+   "prize": "뚜레쥬르 1만원 교환권 5명",
+   "start": "2026-12-09",
+   "title": "뚜레쥬르 원픽 홀리데이 케이크 댓글 이벤트",
+   "url": "https://www.instagram.com/p/Dgt7GAqR8N7/",
+   "winners": 5
+  },
+  "soon_sent": "2026-12-14"
+ },
+ "https://www.instagram.com/p/DguGsh6GCqI": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-23",
+   "checked": false,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-20",
+   "entry": "sns",
+   "how": "LH 인스타그램 팔로우, 댓글 작성 후 구글폼 제출",
+   "kind": "공공기관",
+   "org": "LH 한국토지주택공사",
+   "prize": "네이버페이 1만원 30명",
+   "start": "2026-12-09",
+   "title": "2026년 LH SNS, 어땠나요?",
+   "url": "https://www.instagram.com/p/DguGsh6GCqI/",
+   "winners": 30
+  }
+ },
  "https://www.instagram.com/p/DguPSdGk5_d": {
   "deadline": "2026-12-16",
   "first": "2026-12-13",
@@ -4586,6 +4743,26 @@
    "winners": 5
   },
   "soon_sent": "2026-12-13"
+ },
+ "https://www.instagram.com/p/Dgw0l6clqhl": {
+  "deadline": "2026-12-14",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-14",
+   "entry": "sns",
+   "how": "영상 속 이도현이 고른 케이크 이름 댓글 + 팔로우·좋아요",
+   "kind": "기업",
+   "org": "뚜레쥬르 (CJ푸드빌)",
+   "prize": "뚜레쥬르 1만원 교환권 5명",
+   "start": "2026-12-10",
+   "title": "뚜레쥬르 이도현과 함께하는 Holiday Lights On",
+   "url": "https://www.instagram.com/p/Dgw0l6clqhl/",
+   "winners": 5
+  },
+  "soon_sent": "2026-12-14"
  },
  "https://www.instagram.com/p/DgwoNc4P_zL": {
   "deadline": "2026-12-13",
@@ -4625,6 +4802,46 @@
    "url": "https://www.instagram.com/p/DgycCpaBSPO/",
    "winners": 55
   }
+ },
+ "https://www.instagram.com/p/Dgyf7Xdmdl2": {
+  "deadline": "2026-12-15",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-15",
+   "entry": "sns",
+   "how": "댓글로 1(J) 또는 2(P) 남기기 + 팔로우·좋아요",
+   "kind": "기업",
+   "org": "뚜레쥬르 (CJ푸드빌)",
+   "prize": "뚜레쥬르 1만원 교환권 5명",
+   "start": "2026-12-11",
+   "title": "뚜레쥬르 홀리데이 준비력 테스트 (J/P 투표)",
+   "url": "https://www.instagram.com/p/Dgyf7Xdmdl2/",
+   "winners": 5
+  },
+  "soon_sent": "2026-12-14"
+ },
+ "https://www.instagram.com/p/Dgyto6qJvKy": {
+  "deadline": "2026-12-16",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-22",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-16",
+   "entry": "sns",
+   "how": "@donga_official 팔로우, 게시물 공유·저장 후 댓글",
+   "kind": "기업",
+   "org": "동아제약",
+   "prize": "비타그란 레몬즙 1박스(20포) 10명",
+   "start": "2026-12-11",
+   "title": "비타그란 유기농 레몬즙 댓글 이벤트",
+   "url": "https://www.instagram.com/p/Dgyto6qJvKy",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-14"
  },
  "https://www.instagram.com/reel/Df4DYOcz2Q3": {
   "deadline": "2026-11-29",
@@ -4962,6 +5179,25 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://www.koreanair.com/contents/promotion/list/2026/kmq2026": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2027-01-06",
+   "checked": false,
+   "condition": "대한항공 홈페이지 회원가입 (같은 프로모션의 이벤트 2는 항공권 구매 필요라 제외)",
+   "deadline": "2026-12-20",
+   "entry": "login",
+   "how": "대한항공 홈페이지 로그인 후 이시카와에서 하고 싶은 것 선택",
+   "kind": "기업",
+   "org": "대한항공",
+   "prize": "대한항공 5만원권 20명",
+   "start": "2026-11-20",
+   "title": "대한항공 고마쓰 노선 프로모션 이벤트 3 (이시카와에서 하고 싶은 것 선택)",
+   "url": "https://www.koreanair.com/contents/promotion/list/2026/kmq2026",
+   "winners": 20
+  }
+ },
  "https://www.lexus.co.kr/content/2026-nov-test-drive": {
   "deadline": "2026-11-30",
   "first": "2026-11-20",
@@ -4999,7 +5235,8 @@
    "title": "엘지닷 연말결산 12월 프로모션 퀴즈",
    "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
    "winners": 4001
-  }
+  },
+  "soon_sent": "2026-12-14"
  },
  "https://www.lguplus.com/benefit-event/ongoing": {
   "deadline": "2026-12-31",
@@ -5157,6 +5394,25 @@
    "winners": null
   }
  },
+ "https://www.namwon.go.kr/board/post/view.do": {
+  "deadline": "2026-12-21",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-24",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-21",
+   "entry": "form",
+   "how": "구글폼 설문(남원IC 명칭 변경 찬반·희망 명칭) 응답",
+   "kind": "공공기관",
+   "org": "남원시",
+   "prize": null,
+   "start": "2026-12-11",
+   "title": "남원IC 명칭 변경 시민의견 수렴 이벤트",
+   "url": "https://www.namwon.go.kr/board/post/view.do?boardUid=ff8080818ea1b850018ea1e3e9ad0081&menuUid=ff8080818e3beff0018e4075e410006e&postUid=9be51b0fa25f065701a2637d74745cf5",
+   "winners": null
+  }
+ },
  "https://www.nongshim.com/promotion/event/view/2026/11_neoguri/mob/neoguri_event": {
   "deadline": "2026-12-31",
   "first": "2026-12-07",
@@ -5174,6 +5430,25 @@
    "title": "매콤마요 볶음너구리 출시기념 이벤트 (게임 이벤트)",
    "url": "https://www.nongshim.com/promotion/event/view/2026/11_neoguri/mob/neoguri_event",
    "winners": 11
+  }
+ },
+ "https://www.nowonarts.kr/channels/notice/posts/6538": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-14",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "구글폼 만족도 설문 응답 (개인용/단체용)",
+   "kind": "공공기관",
+   "org": "노원문화재단",
+   "prize": null,
+   "start": "2026-12-09",
+   "title": "2026년 고객만족도 조사",
+   "url": "https://www.nowonarts.kr/channels/notice/posts/6538",
+   "winners": null
   }
  },
  "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do": {
@@ -5212,7 +5487,8 @@
    "title": "국민연금 새 단장 기념 초성 퀴즈 이벤트",
    "url": "https://www.npsonair.kr/nps_event/4048",
    "winners": 60
-  }
+  },
+  "soon_sent": "2026-12-14"
  },
  "https://www.npswebzine.kr/html/vol206/event-02.php": {
   "deadline": "2026-12-25",
@@ -5563,6 +5839,25 @@
    "title": "올원 연말 감사제",
    "url": "https://www.srtimes.kr/news/articleView.html?idxno=219787",
    "winners": 2026
+  }
+ },
+ "https://www.thesool.com/front/publication/M000000065/view.do": {
+  "deadline": "2026-12-21",
+  "first": "2026-12-14",
+  "item": {
+   "announce": "2026-12-24",
+   "checked": true,
+   "condition": "만 19세 이상",
+   "deadline": "2026-12-21",
+   "entry": "form",
+   "how": "구글폼 설문 응답 후 추첨용 개인정보 입력",
+   "kind": "공공기관",
+   "org": "더술닷컴 (한국농수산식품유통공사)",
+   "prize": "네이버페이 5,000원 120명",
+   "start": "2026-12-10",
+   "title": "2026 더술닷컴 채널 이용자 만족도 조사 이벤트",
+   "url": "https://www.thesool.com/front/publication/M000000065/view.do?bbsId=A000000043&publicationId=C000003579",
+   "winners": 120
   }
  },
  "https://www.v1365.or.kr/news/events/read/201": {
