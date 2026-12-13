@@ -248,20 +248,15 @@ def build(today, now_hour=None):
         # 2026-11-19 사용자 결정: 기준은 항상 법원 — 법원이 '오늘 진행 안 함'이라 한 물건은 목록에서 빼고 아래에 따로
         off = [v for v in xs if (court.get(v['key']) or (None,))[0] is False]
         xs = [v for v in xs if v not in off]
+        # 2026-12-13 사용자 요청: 물건 세부사항은 메일에서 빼고 웹페이지에서만 (메일 용량·Gmail 잘림 방지)
         if not xs:
             H.append(f'<div style="{GRAY}">진행 중인 물건 없음</div>')
-        for v in xs:
-            h, t = summary_row(v, today, is_new(v, pk), court.get(v['key'])); H.append(h); T.append(t)
+        else:
+            H.append(f'<div style="{GRAY}">물건별 세부사항은 <a style="color:#1a73e8" href="{PAGE}">웹페이지</a>에서 보세요</div>')
+            T.append(f'물건별 세부사항: {PAGE}')
         if off:
-            H.append(f'<div style="font-weight:bold;margin:14px 0 4px">⚖️ 법원 기준 오늘 진행 안 함 ({len(off)}건)</div>')
-            T.append(f'\n▶ ⚖️ 법원 기준 오늘 진행 안 함 ({len(off)}건)')
-            for v in off:
-                gu = (v.get('region') or '').split(' ', 1)[-1]
-                msg = court[v['key']][1]
-                H.append(f'<div style="{GRAY};line-height:1.6">· <b style="color:#222">{E(v.get("danji_name") or "")}</b> {v.get("area")}㎡ · {E(gu)} '
-                         f'{E(v["key"].replace("[1]", ""))} — {E(msg)}</div>')
-                T.append(f"- {v.get('danji_name')} {v.get('area')}㎡ · {gu} {v['key'].replace('[1]', '')} — {msg}")
-            H.append(f'<div style="{GRAY}">리치고 날짜가 법원과 다를 때는 법원(법원경매정보) 기준으로 보여드려요</div>')
+            H.append(f'<div style="{GRAY};margin-top:6px">⚖️ 법원 기준 오늘 진행 안 함 {len(off)}건 (목록에서 제외)</div>')
+            T.append(f'⚖️ 법원 기준 오늘 진행 안 함 {len(off)}건 (목록에서 제외)')
     n_ot = sum(1 for v in items if v['category'] == '오피스텔')
     if n_ot:
         H.append(f'<div style="margin-top:16px">🏬 오피스텔 {n_ot}건은 <a style="color:#1a73e8" href="{PAGE}">웹페이지</a>에서 보세요</div>')
