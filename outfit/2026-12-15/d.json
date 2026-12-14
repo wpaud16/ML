@@ -1,0 +1,136 @@
+{
+ "date": "12월 15일 (화)",
+ "tmin": "4",
+ "tmax": "7",
+ "sky": "☁️ 흐림",
+ "sub": "일교차 3°",
+ "rain_title": "☀️ 오늘 비·눈 소식 없음",
+ "rain": [
+  [
+   "오늘",
+   "비·눈 소식 없음"
+  ]
+ ],
+ "level": "없음",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 4,
+   "icon": "☁️",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 4,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 6,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 7,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 6,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": 5,
+   "icon": "⛅",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 4°, 낮 7°.</b> 하루 종일 기온 차가 크지 않아요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "플리스 + 블랙 데님",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "하프집 플리스 · 오프화이트",
+     "color": "#F1EFE8",
+     "role": "top"
+    },
+    {
+     "name": "스트레이트 데님 · 블랙",
+     "color": "#2F3134",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 그레이",
+     "color": "#9C9B97",
+     "role": "shoes"
+    }
+   ],
+   "tip": "플리스 지퍼는 반쯤 내려서.",
+   "pin": "off white half zip fleece black jeans men winter outfit minimal"
+  },
+  {
+   "title": "초콜릿 발마칸 코트 + 라이트브라운 치노 팬츠",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "맨투맨 · 블루",
+     "color": "#2F5DA8",
+     "role": "top"
+    },
+    {
+     "name": "발마칸 코트 · 초콜릿",
+     "color": "#3E2A20",
+     "role": "outer"
+    },
+    {
+     "name": "치노 팬츠 · 라이트브라운",
+     "color": "#A47A55",
+     "role": "bottom"
+    },
+    {
+     "name": "로퍼 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "어깨가 둥근 코트라 안은 얇게. 밑단 고무가 골반에 걸리는 길이. 포인트 색은 블루 하나 — 나머지는 차분하게.",
+   "pin": "chocolate brown balmacaan coat blue sweatshirt light brown chinos men winter outfit casual"
+  },
+  {
+   "title": "블랙 경량 패딩 재킷 + 그레이 울 슬랙스",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 밝은 블루",
+     "color": "#4F8FD8",
+     "role": "top"
+    },
+    {
+     "name": "경량 패딩 재킷 · 블랙",
+     "color": "#242424",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 그레이",
+     "color": "#A9A9A6",
+     "role": "bottom"
+    },
+    {
+     "name": "로퍼 · 다크브라운",
+     "color": "#4A3125",
+     "role": "shoes"
+    }
+   ],
+   "tip": "안 니트 위로 딱 맞게 M. 니트 밑단은 접지 않고 그대로. 포인트 색은 밝은 블루 하나 — 나머지는 차분하게.",
+   "pin": "black light down jacket bright blue crewneck sweater grey trousers men winter outfit street style"
+  }
+ ]
+}
