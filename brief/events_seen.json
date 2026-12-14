@@ -277,6 +277,25 @@
    "winners": null
   }
  },
+ "https://campaign.daum-kg.net/seoul24open": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2027-01-08",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "온라인 스탬프 9개를 모은 뒤 개인정보 입력",
+   "kind": "공공기관",
+   "org": "서울특별시",
+   "prize": "치킨 세트 10명, 커피 쿠폰 150명",
+   "start": "2026-12-10",
+   "title": "'오늘밤 서울은?' 서울윈터페스티벌 스탬프 투어",
+   "url": "https://campaign.daum-kg.net/seoul24open/",
+   "winners": 160
+  }
+ },
  "https://campaign.daum-kg.net/shineyouth": {
   "deadline": "2026-12-27",
   "first": "2026-12-04",
@@ -946,6 +965,25 @@
   },
   "soon_sent": "2026-11-26"
  },
+ "https://forms.gle/Mt7CiS7qb9GdoqcT9": {
+  "deadline": "2026-12-21",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2026-12-24",
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-21",
+   "entry": "form",
+   "how": "구글폼 설문 응답 후 참여자 정보 제출",
+   "kind": "공공기관",
+   "org": null,
+   "prize": "다이소 모바일 금액권 5천원 55명, 메가커피 아메리카노 100명",
+   "start": "2026-12-11",
+   "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+   "url": "https://forms.gle/Mt7CiS7qb9GdoqcT9",
+   "winners": 155
+  }
+ },
  "https://forms.gle/X92aHfzi9XKi58UC8": {
   "deadline": "2026-12-06",
   "first": "2026-11-21",
@@ -1064,6 +1102,25 @@
    "winners": 100
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://forms.gle/y8seVd2prmHmaRTo9": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2026-12-28",
+   "checked": true,
+   "condition": "공식 SNS 채널 팔로우",
+   "deadline": "2026-12-20",
+   "entry": "form",
+   "how": "인스타그램(@balance.go.kr) 또는 유튜브 채널 팔로우 후 구글폼 설문 응답",
+   "kind": "공공기관",
+   "org": "대통령 직속 지방시대위원회",
+   "prize": "우수응답 1등 30만원 1명·2등 10만원 3명·3등 5만원 6명, 참여자 추첨 네이버페이 5천원 10명",
+   "start": "2026-12-02",
+   "title": "[지방시대위원회 국민 의견 수렴 설문] 우리 지역, 어떤 미래를 꿈꾸나요?",
+   "url": "https://forms.gle/y8seVd2prmHmaRTo9",
+   "winners": 20
+  }
  },
  "https://forms.gle/zVNPpLnQYa6zbnc86": {
   "deadline": "2026-12-06",
@@ -1865,7 +1922,8 @@
    "title": "2026 SBS 가요대전 30주년 방청권 응모",
    "url": "https://news.sktelecom.com/233220",
    "winners": 150
-  }
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://news.sktelecom.com/233595": {
   "deadline": "2026-12-31",
@@ -2061,6 +2119,25 @@
    "winners": null
   }
  },
+ "https://skt-event.co.kr/galaxytmas3": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-15",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "이벤트 페이지에서 서클 투 서치·나우 넛지 체험 미션 완료",
+   "kind": "기업",
+   "org": "SK텔레콤 (T다이렉트샵)",
+   "prize": "T다이렉트샵 30만원 이용권 (인원 미기재)",
+   "start": "2026-12-04",
+   "title": "Merry T-mas! 갤럭시 체험 이벤트",
+   "url": "https://skt-event.co.kr/galaxytmas3/",
+   "winners": null
+  }
+ },
  "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do": {
   "deadline": "2026-11-25",
   "first": "2026-11-22",
@@ -2219,6 +2296,25 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://troaming-event.co.kr/mytrip": {
+  "deadline": "2027-01-31",
+  "first": "2026-12-15",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "만 14세 이상 SKT 고객",
+   "deadline": "2027-01-31",
+   "entry": "form",
+   "how": "이벤트 사이트에 방문 국가·출발일·동행 유형 등록",
+   "kind": "기업",
+   "org": "SK텔레콤",
+   "prize": "선착순 10만 명 N페이 포인트 최대 1만P 랜덤 (월 N페이 100만P 3명 추첨은 바로 요금제 이용자만)",
+   "start": "2026-12-07",
+   "title": "연말연시 T 로밍 여행일정 등록 이벤트",
+   "url": "https://troaming-event.co.kr/mytrip",
+   "winners": null
+  }
+ },
  "https://url.kr/h7497m": {
   "deadline": "2026-11-29",
   "first": "2026-11-24",
@@ -2296,7 +2392,8 @@
    "title": "삼다소담 웹진 이달의 구독 이벤트(Vol.73)",
    "url": "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php",
    "winners": 13
-  }
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://wonju.go.kr/survey/survey_write/IspOuJaR": {
   "deadline": null,
@@ -2515,6 +2612,25 @@
   },
   "soon_sent": "2026-12-13"
  },
+ "https://www.ebsi.co.kr": {
+  "deadline": "2027-02-28",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2027-03-08",
+   "checked": false,
+   "condition": "EBSi 신규 회원가입 (예비 고1~고3)",
+   "deadline": "2027-02-28",
+   "entry": "login",
+   "how": "EBSi 신규 가입 → 룰렛 참여 → 목표 대학 설정 후 선생님 좋아요",
+   "kind": "방송·언론",
+   "org": "EBS (EBSi)",
+   "prize": "스마트워치·케이크 교환권 등 추첨, 미션 완료자 전원 꿈포인트 10만P",
+   "start": "2026-12-01",
+   "title": "EBSi 겨울방학 이벤트 (행운의 룰렛 / 2027 위시 트리)",
+   "url": "https://www.ebsi.co.kr/",
+   "winners": null
+  }
+ },
  "https://www.epeople.go.kr/idea/mois/1AE-2612-0000113/detail.npaid": {
   "deadline": "2026-12-23",
   "first": "2026-12-13",
@@ -2647,7 +2763,8 @@
    "title": "경기도청 오류 찾기 777 이벤트",
    "url": "https://www.gg.go.kr/contents/contents.do?ciIdx=987470&menuId=1534370",
    "winners": 777
-  }
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://www.gg.go.kr/myggd_hot/user/event26.do": {
   "deadline": "2026-12-21",
@@ -2744,6 +2861,25 @@
    "title": "차차 알아보기 룰렛 이벤트",
    "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
    "winners": 403
+  }
+ },
+ "https://www.hyundai.com/kr/ko/event/event-myhyundai-push-notification-2026": {
+  "deadline": "2027-01-15",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2027-02-01",
+   "checked": true,
+   "condition": "현대차 회원, 마이현대 앱, 발표일까지 알림 동의 유지",
+   "deadline": "2027-01-15",
+   "entry": "app",
+   "how": "이벤트 참여하기 → 마이현대 앱에서 마케팅·혜택 알림 동의",
+   "kind": "기업",
+   "org": "현대자동차",
+   "prize": "신세계 상품권 3만원 50명, BBQ 황금올리브+콜라 100명, CU 5천원 상품권 1,000명",
+   "start": "2026-12-10",
+   "title": "마이현대 앱 푸시 동의 이벤트",
+   "url": "https://www.hyundai.com/kr/ko/event/event-myhyundai-push-notification-2026",
+   "winners": 1150
   }
  },
  "https://www.instagram.com/gyeonggi_jang": {
@@ -4665,6 +4801,25 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://www.instagram.com/p/DgrV5RMvCHd": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2026-12-31",
+   "checked": true,
+   "condition": "SNS 팔로우를 12/31까지 유지",
+   "deadline": "2026-12-31",
+   "entry": "sns",
+   "how": "비짓전남광주 SNS 팔로우 후 만족도 조사 제출",
+   "kind": "공공기관",
+   "org": "광주관광공사",
+   "prize": "신세계상품권 5만원 5명, 배민 3만원 8명, 메가커피 아이스 아메리카노 120명",
+   "start": "2026-12-08",
+   "title": "비짓전남광주 SNS 만족도 조사 이벤트",
+   "url": "https://www.instagram.com/p/DgrV5RMvCHd/",
+   "winners": 133
+  }
+ },
  "https://www.instagram.com/p/DgrWqRPA32S": {
   "deadline": "2026-12-13",
   "first": "2026-12-12",
@@ -4704,6 +4859,26 @@
    "winners": 5
   },
   "soon_sent": "2026-12-14"
+ },
+ "https://www.instagram.com/p/DgtWUmSGqZT": {
+  "deadline": "2026-12-16",
+  "first": "2026-12-15",
+  "item": {
+   "announce": "2026-12-18",
+   "checked": true,
+   "condition": "인스타그램 계정 (비공개·이벤트 계정 제외)",
+   "deadline": "2026-12-16",
+   "entry": "sns",
+   "how": "인스타그램 팔로우 → 게시물 좋아요 → 빈칸 정답과 올해의 나에게 한마디를 댓글로",
+   "kind": "공공기관",
+   "org": "클레이아크김해미술관",
+   "prize": "GS25 모바일 상품권 1만원 15명",
+   "start": "2026-12-09",
+   "title": "초간단 빈칸 퀴즈 이벤트 (송년행사 이름 맞히기)",
+   "url": "https://www.instagram.com/p/DgtWUmSGqZT/",
+   "winners": 15
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://www.instagram.com/p/DguGsh6GCqI": {
   "deadline": "2026-12-20",
@@ -5197,6 +5372,26 @@
    "url": "https://www.koreanair.com/contents/promotion/list/2026/kmq2026",
    "winners": 20
   }
+ },
+ "https://www.kovo.co.kr": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-15",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "KOVO 홈페이지 회원",
+   "deadline": "2026-12-18",
+   "entry": "login",
+   "how": "KOVO 홈페이지에서 하루 1회 올스타 투표",
+   "kind": "스포츠",
+   "org": "한국배구연맹(KOVO)",
+   "prize": "다양한 경품 (세부 미확인)",
+   "start": "2026-12-12",
+   "title": "2026-2027 V-리그 올스타 팬투표 참여 경품",
+   "url": "https://www.kovo.co.kr/",
+   "winners": null
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://www.lexus.co.kr/content/2026-nov-test-drive": {
   "deadline": "2026-11-30",
@@ -5765,6 +5960,25 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://www.shinhancard.com/pconts/html/benefit/event/1237184_2239.html": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-15",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "SOL페이 회원 (본인 명의 신한카드가 없으면 참여 제한될 수 있음)",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "SOL페이 앱 혜택 탭 > 퀴즈팡팡에서 매일 퀴즈 답안 제출",
+   "kind": "금융",
+   "org": "신한카드 (SOL페이)",
+   "prize": "답안 제출 시 포인트 즉시 적립, 월 정답 30회 최대 10,000P",
+   "start": "2026-01-01",
+   "title": "퀴즈팡팡",
+   "url": "https://www.shinhancard.com/pconts/html/benefit/event/1237184_2239.html",
+   "winners": null
+  }
+ },
  "https://www.shinhancard.com/pconts/html/benefit/event/2014671_2239.html": {
   "deadline": "2026-12-27",
   "first": "2026-12-12",
@@ -5801,7 +6015,8 @@
    "title": "2026 SBS 가요대전 30주년 방청권 응모",
    "url": "https://www.skt-100day.com/",
    "winners": 150
-  }
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://www.spotvnews.co.kr/news/articleView.html": {
   "deadline": "2026-12-18",
@@ -5820,7 +6035,8 @@
    "title": "진에어 2026-27 V-리그 올스타전 팬 투표",
    "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024810",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-12-15"
  },
  "https://www.srtimes.kr/news/articleView.html": {
   "deadline": "2026-12-31",
