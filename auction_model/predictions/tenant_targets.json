@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "n": 1552,
+ "date": "2026-12-15",
+ "n": 1536,
  "items": [
   {
    "key": "2008타경25092[10]",
@@ -219,21 +219,30 @@
    "category": "아파트"
   },
   {
-   "key": "2023타경80356[1]",
-   "case": "2023타경80356",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C18KHSEK",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
    "key": "2023타경8739[2]",
    "case": "2023타경8739",
    "item_no": 2,
    "court": "수원지방법원",
    "auction_id": "C18IGIWW",
    "bidding_date": "2026-02-11",
+   "category": "아파트"
+  },
+  {
+   "key": "2023타경9725[1]",
+   "case": "2023타경9725",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C80CXZBS",
+   "bidding_date": "2027-01-26",
+   "category": "아파트"
+  },
+  {
+   "key": "2024타경102102[1]",
+   "case": "2024타경102102",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C64ZRLLN",
+   "bidding_date": "2026-12-14",
    "category": "아파트"
   },
   {
@@ -1056,6 +1065,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2024타경6676[1]",
+   "case": "2024타경6676",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C92MPHTV",
+   "bidding_date": "2026-12-17",
+   "category": "아파트"
+  },
+  {
    "key": "2024타경69017[1]",
    "case": "2024타경69017",
    "item_no": 1,
@@ -1080,15 +1098,6 @@
    "court": "남양주지원",
    "auction_id": "C96TCSVO",
    "bidding_date": "2026-12-17",
-   "category": "아파트"
-  },
-  {
-   "key": "2024타경72973[1]",
-   "case": "2024타경72973",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C02EFYTT",
-   "bidding_date": "2026-12-18",
    "category": "아파트"
   },
   {
@@ -1413,6 +1422,15 @@
    "court": "서울남부지방법원",
    "auction_id": "C14XFPOS",
    "bidding_date": "2027-01-14",
+   "category": "오피스텔"
+  },
+  {
+   "key": "2025타경10161[1]",
+   "case": "2025타경10161",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C54DWBJN",
+   "bidding_date": "2027-02-16",
    "category": "오피스텔"
   },
   {
@@ -2303,7 +2321,7 @@
    "item_no": 1,
    "court": "서울북부지방법원",
    "auction_id": "C48KPVFU",
-   "bidding_date": "",
+   "bidding_date": "2027-01-19",
    "category": "오피스텔"
   },
   {
@@ -2856,6 +2874,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2025타경14204[1]",
+   "case": "2025타경14204",
+   "item_no": 1,
+   "court": "서울남부지방법원",
+   "auction_id": "C17FFVGX",
+   "bidding_date": "",
+   "category": "오피스텔"
+  },
+  {
    "key": "2025타경14247[1]",
    "case": "2025타경14247",
    "item_no": 1,
@@ -2916,15 +2943,6 @@
    "court": "수원지방법원",
    "auction_id": "C13YYTON",
    "bidding_date": "2026-12-16",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경1660[1]",
-   "case": "2025타경1660",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C62GUIFK",
-   "bidding_date": "2026-12-14",
    "category": "아파트"
   },
   {
@@ -3441,30 +3459,12 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경34230[1]",
-   "case": "2025타경34230",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C77WZYSE",
-   "bidding_date": "2026-12-23",
-   "category": "아파트"
-  },
-  {
    "key": "2025타경34243[1]",
    "case": "2025타경34243",
    "item_no": 1,
    "court": "부천지원",
    "auction_id": "C32CMREI",
    "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경34344[1]",
-   "case": "2025타경34344",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C24FDAIK",
-   "bidding_date": "2026-12-17",
    "category": "아파트"
   },
   {
@@ -3531,15 +3531,6 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경34763[1]",
-   "case": "2025타경34763",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C57UHZDH",
-   "bidding_date": "2026-12-17",
-   "category": "아파트"
-  },
-  {
    "key": "2025타경34773[1]",
    "case": "2025타경34773",
    "item_no": 1,
@@ -3591,15 +3582,6 @@
    "court": "부천지원",
    "auction_id": "C58RDXEY",
    "bidding_date": "",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경35195[1]",
-   "case": "2025타경35195",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C77CXBYO",
-   "bidding_date": "2026-12-23",
    "category": "아파트"
   },
   {
@@ -3906,15 +3888,6 @@
    "court": "평택지원",
    "auction_id": "C76HCZNT",
    "bidding_date": "2027-01-12",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경41705[1]",
-   "case": "2025타경41705",
-   "item_no": 1,
-   "court": "평택지원",
-   "auction_id": "C32OECNK",
-   "bidding_date": "2026-12-14",
    "category": "아파트"
   },
   {
@@ -4274,7 +4247,7 @@
    "item_no": 1,
    "court": "평택지원",
    "auction_id": "C12PXCBP",
-   "bidding_date": "2026-12-07",
+   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -6798,6 +6771,15 @@
    "category": "아파트"
   },
   {
+   "key": "2025타경54052[1]",
+   "case": "2025타경54052",
+   "item_no": 1,
+   "court": "안산지원",
+   "auction_id": "C36JBHCM",
+   "bidding_date": "2026-12-22",
+   "category": "아파트"
+  },
+  {
    "key": "2025타경54068[1]",
    "case": "2025타경54068",
    "item_no": 1,
@@ -6849,15 +6831,6 @@
    "court": "서울북부지방법원",
    "auction_id": "C33UWWGE",
    "bidding_date": "2027-01-06",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경55023[1]",
-   "case": "2025타경55023",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C74SUDMW",
-   "bidding_date": "2026-12-18",
    "category": "아파트"
   },
   {
@@ -7041,15 +7014,6 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경57425[1]",
-   "case": "2025타경57425",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C60BHXWL",
-   "bidding_date": "2026-12-14",
-   "category": "아파트"
-  },
-  {
    "key": "2025타경57438[1]",
    "case": "2025타경57438",
    "item_no": 1,
@@ -7191,15 +7155,6 @@
    "court": "수원지방법원",
    "auction_id": "C01QVEDN",
    "bidding_date": "2026-12-16",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경57797[1]",
-   "case": "2025타경57797",
-   "item_no": 1,
-   "court": "수원지방법원",
-   "auction_id": "C27SNDDL",
-   "bidding_date": "2026-12-14",
    "category": "아파트"
   },
   {
@@ -7554,12 +7509,12 @@
    "category": "아파트"
   },
   {
-   "key": "2025타경64885[1]",
-   "case": "2025타경64885",
+   "key": "2025타경64875[1]",
+   "case": "2025타경64875",
    "item_no": 1,
    "court": "고양지원",
-   "auction_id": "C44CCZSS",
-   "bidding_date": "2026-12-24",
+   "auction_id": "C34CHBIU",
+   "bidding_date": "2026-12-22",
    "category": "아파트"
   },
   {
@@ -7641,15 +7596,6 @@
    "court": "고양지원",
    "auction_id": "C49HQNGK",
    "bidding_date": "2026-12-30",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경65297[1]",
-   "case": "2025타경65297",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C41RJKQH",
-   "bidding_date": "2026-12-22",
    "category": "아파트"
   },
   {
@@ -7884,15 +7830,6 @@
    "court": "남양주지원",
    "auction_id": "C58PTSEQ",
    "bidding_date": "2026-12-23",
-   "category": "아파트"
-  },
-  {
-   "key": "2025타경7263[1]",
-   "case": "2025타경7263",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C86JDVBZ",
-   "bidding_date": "2026-12-16",
    "category": "아파트"
   },
   {
@@ -8886,6 +8823,15 @@
    "category": "오피스텔"
   },
   {
+   "key": "2026타경10589[1]",
+   "case": "2026타경10589",
+   "item_no": 1,
+   "court": "서울북부지방법원",
+   "auction_id": "C45CKRAH",
+   "bidding_date": "2027-01-26",
+   "category": "아파트"
+  },
+  {
    "key": "2026타경105[1]",
    "case": "2026타경105",
    "item_no": 1,
@@ -8967,15 +8913,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경1170[1]",
-   "case": "2026타경1170",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C58FKRPC",
-   "bidding_date": "2026-12-16",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경117[1]",
    "case": "2026타경117",
    "item_no": 1,
@@ -9009,15 +8946,6 @@
    "court": "서울서부지방법원",
    "auction_id": "C27BIATN",
    "bidding_date": "2027-01-05",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경124[1]",
-   "case": "2026타경124",
-   "item_no": 1,
-   "court": "평택지원",
-   "auction_id": "C77LJVUW",
-   "bidding_date": "2027-01-18",
    "category": "아파트"
   },
   {
@@ -9126,15 +9054,6 @@
    "court": "서울중앙지방법원",
    "auction_id": "C57XYBAJ",
    "bidding_date": "2027-01-13",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경1958[1]",
-   "case": "2026타경1958",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C13GVQYF",
-   "bidding_date": "2026-12-15",
    "category": "아파트"
   },
   {
@@ -9261,15 +9180,6 @@
    "court": "남양주지원",
    "auction_id": "C86EMUIW",
    "bidding_date": "2027-01-13",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경2104[1]",
-   "case": "2026타경2104",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C70FUZMV",
-   "bidding_date": "2026-12-15",
    "category": "아파트"
   },
   {
@@ -9408,15 +9318,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경30329[1]",
-   "case": "2026타경30329",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C80MWMKW",
-   "bidding_date": "2026-12-23",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경30445[1]",
    "case": "2026타경30445",
    "item_no": 1,
@@ -9433,24 +9334,6 @@
    "auction_id": "C87SOAAQ",
    "bidding_date": "2027-02-03",
    "category": "오피스텔"
-  },
-  {
-   "key": "2026타경30517[1]",
-   "case": "2026타경30517",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C54BJJIA",
-   "bidding_date": "2026-12-23",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경30577[1]",
-   "case": "2026타경30577",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C27OBNQD",
-   "bidding_date": "2026-12-22",
-   "category": "아파트"
   },
   {
    "key": "2026타경30608[1]",
@@ -9633,15 +9516,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경31419[1]",
-   "case": "2026타경31419",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C20CIKVN",
-   "bidding_date": "2026-12-22",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경31429[1]",
    "case": "2026타경31429",
    "item_no": 1,
@@ -9759,15 +9633,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경31716[1]",
-   "case": "2026타경31716",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C16FNCZK",
-   "bidding_date": "2026-12-22",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경31759[1]",
    "case": "2026타경31759",
    "item_no": 1,
@@ -9783,15 +9648,6 @@
    "court": "부천지원",
    "auction_id": "C25BKHCG",
    "bidding_date": "2026-12-22",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경31763[1]",
-   "case": "2026타경31763",
-   "item_no": 1,
-   "court": "부천지원",
-   "auction_id": "C54GEWUZ",
-   "bidding_date": "2026-12-16",
    "category": "아파트"
   },
   {
@@ -10101,15 +9957,6 @@
    "category": "오피스텔"
   },
   {
-   "key": "2026타경3633[1]",
-   "case": "2026타경3633",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C48HCPUS",
-   "bidding_date": "2026-12-16",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경3640[1]",
    "case": "2026타경3640",
    "item_no": 1,
@@ -10151,7 +9998,7 @@
    "item_no": 1,
    "court": "서울남부지방법원",
    "auction_id": "C26CMUKZ",
-   "bidding_date": "2026-12-09",
+   "bidding_date": "2027-02-04",
    "category": "오피스텔"
   },
   {
@@ -10567,6 +10414,15 @@
    "auction_id": "C52WCXOZ",
    "bidding_date": "2027-02-02",
    "category": "오피스텔"
+  },
+  {
+   "key": "2026타경4339[1]",
+   "case": "2026타경4339",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C79ECQHL",
+   "bidding_date": "2026-12-23",
+   "category": "아파트"
   },
   {
    "key": "2026타경4345[1]",
@@ -11037,15 +10893,6 @@
    "category": "오피스텔"
   },
   {
-   "key": "2026타경50029[1]",
-   "case": "2026타경50029",
-   "item_no": 1,
-   "court": "평택지원",
-   "auction_id": "C03AJROY",
-   "bidding_date": "2026-12-14",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경50030[1]",
    "case": "2026타경50030",
    "item_no": 1,
@@ -11071,15 +10918,6 @@
    "auction_id": "C61NWRJG",
    "bidding_date": "2027-01-11",
    "category": "오피스텔"
-  },
-  {
-   "key": "2026타경50058[1]",
-   "case": "2026타경50058",
-   "item_no": 1,
-   "court": "평택지원",
-   "auction_id": "C19ZQCQL",
-   "bidding_date": "2026-12-14",
-   "category": "아파트"
   },
   {
    "key": "2026타경50059[1]",
@@ -11274,10 +11112,10 @@
    "key": "2026타경50194[1]",
    "case": "2026타경50194",
    "item_no": 1,
-   "court": "평택지원",
-   "auction_id": "C17LUKMQ",
-   "bidding_date": "2026-12-14",
-   "category": "아파트"
+   "court": "서울동부지방법원",
+   "auction_id": "C72VMNKM",
+   "bidding_date": "2027-01-11",
+   "category": "오피스텔"
   },
   {
    "key": "2026타경50204[1]",
@@ -11415,15 +11253,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경50265[1]",
-   "case": "2026타경50265",
-   "item_no": 1,
-   "court": "평택지원",
-   "auction_id": "C77NTBMD",
-   "bidding_date": "2026-12-14",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경50277[1]",
    "case": "2026타경50277",
    "item_no": 1,
@@ -11538,15 +11367,6 @@
    "court": "평택지원",
    "auction_id": "C07PENAC",
    "bidding_date": "2026-12-14",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경50397[1]",
-   "case": "2026타경50397",
-   "item_no": 1,
-   "court": "서울서부지방법원",
-   "auction_id": "C08WONJH",
-   "bidding_date": "2026-12-08",
    "category": "아파트"
   },
   {
@@ -11718,6 +11538,15 @@
    "court": "평택지원",
    "auction_id": "C85YZLKJ",
    "bidding_date": "2027-01-18",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경50542[1]",
+   "case": "2026타경50542",
+   "item_no": 1,
+   "court": "평택지원",
+   "auction_id": "C35FTJMT",
+   "bidding_date": "2026-12-14",
    "category": "아파트"
   },
   {
@@ -11944,6 +11773,15 @@
    "auction_id": "C51JZIEZ",
    "bidding_date": "2027-01-12",
    "category": "오피스텔"
+  },
+  {
+   "key": "2026타경50754[1]",
+   "case": "2026타경50754",
+   "item_no": 1,
+   "court": "수원지방법원",
+   "auction_id": "C80IJAXC",
+   "bidding_date": "2026-12-14",
+   "category": "아파트"
   },
   {
    "key": "2026타경50759[1]",
@@ -12738,12 +12576,30 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경60230[1]",
+   "case": "2026타경60230",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C38ERJEG",
+   "bidding_date": "2026-12-22",
+   "category": "아파트"
+  },
+  {
    "key": "2026타경60334[1]",
    "case": "2026타경60334",
    "item_no": 1,
    "court": "고양지원",
    "auction_id": "C00YRCZV",
    "bidding_date": "2027-01-21",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경60426[1]",
+   "case": "2026타경60426",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C11AUGFB",
+   "bidding_date": "2026-12-24",
    "category": "아파트"
   },
   {
@@ -12765,6 +12621,15 @@
    "category": "아파트"
   },
   {
+   "key": "2026타경60488[1]",
+   "case": "2026타경60488",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C34QLGVL",
+   "bidding_date": "2026-12-24",
+   "category": "아파트"
+  },
+  {
    "key": "2026타경60533[1]",
    "case": "2026타경60533",
    "item_no": 1,
@@ -12780,15 +12645,6 @@
    "court": "고양지원",
    "auction_id": "C26GSCBB",
    "bidding_date": "2026-12-22",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경60610[1]",
-   "case": "2026타경60610",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C97XBPLM",
-   "bidding_date": "2026-12-24",
    "category": "아파트"
   },
   {
@@ -12842,15 +12698,6 @@
    "item_no": 1,
    "court": "고양지원",
    "auction_id": "C20IQMMM",
-   "bidding_date": "2026-12-15",
-   "category": "아파트"
-  },
-  {
-   "key": "2026타경61048[1]",
-   "case": "2026타경61048",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C31SNZRZ",
    "bidding_date": "2026-12-15",
    "category": "아파트"
   },
@@ -12942,6 +12789,15 @@
    "court": "고양지원",
    "auction_id": "C05MMROL",
    "bidding_date": "2027-01-19",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경61426[1]",
+   "case": "2026타경61426",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C73EVNAZ",
+   "bidding_date": "2026-12-16",
    "category": "아파트"
   },
   {
@@ -13098,15 +12954,6 @@
    "category": "아파트"
   },
   {
-   "key": "2026타경61690[1]",
-   "case": "2026타경61690",
-   "item_no": 1,
-   "court": "고양지원",
-   "auction_id": "C22EVNWP",
-   "bidding_date": "2026-12-23",
-   "category": "아파트"
-  },
-  {
    "key": "2026타경61726[1]",
    "case": "2026타경61726",
    "item_no": 1,
@@ -13184,6 +13031,15 @@
    "item_no": 1,
    "court": "고양지원",
    "auction_id": "C96IGUMV",
+   "bidding_date": "2026-12-23",
+   "category": "아파트"
+  },
+  {
+   "key": "2026타경62058[1]",
+   "case": "2026타경62058",
+   "item_no": 1,
+   "court": "고양지원",
+   "auction_id": "C39OFDPE",
    "bidding_date": "2026-12-23",
    "category": "아파트"
   },
