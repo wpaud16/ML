@@ -335,6 +335,25 @@
   },
   "soon_sent": "2026-11-27"
  },
+ "https://community.samsung.com/kr/conversations/a08e1a/12/6b1f5b46a00c6b400cfb8358": {
+  "deadline": null,
+  "first": "2026-12-16",
+  "item": {
+   "announce": "즉석 확인",
+   "checked": false,
+   "condition": "삼성 멤버스 이용자, 소진 시 종료",
+   "deadline": null,
+   "entry": "app",
+   "how": "삼성 멤버스 앱에서 약관 동의 후 스크래치(즉석 당첨)",
+   "kind": "기업",
+   "org": "삼성전자",
+   "prize": "BBQ 치킨 10명, 신세계 1만원 30명, GS25 5천원 100명, 메가커피 1,500명",
+   "start": "2026-12-14",
+   "title": "삼성 멤버스 12월 스크래치 이벤트",
+   "url": "https://community.samsung.com/kr/conversations/a08e1a/12/6b1f5b46a00c6b400cfb8358",
+   "winners": 1640
+  }
+ },
  "https://community.samsung.com/kr/conversations/samsung-members/12/6b0e2a0d4bc9bc1753b7860e": {
   "deadline": null,
   "first": "2026-12-13",
@@ -1141,6 +1160,25 @@
    "winners": 100
   },
   "soon_sent": "2026-12-04"
+ },
+ "https://foxcg.com/2027-bank-calendar-how-to-get": {
+  "deadline": "2026-12-27",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "2026-12-30",
+   "checked": false,
+   "condition": "우리WON뱅킹 앱",
+   "deadline": "2026-12-27",
+   "entry": "app",
+   "how": "우리WON뱅킹 앱 이벤트에서 응모",
+   "kind": "금융",
+   "org": "우리은행",
+   "prize": "2027년 달력 5,000명",
+   "start": "2026-12-01",
+   "title": "2027 신년달력 나눔이벤트",
+   "url": "https://foxcg.com/2027-bank-calendar-how-to-get/",
+   "winners": 5000
+  }
  },
  "https://happyedu.moe.go.kr": {
   "deadline": "2026-12-31",
@@ -2177,6 +2215,25 @@
    "winners": 200000
   }
  },
+ "https://supple.kr/news/cmxe30a6efr6tdgw0bdg787x1": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-16",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "WKBL 로그인",
+   "deadline": "2026-12-20",
+   "entry": "login",
+   "how": "WKBL 홈페이지·앱에서 1일 1회 투표",
+   "kind": "스포츠",
+   "org": "WKBL",
+   "prize": "스마트워치 1명, 블루투스 이어폰 2명, 피자 교환권 10명",
+   "start": "2026-12-09",
+   "title": "WKBL 여자프로농구 올스타 팬 투표",
+   "url": "https://supple.kr/news/cmxe30a6efr6tdgw0bdg787x1",
+   "winners": 13
+  }
+ },
  "https://survey.gg.go.kr/app/cscenter/view.do": {
   "deadline": "2026-12-20",
   "first": "2026-12-06",
@@ -2255,6 +2312,25 @@
    "winners": 100
   },
   "soon_sent": "2026-12-12"
+ },
+ "https://thevaluenews.co.kr/news/204155": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-16",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "NH올원뱅크 이용",
+   "deadline": "2026-12-31",
+   "entry": "app",
+   "how": "NH올원뱅크에서 경품 응모 및 격려 메시지 댓글",
+   "kind": "금융",
+   "org": "NH농협은행",
+   "prize": "반클리프 펜던트, 골드바 3돈, 닌텐도 스위치2, 투썸 스초생, 메가커피 라떼 등 2,026명",
+   "start": null,
+   "title": "올원 연말 감사제",
+   "url": "https://thevaluenews.co.kr/news/204155",
+   "winners": 2026
+  }
  },
  "https://timeetf.co.kr/board/board.php": {
   "deadline": "2026-12-15",
@@ -2375,6 +2451,26 @@
   },
   "soon_sent": "2026-11-29"
  },
+ "https://web1.gg.go.kr/contents/contents.do": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "개별 통보",
+   "checked": true,
+   "condition": "선착순, 1인 1회",
+   "deadline": "2026-12-18",
+   "entry": "form",
+   "how": "홈페이지 오류를 찾아 캡처와 함께 구글폼 등록",
+   "kind": "공공기관",
+   "org": "경기도",
+   "prize": "네이버페이 5,000원권 777명(선착순)",
+   "start": "2026-12-07",
+   "title": "경기도청 홈페이지 오류찾기 이벤트",
+   "url": "https://web1.gg.go.kr/contents/contents.do?ciIdx=987470&menuId=1534370",
+   "winners": 777
+  },
+  "soon_sent": "2026-12-16"
+ },
  "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php": {
   "deadline": "2026-12-18",
   "first": "2026-12-01",
@@ -2394,6 +2490,25 @@
    "winners": 13
   },
   "soon_sent": "2026-12-15"
+ },
+ "https://welfare.dobong.go.kr/dobongBokji/pgm/progrmReqst/view.do": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "2026년 12월 4주 차",
+   "checked": true,
+   "condition": "도봉구민 또는 생활권자 신규 인증회원",
+   "deadline": "2026-12-20",
+   "entry": "app",
+   "how": "앱 설치·회원가입 후 도봉구민/생활권자 인증 신청",
+   "kind": "공공기관",
+   "org": "서울 도봉구",
+   "prize": "모바일 상품권 5,000원 500명",
+   "start": "2026-11-30",
+   "title": "탄소공감마일리지 이벤트 (1차)",
+   "url": "https://welfare.dobong.go.kr/dobongBokji/pgm/progrmReqst/view.do?menuNo=200086&reqstId=580",
+   "winners": 500
+  }
  },
  "https://wonju.go.kr/survey/survey_write/IspOuJaR": {
   "deadline": null,
@@ -2844,6 +2959,25 @@
   },
   "soon_sent": "2026-11-29"
  },
+ "https://www.hyundai.com/kr/ko/event/event-hyundai-avante-free-test-drive-pass-2612": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "12월 4주차",
+   "checked": true,
+   "condition": "전시장 방문, ID당 1회, 보험·주행요금 별도",
+   "deadline": "2026-12-20",
+   "entry": "login",
+   "how": "현대자동차 전시장 방문 후 QR코드로 응모",
+   "kind": "기업",
+   "org": "현대자동차",
+   "prize": "G car 아반떼 8시간 무료 시승권 600명",
+   "start": "2026-12-01",
+   "title": "디 올 뉴 아반떼 무료 시승권 이벤트",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-avante-free-test-drive-pass-2612",
+   "winners": 600
+  }
+ },
  "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event": {
   "deadline": "2026-12-21",
   "first": "2026-11-30",
@@ -2941,6 +3075,26 @@
    "winners": 500
   },
   "soon_sent": "2026-12-04"
+ },
+ "https://www.instagram.com/p/DdF0gY7DHm_": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "2026-12-23 DM",
+   "checked": true,
+   "condition": "할리스몰 회원가입",
+   "deadline": "2026-12-18",
+   "entry": "sns",
+   "how": "@hollys_mall 팔로우 및 응원 댓글 작성",
+   "kind": "유통·쇼핑",
+   "org": "할리스몰",
+   "prize": "할리스몰 적립금 10명",
+   "start": "2026-09-10",
+   "title": "할리스몰 D-100 팔로우 응원 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DdF0gY7DHm_/",
+   "winners": 10
+  },
+  "soon_sent": "2026-12-16"
  },
  "https://www.instagram.com/p/Df1MXpjA1SC": {
   "deadline": "2026-11-24",
@@ -3340,6 +3494,25 @@
    "winners": 40
   },
   "soon_sent": "2026-11-27"
+ },
+ "https://www.instagram.com/p/DfEQrBLNse8": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "2026-12-28",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-20",
+   "entry": "sns",
+   "how": "인스타그램 팔로우·좋아요 후 공감 장면과 부모님 이야기 댓글",
+   "kind": "공공기관",
+   "org": "대한민국 정부(gov_korea)",
+   "prize": "백화점 상품권 3만원 10명, 베이커리 교환권 5천원 40명",
+   "start": "2026-10-29",
+   "title": "〈우리 아빠는〉 영상 댓글 이벤트",
+   "url": "https://www.instagram.com/p/DfEQrBLNse8/",
+   "winners": 50
+  }
  },
  "https://www.instagram.com/p/DfN-IfDk5c3": {
   "deadline": "2026-11-27",
@@ -4781,6 +4954,25 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://www.instagram.com/p/DgpM4dRymJ8": {
+  "deadline": "2026-12-20",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "2026-12-24",
+   "checked": true,
+   "condition": "인스타그램 계정",
+   "deadline": "2026-12-20",
+   "entry": "sns",
+   "how": "@xi.beyond_a 팔로우 후 크리스마스 소원 댓글",
+   "kind": "기업",
+   "org": "GS건설(자이)",
+   "prize": "투썸플레이스 모바일 상품권 1만원 20명",
+   "start": "2026-12-07",
+   "title": "HEY, XI. 크리스마스 소원을 들어줘! EVENT",
+   "url": "https://www.instagram.com/p/DgpM4dRymJ8/",
+   "winners": 20
+  }
+ },
  "https://www.instagram.com/p/Dgq4dWSh0JK": {
   "deadline": "2026-12-13",
   "first": "2026-12-12",
@@ -5392,6 +5584,26 @@
    "winners": null
   },
   "soon_sent": "2026-12-15"
+ },
+ "https://www.ktc.go.kr/noticeView.do": {
+  "deadline": "2026-12-18",
+  "first": "2026-12-16",
+  "item": {
+   "announce": "12월 중 개별 통보",
+   "checked": true,
+   "condition": "최근 1년 이내 무역위원회 홈페이지 이용자",
+   "deadline": "2026-12-18",
+   "entry": "form",
+   "how": "온라인 설문 응답",
+   "kind": "공공기관",
+   "org": "산업통상부 무역위원회",
+   "prize": "모바일 상품권 1만원 150명",
+   "start": "2026-12-07",
+   "title": "2026년 홈페이지 만족도 설문조사 이벤트",
+   "url": "https://www.ktc.go.kr/noticeView.do?bbsId=313&menuId=23",
+   "winners": 150
+  },
+  "soon_sent": "2026-12-16"
  },
  "https://www.lexus.co.kr/content/2026-nov-test-drive": {
   "deadline": "2026-11-30",
@@ -6055,6 +6267,25 @@
    "title": "올원 연말 감사제",
    "url": "https://www.srtimes.kr/news/articleView.html?idxno=219787",
    "winners": 2026
+  }
+ },
+ "https://www.starnewskorea.com/sports/2026/12/14/2026121410132763316": {
+  "deadline": "2026-12-27",
+  "first": "2026-12-16",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": "KBL 로그인",
+   "deadline": "2026-12-27",
+   "entry": "login",
+   "how": "KBL 홈페이지·앱에서 후보 중 7명 투표(1일 1회)",
+   "kind": "스포츠",
+   "org": "KBL",
+   "prize": "티빙 이용권, KBL 30주년 인형, 올스타 기념구 등",
+   "start": "2026-12-14",
+   "title": "2026-2027 KCC 프로농구 올스타전 팬 투표",
+   "url": "https://www.starnewskorea.com/sports/2026/12/14/2026121410132763316",
+   "winners": null
   }
  },
  "https://www.thesool.com/front/publication/M000000065/view.do": {
