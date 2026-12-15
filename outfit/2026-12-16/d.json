@@ -1,0 +1,153 @@
+{
+ "date": "12월 16일 (수)",
+ "tmin": "4",
+ "tmax": "6",
+ "sky": "🌧 비",
+ "sub": "일교차 2°",
+ "rain_title": "☔ 오늘 비 — 보통 비",
+ "rain": [
+  [
+   "시작",
+   "오전 9시"
+  ],
+  [
+   "그침",
+   "자정 넘어서까지"
+  ],
+  [
+   "예상 강수량",
+   "약 12.5mm (강동구)"
+  ],
+  [
+   "예상 수준",
+   "보통 비 → 우산 필수"
+  ]
+ ],
+ "level": "보통 비",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 4,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": 4,
+   "icon": "🌦",
+   "rain": true
+  },
+  {
+   "h": 12,
+   "t": 6,
+   "icon": "🌦",
+   "rain": true
+  },
+  {
+   "h": 15,
+   "t": 6,
+   "icon": "🌦",
+   "rain": true
+  },
+  {
+   "h": 18,
+   "t": 5,
+   "icon": "🌦",
+   "rain": true
+  },
+  {
+   "h": 21,
+   "t": 4,
+   "icon": "🌦",
+   "rain": true
+  }
+ ],
+ "guide": "<b>아침 4°, 낮 6°.</b> 하루 종일 기온 차가 크지 않아요. 오전부터 비 — <b>우산</b> 챙기세요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "피코트 + 크림 터틀넥",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "터틀넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "피코트 · 네이비",
+     "color": "#2B3247",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "더비 슈즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "피코트는 단추 잠그면 더 단정해요. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "navy peacoat cream turtleneck charcoal trousers men winter outfit smart casual"
+  },
+  {
+   "title": "카멜 더플코트 + 중청 데님",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "케이블 니트 · 네이비",
+     "color": "#2B3247",
+     "role": "top"
+    },
+    {
+     "name": "더플코트 · 카멜",
+     "color": "#A88456",
+     "role": "outer"
+    },
+    {
+     "name": "와이드 데님 · 중청",
+     "color": "#5B76A0",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "토글은 위 하나만 풀기. 두꺼운 니트라 바지는 슬림하게. 비 소식 — 우산 챙기기.",
+   "pin": "camel duffle coat navy cable knit sweater medium wash wide jeans men winter outfit street style"
+  },
+  {
+   "title": "오트밀 울 코트 + 카키 코듀로이 팬츠",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 카멜",
+     "color": "#A88456",
+     "role": "top"
+    },
+    {
+     "name": "싱글 울 코트 · 오트밀",
+     "color": "#D9CDB8",
+     "role": "outer"
+    },
+    {
+     "name": "코듀로이 팬츠 · 카키",
+     "color": "#7B7553",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "무릎 위 기장, 단추 열고 걸치기. 니트 밑단은 접지 않고 그대로. 비 소식 — 우산 챙기기.",
+   "pin": "oatmeal wool overcoat camel crewneck sweater khaki corduroy pants men winter outfit korean style"
+  }
+ ]
+}
