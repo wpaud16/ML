@@ -7,6 +7,8 @@ WD = '월화수목금토일'
 DAYS = {1: '등 + 이두', 2: '하체 + 측면어깨', 3: '가슴 + 삼두', 4: '유산소'}
 FIXED = ('큐티', '독서 30분')
 WORK_RE = re.compile(r'^운동:\s*(.+?)\s*\(Day\s*(\d)\)')
+THINK = '생각해보자'   # 2026-12-16 사용자: 날짜 섹션 맨 아래 HEADING_4 + 번호 목록, 매일 그대로 이월 (해결된 건 사용자가 말하면 뺌)
+NUMBERED = 'NUMBERED_DECIMAL_ALPHA_ROMAN'
 
 
 def label_of(d):
@@ -32,14 +34,27 @@ def paragraphs(doc):
 def sections(paras):
     """Daily 아래 H3 날짜 섹션들 (최신순)."""
     i = next(k for k, p in enumerate(paras) if p['style'] == 'HEADING_1' and p['text'].strip() == 'Daily')
-    daily, secs, cur = paras[i], [], None
+    daily, secs, cur, sub = paras[i], [], None, None
     for p in paras[i + 1:]:
         if p['style'] == 'HEADING_1':
             break
         if p['style'] == 'HEADING_3':
-            cur = dict(label=p['text'].strip(), head=p, items=[], memos=[]); secs.append(cur)
-        elif cur and p['style'] == 'NORMAL_TEXT' and p['text'].strip():
-            (cur['items'] if p['bullet'] else cur['memos']).append(p)
+            cur = dict(label=p['text'].strip(), head=p, items=[], memos=[], think=[], think_head=None, last=p); secs.append(cur)
+            sub = None
+            continue
+        if not cur or p['style'] == 'HEADING_2':
+            continue
+        if p['style'] == 'HEADING_4':
+            sub = 'think' if p['text'].strip() == THINK else None
+            if sub:
+                cur['think_head'] = p
+            cur['last'] = p
+        elif p['style'] == 'NORMAL_TEXT' and p['text'].strip():
+            if sub == 'think':
+                cur['think'].append(p)      # '생각해보자' 아래 번호 목록 → 할 일로 세지 않음
+            else:
+                (cur['items'] if p['bullet'] else cur['memos']).append(p)
+            cur['last'] = p
     month = next((p for p in paras[i + 1:] if p['style'] == 'HEADING_2'), None)
     return daily, month, secs
 
@@ -106,13 +121,21 @@ def plan(today, write=False):
     res['yesterday'] = y
     res['done_n'], res['carry_n'] = len(others_prev) - len(carry), len(carry)
 
+    # 생각해보자: 가장 최근에 그 제목이 있던 섹션의 목록을 그대로 (완료 표시와 상관없이 이월)
+    src = next((s for s in secs if s['think_head'] and s is not cur), None)
+    think = [p['text'].strip() for p in src['think']] if src else []
+    if cur and cur['think_head']:
+        think = [p['text'].strip() for p in cur['think']]
+
     if items is None:                               # 새로 만들 섹션
         work = f'운동: {DAYS[day]} (Day {day})'
         items = [work, *FIXED, *carry]
         if write:
-            _insert(doc, daily, month, today, label, items)
+            _insert(doc, daily, month, today, label, items, think)
             _verify(today, items, res)
     else:
+        if write and not cur['think_head'] and src:   # 오늘 섹션은 있는데 생각해보자가 없음 → 맨 아래에 붙임
+            _insert_think(cur['last']['end'], think)
         w = next((t for t in items if WORK_RE.match(t)), None)
         day = int(WORK_RE.match(w).group(2)) if w else day
         missing = [f for f in FIXED if f not in items]
@@ -126,11 +149,13 @@ def plan(today, write=False):
     res['items'] = items
     res['todos'] = [t for t in items if not WORK_RE.match(t) and t not in FIXED]
     res['meal'] = meal(prev)
+    res['think'] = think
     return res
 
 
-def _style_reqs(start, texts, heads):
-    """start부터 들어간 문단들 스타일 지정. heads = {문단번호: 'HEADING_2'|'HEADING_3'}."""
+def _style_reqs(start, texts, heads, numbered=()):
+    """start부터 들어간 문단들 스타일 지정. heads = {문단번호: 'HEADING_2'|'HEADING_3'|'HEADING_4'}.
+    본문 문단은 체크박스, numbered 에 든 문단번호는 번호 목록 (연속 구간별로 따로 만든다)."""
     reqs, pos, body = [], start, []
     end_all = start + sum(len(t) + 1 for t in texts)
     reqs.append({'updateTextStyle': {'range': {'startIndex': start, 'endIndex': end_all - 1},
@@ -141,28 +166,42 @@ def _style_reqs(start, texts, heads):
         st = heads.get(k, 'NORMAL_TEXT')
         ps = {'namedStyleType': st}
         fields = 'namedStyleType'
-        if st == 'HEADING_3':
+        if st in ('HEADING_3', 'HEADING_4'):
             ps['keepWithNext'] = True; fields += ',keepWithNext'
         if st == 'NORMAL_TEXT':
             ps['indentStart'] = {'magnitude': 0, 'unit': 'PT'}; ps['indentFirstLine'] = {'magnitude': 0, 'unit': 'PT'}
             fields += ',indentStart,indentFirstLine'
-            body.append(r)
+            preset = NUMBERED if k in numbered else 'BULLET_CHECKBOX'
+            if body and body[-1][1] == preset and body[-1][0]['endIndex'] == r['startIndex']:
+                body[-1][0]['endIndex'] = r['endIndex']
+            else:
+                body.append([dict(r), preset])
         reqs.append({'updateParagraphStyle': {'range': r, 'paragraphStyle': ps, 'fields': fields}})
         pos += len(t) + 1
-    if body:
-        reqs.append({'createParagraphBullets': {'range': {'startIndex': body[0]['startIndex'], 'endIndex': body[-1]['endIndex'] - 1},
-                                                'bulletPreset': 'BULLET_CHECKBOX'}})
+    for r, preset in body:
+        reqs.append({'createParagraphBullets': {'range': {'startIndex': r['startIndex'], 'endIndex': r['endIndex'] - 1},
+                                                'bulletPreset': preset}})
     return reqs
 
 
-def _insert(doc, daily, month, today, label, items):
+def _insert(doc, daily, month, today, label, items, think=()):
     mlabel = f'{today.year}년 {today.month}월'
     if month and month['text'].strip() == mlabel:
         at, texts, heads = month['end'], [label, *items], {0: 'HEADING_3'}
     else:
         at, texts, heads = daily['end'], [mlabel, label, *items], {0: 'HEADING_2', 1: 'HEADING_3'}
-    reqs = [{'insertText': {'location': {'index': at}, 'text': '\n'.join(texts) + '\n'}}] + _style_reqs(at, texts, heads)
+    heads[len(texts)] = 'HEADING_4'            # 섹션 맨 아래 '생각해보자' (항목 없어도 제목은 남김)
+    numbered = set(range(len(texts) + 1, len(texts) + 1 + len(think)))
+    texts = [*texts, THINK, *think]
+    reqs = [{'insertText': {'location': {'index': at}, 'text': '\n'.join(texts) + '\n'}}] + _style_reqs(at, texts, heads, numbered)
     g.doc_update(DOC, reqs, doc['revisionId'])
+
+
+def _insert_think(at, think):
+    texts = [THINK, *think]
+    reqs = [{'insertText': {'location': {'index': at}, 'text': '\n'.join(texts) + '\n'}}] + \
+        _style_reqs(at, texts, {0: 'HEADING_4'}, set(range(1, len(texts))))
+    g.doc_update(DOC, reqs)
 
 
 def _insert_items_after(at, texts):
@@ -197,10 +236,17 @@ def render(r):
     h += f'<div style="font-size:12px;color:#777;margin-top:4px">{html.escape(HOME_WORKOUT)}</div>'
     h += '<ol style="padding-left:22px;line-height:1.6">' + ''.join(f'<li style="margin-bottom:4px">{html.escape(t)}</li>' for t in r['todos']) + '</ol>'
     h += f'<div style="{g_}">어제 완료: {r["done_n"]}개 / 이월: {r["carry_n"]}개</div>'
+    th = r.get('think') or []
+    if th:
+        h += ('<div style="font-weight:bold;font-size:15px;margin-top:16px">💭 생각해보자</div>'
+              '<ol style="padding-left:22px;line-height:1.6;margin-top:6px">'
+              + ''.join(f'<li style="margin-bottom:4px">{html.escape(x)}</li>' for x in th) + '</ol>')
     t = (f'✅ 오늘의 할 일 · {r["label"]}\n🍽 식사 가능: {r["meal"]["ok"]}부터 ({r["meal"]["note"]})\n'
          f'💪 오늘 운동: {DAYS[r["day"]]} (Day {r["day"]}) · 다음: {DAYS[nd]}\n🙏 큐티 15분 (밤 10시)\n📚 독서 30분 — 지금 읽는 책: 경매 책\n')
     if yy:
         t += f'어제 루틴: 운동 {ok("운동")} · 큐티 {ok("큐티")} · 독서 {ok("독서")}\n'
     t += HOME_WORKOUT + '\n'
     t += '\n' + '\n'.join(f'{i}. {x}' for i, x in enumerate(r['todos'], 1)) + f'\n\n어제 완료: {r["done_n"]}개 / 이월: {r["carry_n"]}개'
+    if th:
+        t += '\n\n💭 생각해보자\n' + '\n'.join(f'{i}. {x}' for i, x in enumerate(th, 1))
     return h, t
