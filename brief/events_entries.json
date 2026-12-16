@@ -134,7 +134,7 @@
   "announce": "2026-12-04",
   "where": "문자(추첨 12/1~12/4)",
   "status": "pending",
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -176,7 +176,7 @@
   "announce": "2026-12-14",
   "where": "개별 문자",
   "status": "pending",
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -372,7 +372,7 @@
   "announce": "2026-12-16",
   "where": "당첨자 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -386,7 +386,7 @@
   "announce": "2026-12-04",
   "where": "유튜브 고정댓글",
   "status": "pending",
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -400,7 +400,7 @@
   "announce": "2026-12-16",
   "where": "폼에 적은 이메일로 개별 안내 · 질병관리청 블로그 공지",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -568,7 +568,7 @@
   "announce": "2026-12-17",
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -582,7 +582,7 @@
   "announce": "2026-12-17",
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
@@ -624,7 +624,7 @@
   "announce": "2026-12-14",
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
-  "checked": "2026-12-15",
+  "checked": "2026-12-17",
   "result_url": null,
   "note": null,
   "reported": false
