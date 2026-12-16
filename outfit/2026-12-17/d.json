@@ -1,0 +1,153 @@
+{
+ "date": "12월 17일 (목)",
+ "tmin": "3",
+ "tmax": "6",
+ "sky": "🌦 이슬비",
+ "sub": "일교차 3°",
+ "rain_title": "☔ 오늘 비 — 보통 비",
+ "rain": [
+  [
+   "시작",
+   "새벽 0시"
+  ],
+  [
+   "그침",
+   "오전 8시쯤"
+  ],
+  [
+   "예상 강수량",
+   "약 5.7mm (강동구)"
+  ],
+  [
+   "예상 수준",
+   "보통 비 → 우산 필수"
+  ]
+ ],
+ "level": "보통 비",
+ "hourly": [
+  {
+   "h": 6,
+   "t": 4,
+   "icon": "🌦",
+   "rain": true
+  },
+  {
+   "h": 9,
+   "t": 3,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 5,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 6,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 5,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": 4,
+   "icon": "⛅",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 3°, 낮 6°.</b> 하루 종일 기온 차가 크지 않아요. 새벽부터 비 — <b>우산</b> 챙기세요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "봄버 재킷 + 크림 니트",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "봄버 재킷 · 올리브",
+     "color": "#5E6146",
+     "role": "outer"
+    },
+    {
+     "name": "와이드 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "봄버는 허리선 기장, 니트 밑단이 살짝 보이게. 비 소식 — 어두운 하의·우산 챙기기.",
+   "pin": "olive bomber jacket cream crewneck sweater charcoal trousers men winter outfit street style"
+  },
+  {
+   "title": "카키 숏 패딩 + 올리브 카고 팬츠",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "케이블 니트 · 네이비",
+     "color": "#2B3247",
+     "role": "top"
+    },
+    {
+     "name": "숏 패딩 · 카키",
+     "color": "#7B7553",
+     "role": "outer"
+    },
+    {
+     "name": "카고 팬츠 · 올리브",
+     "color": "#5E6146",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "엉덩이 위 기장, 바지는 넉넉하게. 두꺼운 니트라 바지는 슬림하게. 비 소식 — 우산 챙기기.",
+   "pin": "khaki short puffer jacket navy cable knit sweater olive cargo pants men winter outfit korean style"
+  },
+  {
+   "title": "카멜 피코트 + 중청 데님",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "하프집 니트 · 포레스트그린",
+     "color": "#2F4A3A",
+     "role": "top"
+    },
+    {
+     "name": "피코트 · 카멜",
+     "color": "#A88456",
+     "role": "outer"
+    },
+    {
+     "name": "스트레이트 데님 · 중청",
+     "color": "#5B76A0",
+     "role": "bottom"
+    },
+    {
+     "name": "첼시 부츠 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "단추 잠그면 더 단정해요. 지퍼는 쇄골까지만 내려서. 포인트 색은 포레스트그린 하나 — 나머지는 차분하게. 비 소식 — 우산 챙기기.",
+   "pin": "camel peacoat forest green half zip sweater medium wash jeans men winter outfit smart casual"
+  }
+ ]
+}
