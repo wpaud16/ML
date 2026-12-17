@@ -1,0 +1,147 @@
+{
+ "date": "12월 18일 (금)",
+ "tmin": "-3",
+ "tmax": "3",
+ "sky": "⛅ 구름 많음",
+ "sub": "일교차 6°",
+ "rain_title": "☀️ 오늘 비·눈 소식 없음",
+ "rain": [
+  [
+   "오늘",
+   "비·눈 소식 없음"
+  ]
+ ],
+ "level": "없음",
+ "hourly": [
+  {
+   "h": 6,
+   "t": -1,
+   "icon": "☀️",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": -2,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": 0,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 2,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": 0,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": -2,
+   "icon": "🌤",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 -3°, 낮 3°.</b> 하루 종일 기온 차가 크지 않아요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "울 코트 + 경량 패딩 레이어드",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "터틀넥 니트 · 크림",
+     "color": "#E8E1D0",
+     "role": "top"
+    },
+    {
+     "name": "경량 패딩 조끼 · 블랙",
+     "color": "#242424",
+     "role": "outer"
+    },
+    {
+     "name": "울 코트 · 차콜",
+     "color": "#45474B",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 그레이",
+     "color": "#A9A9A6",
+     "role": "bottom"
+    },
+    {
+     "name": "더비 슈즈 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "코트 안에 패딩 조끼로 보온, 겉은 깔끔하게.",
+   "pin": "black puffer vest charcoal wool overcoat cream turtleneck men winter outfit street style"
+  },
+  {
+   "title": "올리브 다운 파카 + 차콜 기모 이지팬츠",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "케이블 니트 · 오트밀",
+     "color": "#D9CDB8",
+     "role": "top"
+    },
+    {
+     "name": "다운 파카 · 올리브",
+     "color": "#5E6146",
+     "role": "outer",
+     "type": "coat"
+    },
+    {
+     "name": "기모 이지팬츠 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 그레이",
+     "color": "#A9A9A6",
+     "role": "shoes"
+    }
+   ],
+   "tip": "후드는 바람 불 때만 쓰기. 두꺼운 니트라 바지는 슬림하게.",
+   "pin": "olive down parka oatmeal cable knit sweater charcoal relaxed pants men winter outfit smart casual"
+  },
+  {
+   "title": "카멜 울 코트 + 차콜 기모 슬랙스",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "후드 스웻셔츠 · 블랙",
+     "color": "#242424",
+     "role": "top"
+    },
+    {
+     "name": "싱글 울 코트 · 카멜",
+     "color": "#A88456",
+     "role": "outer"
+    },
+    {
+     "name": "기모 슬랙스 · 차콜",
+     "color": "#45474B",
+     "role": "bottom"
+    },
+    {
+     "name": "레더 스니커즈 · 화이트",
+     "color": "#ECEBE6",
+     "role": "shoes"
+    }
+   ],
+   "tip": "무릎 위 기장, 단추 열고 걸치기. 후드는 겉옷 깃 밖으로 꺼내기. 후드+코트·블레이저는 후드를 깃 밖으로 — 하의는 단정하게 잡아 주기.",
+   "pin": "camel wool overcoat black hoodie charcoal trousers men winter outfit clean"
+  }
+ ]
+}
