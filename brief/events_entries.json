@@ -133,10 +133,10 @@
   "entered": "2026-11-20",
   "announce": "2026-12-04",
   "where": "문자(추첨 12/1~12/4)",
-  "status": "pending",
-  "checked": "2026-12-17",
+  "status": "manual",
+  "checked": "2026-12-19",
   "result_url": null,
-  "note": null,
+  "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
   "reported": false
  },
  {
@@ -176,7 +176,7 @@
   "announce": "2026-12-14",
   "where": "개별 문자",
   "status": "pending",
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -232,7 +232,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -246,7 +246,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -260,7 +260,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -316,7 +316,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -330,7 +330,7 @@
   "announce": null,
   "where": "유튜브 댓글·개별 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -372,7 +372,7 @@
   "announce": "2026-12-16",
   "where": "당첨자 연락",
   "status": "pending",
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -385,10 +385,10 @@
   "entered": "2026-11-25",
   "announce": "2026-12-04",
   "where": "유튜브 고정댓글",
-  "status": "pending",
-  "checked": "2026-12-17",
+  "status": "manual",
+  "checked": "2026-12-19",
   "result_url": null,
-  "note": null,
+  "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
   "reported": false
  },
  {
@@ -399,10 +399,10 @@
   "entered": "2026-11-26",
   "announce": "2026-12-16",
   "where": "폼에 적은 이메일로 개별 안내 · 질병관리청 블로그 공지",
-  "status": "pending",
-  "checked": "2026-12-17",
-  "result_url": null,
-  "note": null,
+  "status": "manual",
+  "checked": "2026-12-19",
+  "result_url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do?notice_sn=282",
+  "note": "명단이 이미지라 직접 확인이 필요해요",
   "reported": false
  },
  {
@@ -414,7 +414,7 @@
   "announce": null,
   "where": "영상 댓글로 발표",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -442,7 +442,7 @@
   "announce": null,
   "where": "추첨 후 개별 지급(네이버페이)",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -456,7 +456,7 @@
   "announce": null,
   "where": "12월 중 착한가격업소 누리집 공지 · 문자 쿠폰",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -470,7 +470,7 @@
   "announce": null,
   "where": "당첨자 개별 연락",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -498,7 +498,7 @@
   "announce": null,
   "where": "추첨 후 기프티콘 문자",
   "status": "pending",
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -512,7 +512,7 @@
   "announce": "2026-12-18",
   "where": "12월 중 개별 연락",
   "status": "pending",
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -540,7 +540,7 @@
   "announce": "2026-12-18",
   "where": "영상 댓글로 발표",
   "status": "pending",
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -596,7 +596,7 @@
   "announce": "2026-12-18",
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -624,7 +624,7 @@
   "announce": "2026-12-14",
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -638,7 +638,7 @@
   "announce": null,
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
-  "checked": null,
+  "checked": "2026-12-19",
   "result_url": null,
   "note": null,
   "reported": false
@@ -831,6 +831,62 @@
   "org": "문화체육관광부",
   "url": "https://form.naver.com/response/4xuXAnzHhCB",
   "entered": "2026-12-18",
+  "announce": null,
+  "where": "폼에 적은 연락처로 개별 연락",
+  "status": "pending",
+  "checked": null,
+  "result_url": null,
+  "note": null,
+  "reported": false
+ },
+ {
+  "key": "https://form.naver.com/response/HV3TcuT41Cz",
+  "title": "2026 나만의 전시 어워즈",
+  "org": "국립현대미술관",
+  "url": "https://form.naver.com/response/HV3TcuT41Cz",
+  "entered": "2026-12-19",
+  "announce": null,
+  "where": "폼에 적은 연락처로 개별 연락",
+  "status": "pending",
+  "checked": null,
+  "result_url": null,
+  "note": null,
+  "reported": false
+ },
+ {
+  "key": "https://form.naver.com/response/6HNYBNx9kx1",
+  "title": "제주 관광 데이터 한 판 퀴즈",
+  "org": "제주관광공사",
+  "url": "https://form.naver.com/response/6HNYBNx9kx1",
+  "entered": "2026-12-19",
+  "announce": null,
+  "where": "폼에 적은 연락처로 개별 연락",
+  "status": "pending",
+  "checked": null,
+  "result_url": null,
+  "note": null,
+  "reported": false
+ },
+ {
+  "key": "https://form.naver.com/response/IT7o18tHJUg",
+  "title": "한국소비자원 국정과제 국민체감도 조사",
+  "org": "한국소비자원",
+  "url": "https://form.naver.com/response/IT7o18tHJUg",
+  "entered": "2026-12-19",
+  "announce": null,
+  "where": "폼에 적은 연락처로 개별 연락",
+  "status": "pending",
+  "checked": null,
+  "result_url": null,
+  "note": null,
+  "reported": false
+ },
+ {
+  "key": "https://form.naver.com/response/AfJ4VwFUBhq",
+  "title": "해양환경 온라인 교육센터 설문",
+  "org": "해양환경공단",
+  "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+  "entered": "2026-12-19",
   "announce": null,
   "where": "폼에 적은 연락처로 개별 연락",
   "status": "pending",
