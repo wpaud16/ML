@@ -318,6 +318,7 @@ def update_results(today):
         r = it.get('risk') or {}
         if r.get('decision') == 'hide': return True
         if it.get('appr_vs_sise') is not None and it['appr_vs_sise'] < 0.6: return True
+        if bigo_hard((it.get('court_list') or {}).get('bigo')): return True   # 법원 물건비고 (2026-12-18)
         return any(any(h in w for h in HARD_KW + ['지분경매']) for w in (it.get('warnings') or []) + (r.get('keywords') or []))
     for (k, bd), it in list(last_pred.items()):
         if excluded(it):
@@ -402,10 +403,21 @@ def update_results(today):
 HARD_KW = ['지분', '유치권', '법정지상권', '별도등기', '대지권', '건물만', '토지제외']   # 대지권 없음/미등기·건물만 매각 포함 (2026-11-03)   # 요약으로 확인할 수 없는 특수물건 → 숨김
 
 
-def risk_check(keyword, appr_vs_sise, rights):
-    """decision: show / check(키워드와 요약이 다름 → 확인 필요) / hide(둘 다 경고 또는 특수물건)."""
+# 법원 물건비고는 문장이라 매각 조건 문구만 본다 ('대지권 미등기이나 매각가격에 포함', '대지지분은 ○분의 ○' 같은 설명은 안 걸리게)
+BIGO_HARD = {'지분': r'지분\s*(?:일괄\s*)?(?:매각|경매|만)', '유치권': r'유치권', '법정지상권': r'법정지상권',
+             '건물만': r'건물만\s*(?:매각|경매)', '토지제외': r'토지\s*(?:는\s*)?제외'}
+
+
+def bigo_hard(bigo):
+    return [n for n, pat in BIGO_HARD.items() if re.search(pat, bigo or '')]
+
+
+def risk_check(keyword, appr_vs_sise, rights, bigo=None):
+    """decision: show / check(키워드와 요약이 다름 → 확인 필요) / hide(둘 다 경고 또는 특수물건).
+    bigo: 법원 물건비고 (court_list). 리치고 키워드가 비어도 법원이 '지분매각' 등으로 적었으면 숨김 (2026-12-18, 2026타경100973 누락)."""
     kw = [k.strip() for k in (keyword or '').split(',') if k.strip()]
     hard = [k for k in kw if any(h in k for h in HARD_KW)]
+    hard += ['법원비고:' + h for h in bigo_hard(bigo) if not any(h in k for k in hard)]
     r = rights or {}
     known = bool(r.get('hasRegistryData'))
     s_tenant = (r.get('assumedTenantCount') or 0) + (r.get('uncertainTenantCount') or 0) > 0
@@ -549,7 +561,7 @@ def officetel_items(items, skipped, failed, cache, now, workers=8, C=None):
             if sd_:
                 return 'skip', dict(base, danji_id=dj, reason=f'매각완료 ({sd_[5:]} 매각, 리치고 미반영)')
             p = om.predict_dict(dj, it['id'], 0, df=odf, cfg=ocfg, models=models)
-            rk = risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights'))
+            rk = risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights'), (base.get('court_list') or {}).get('bigo'))
             if rk['decision'] == 'check':
                 p = om.predict_dict(dj, it['id'], 1, df=odf, cfg=ocfg, models=models)
             try:   # 주변 오피스텔 시세 (2026-11-05)
@@ -733,7 +745,7 @@ def main():
                 try:   # 2026-11-30 사용자 요청: 리치고 단지가 없으면 국토부 실거래(같은 지번·단지명)로 시세 → 같은 모델로 예측
                     p = ap.predict_dict(None, it['id'], df=df, cfg=cfg, prebuilt=ap.nodanji_row(pg, df, it.get('buildingTotalArea')))
                     items[key] = no_fake_date(dict(base, danji_id=None, danji_name=p.get('name'), **{k: v for k, v in p.items() if k not in ('address', 'area')}), base)
-                    items[key].update(risk=risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights')), court=pg.get('caseSite'), category='아파트', item_type=pg.get('itemType'))
+                    items[key].update(risk=risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights'), (base.get('court_list') or {}).get('bigo')), court=pg.get('caseSite'), category='아파트', item_type=pg.get('itemType'))
                     try: put_stations(items[key], kakao_addr.stations(it.get('address')))   # 카카오 좌표 → 주변 역
                     except Exception: pass
                     continue
@@ -742,11 +754,11 @@ def main():
                 except Exception as e:
                     how = f'{how} · 국토부 예측 실패: {type(e).__name__}: {str(e)[:60]}'
                 failed.append(dict(base, reason=how, category='아파트', court=pg.get('caseSite'), bldg_name=(kk or {}).get('name'), item_type=pg.get('itemType'),
-                                   risk=risk_check(pg.get('keyword'), None, pg.get('rights')))); continue
+                                   risk=risk_check(pg.get('keyword'), None, pg.get('rights'), (base.get('court_list') or {}).get('bigo')))); continue
             try:
                 p = ap.predict_dict(dj, it['id'], df=df, cfg=cfg)
                 items[key] = no_fake_date(dict(base, danji_id=dj, danji_name=p.get('name'), **{k: v for k, v in p.items() if k not in ('address', 'area')}), base)
-                items[key]['risk'] = risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights'))
+                items[key]['risk'] = risk_check(p.get('keyword'), p.get('appr_vs_sise'), pg.get('rights'), (base.get('court_list') or {}).get('bigo'))
                 items[key]['court'] = pg.get('caseSite')
                 items[key]['category'] = '아파트'
                 items[key]['item_type'] = pg.get('itemType')   # 리치고 물건 분류 — '아파트' 아니면 페이지에서 뺌 (2026-12-01)
