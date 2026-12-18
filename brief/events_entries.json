@@ -137,7 +137,7 @@
   "checked": "2026-12-19",
   "result_url": null,
   "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://www.instagram.com/p/Dfx6WEsGYME",
@@ -389,7 +389,7 @@
   "checked": "2026-12-19",
   "result_url": null,
   "note": "발표일이 2주 지났는데 발표 글을 못 찾았어요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do",
@@ -403,7 +403,7 @@
   "checked": "2026-12-19",
   "result_url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do?notice_sn=282",
   "note": "명단이 이미지라 직접 확인이 필요해요",
-  "reported": false
+  "reported": true
  },
  {
   "key": "https://www.youtube.com/post/UgkxV9g7vq3NTQqvq3wiMsEzAbkjlSXfsfvO",

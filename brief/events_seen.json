@@ -296,6 +296,44 @@
    "winners": null
   }
  },
+ "https://campaign.daum-kg.net/2028g20incheon": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-19",
+  "item": {
+   "announce": "2027-01-08",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "응원 메시지 작성·서명 후 정보 입력",
+   "kind": "공공기관",
+   "org": "인천광역시·Daum",
+   "prize": "신세계·이마트 상품권 3만원 20명, 메가MGC 아메리카노 200명 (EV2 공유 이벤트는 별도)",
+   "start": "2026-11-16",
+   "title": "2028 G20 정상회의, 이제는 인천 (EV1 응원하기)",
+   "url": "https://campaign.daum-kg.net/2028g20incheon/",
+   "winners": 220
+  }
+ },
+ "https://campaign.daum-kg.net/edu4all": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "캠페인 페이지 이벤트 3종 참여 후 이름·연락처 입력",
+   "kind": "공공기관",
+   "org": "서울특별시교육청·Daum",
+   "prize": null,
+   "start": null,
+   "title": "「서울, 모두를 위한 기본교육」 공익캠페인 이벤트",
+   "url": "https://campaign.daum-kg.net/edu4all/",
+   "winners": null
+  }
+ },
  "https://campaign.daum-kg.net/seoul24open": {
   "deadline": "2026-12-31",
   "first": "2026-12-15",
@@ -409,7 +447,8 @@
    "title": "12월 보훈문화 종합 포털 퀴즈 이벤트",
    "url": "https://culture.mpva.go.kr/actv/cult/198",
    "winners": 100
-  }
+  },
+  "soon_sent": "2026-12-19"
  },
  "https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do": {
   "deadline": "2026-11-30",
@@ -940,7 +979,8 @@
    "title": "서랍 속 노트북·태블릿 시세 확인하면 100% 당첨 룰렛",
    "url": "https://event.refurlab.com/",
    "winners": null
-  }
+  },
+  "soon_sent": "2026-12-19"
  },
  "https://event.sbs.co.kr/app/m/musical_event.html": {
   "deadline": "2026-12-14",
@@ -1001,6 +1041,44 @@
   },
   "soon_sent": "2026-12-12"
  },
+ "https://foodlife-edu.or.kr/notice/events/view/39dedf72e017447194196eb3d07acd43": {
+  "deadline": "2026-12-23",
+  "first": "2026-12-19",
+  "item": {
+   "announce": "2026-12-24",
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-23",
+   "entry": "form",
+   "how": "FLTI 진단 후 결과 캡처를 외부 폼(formlow)으로 제출",
+   "kind": "공공기관",
+   "org": "한국농수산식품유통공사 농수산식품유통교육원",
+   "prize": "신세계상품권 1만원 300명",
+   "start": "2026-12-14",
+   "title": "식생활교실 홈페이지 리뉴얼 기념 이벤트 (FLTI 식생활유형진단)",
+   "url": "https://foodlife-edu.or.kr/notice/events/view/39dedf72e017447194196eb3d07acd43?from=list",
+   "winners": 300
+  }
+ },
+ "https://form.naver.com/response/12Gs1ftPefJ": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼 설문 응답",
+   "kind": "공공기관",
+   "org": "강원특별자치도",
+   "prize": null,
+   "start": null,
+   "title": "비짓강원 SNS 만족도 조사",
+   "url": "https://form.naver.com/response/12Gs1ftPefJ",
+   "winners": null
+  }
+ },
  "https://form.naver.com/response/1I1QjQVzdER": {
   "deadline": null,
   "first": "2026-12-18",
@@ -1017,6 +1095,25 @@
    "start": null,
    "title": "나에게 필요한 부산처방",
    "url": "https://form.naver.com/response/1I1QjQVzdER",
+   "winners": null
+  }
+ },
+ "https://form.naver.com/response/4NCnNLpiDSS": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼 설문 응답",
+   "kind": "공공기관",
+   "org": "한국어촌어항공단",
+   "prize": null,
+   "start": null,
+   "title": "2차 국가어항 인식도 설문",
+   "url": "https://form.naver.com/response/4NCnNLpiDSS",
    "winners": null
   }
  },
@@ -1077,6 +1174,44 @@
    "winners": 20
   }
  },
+ "https://form.naver.com/response/6HNYBNx9kx1": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼 퀴즈 응답",
+   "kind": "공공기관",
+   "org": "제주관광공사",
+   "prize": null,
+   "start": null,
+   "title": "제주 관광 데이터 한 판 퀴즈",
+   "url": "https://form.naver.com/response/6HNYBNx9kx1",
+   "winners": null
+  }
+ },
+ "https://form.naver.com/response/AfJ4VwFUBhq": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼 설문 응답",
+   "kind": "공공기관",
+   "org": "해양환경공단",
+   "prize": null,
+   "start": null,
+   "title": "해양환경 온라인 교육센터 설문",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+   "winners": null
+  }
+ },
  "https://form.naver.com/response/DLAjc16azUk": {
   "deadline": null,
   "first": "2026-11-25",
@@ -1113,6 +1248,63 @@
    "title": "2026 국립호남권생물자원관 SNS 만족도 조사 EVENT",
    "url": "https://form.naver.com/response/FfwrcEo28VW",
    "winners": 50
+  }
+ },
+ "https://form.naver.com/response/HV3TcuT41Cz": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼에서 올해의 전시 투표",
+   "kind": "공공기관",
+   "org": "국립현대미술관",
+   "prize": null,
+   "start": null,
+   "title": "2026 나만의 전시 어워즈",
+   "url": "https://form.naver.com/response/HV3TcuT41Cz",
+   "winners": null
+  }
+ },
+ "https://form.naver.com/response/HZwQYgDCD8g": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼 설문 응답",
+   "kind": "공공기관",
+   "org": "새만금개발공사",
+   "prize": null,
+   "start": null,
+   "title": "새만금개발공사 SNS 만족도 조사",
+   "url": "https://form.naver.com/response/HZwQYgDCD8g",
+   "winners": null
+  }
+ },
+ "https://form.naver.com/response/IT7o18tHJUg": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "네이버폼 설문 응답",
+   "kind": "공공기관",
+   "org": "한국소비자원",
+   "prize": null,
+   "start": null,
+   "title": "한국소비자원 국정과제 국민체감도 조사",
+   "url": "https://form.naver.com/response/IT7o18tHJUg",
+   "winners": null
   }
  },
  "https://form.naver.com/response/LTJNZ5Zz6Uk": {
@@ -1474,6 +1666,25 @@
   },
   "soon_sent": "2026-12-18"
  },
+ "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "성인지통계 인포그래픽을 참고해 객관식 퀴즈 응답",
+   "kind": "공공기관",
+   "org": "한국여성정책연구원",
+   "prize": null,
+   "start": null,
+   "title": "2026년 12월 퀴즈이벤트 (성인지통계)",
+   "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+   "winners": null
+  }
+ },
  "https://happyedu.moe.go.kr": {
   "deadline": "2026-12-31",
   "first": "2026-12-08",
@@ -1490,6 +1701,25 @@
    "start": null,
    "title": "행복한교육 2026년 겨울호 이벤트 (빈칸 퀴즈)",
    "url": "https://happyedu.moe.go.kr/",
+   "winners": null
+  }
+ },
+ "https://happyedu.moe.go.kr/happy/happyEdu.do": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "'이벤트 참여하기' 팝업에서 빈칸 퀴즈 정답 제출",
+   "kind": "공공기관",
+   "org": "교육부",
+   "prize": "모바일 상품권",
+   "start": null,
+   "title": "행복한교육 2026년 겨울호 이벤트",
+   "url": "https://happyedu.moe.go.kr/happy/happyEdu.do",
    "winners": null
   }
  },
@@ -1552,6 +1782,25 @@
    "winners": 50
   },
   "soon_sent": "2026-12-06"
+ },
+ "https://heroes.nexon.com/promotion/2026/1126/winter": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": "넥슨 ID 로그인, 마비노기 영웅전 대표 캐릭터 설정",
+   "deadline": "2026-12-31",
+   "entry": "login",
+   "how": "PC 웹 이벤트 페이지에 크리스마스 카드 댓글 작성",
+   "kind": "기업",
+   "org": "넥슨코리아",
+   "prize": "넥슨캐시 2,000 500명",
+   "start": "2026-11-26",
+   "title": "마비노기 영웅전 윈터 라이브 크리스마스 카드 댓글 이벤트",
+   "url": "https://heroes.nexon.com/promotion/2026/1126/winter",
+   "winners": 500
+  }
  },
  "https://history.seoul.go.kr/bbsctt/view.do": {
   "deadline": "2026-12-13",
@@ -2313,7 +2562,8 @@
    "title": "SBS 숏뉴스 챌린지",
    "url": "https://news.sbs.co.kr/news/shortnews.do",
    "winners": 20
-  }
+  },
+  "soon_sent": "2026-12-19"
  },
  "https://news.sbs.co.kr/news/shorts.do": {
   "deadline": "2026-12-22",
@@ -2332,7 +2582,8 @@
    "title": "매일 추천하는 숏폼 10개 보고, 연말 선물 받자! (숏뉴스 챌린지)",
    "url": "https://news.sbs.co.kr/news/shorts.do",
    "winners": 20
-  }
+  },
+  "soon_sent": "2026-12-19"
  },
  "https://news.sktelecom.com/233220": {
   "deadline": "2026-12-18",
@@ -2389,6 +2640,26 @@
    "start": "2026-12-14",
    "title": "KNCAP 자동차 안전도 평가 설문 (BMW iX2)",
    "url": "https://newsletter1.cafe24.com/kncap/bmw-ix2.html",
+   "winners": 50
+  },
+  "soon_sent": "2026-12-19"
+ },
+ "https://newsletter1.cafe24.com/kncap/kia-ev5.html": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": "2026-12-24",
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "4문항 설문 응답 후 이름·연락처 입력",
+   "kind": "공공기관",
+   "org": "한국자동차안전평가연구원(KNCAP)",
+   "prize": "배달의민족 1만원권 50명",
+   "start": null,
+   "title": "KNCAP 설문조사 경품 추첨 (자동차 안전도 평가)",
+   "url": "https://newsletter1.cafe24.com/kncap/kia-ev5.html",
    "winners": 50
   }
  },
@@ -2488,6 +2759,25 @@
    "title": "2026 서울광고대상 한줄평 독자 이벤트",
    "url": "https://seoul.co.kr/event/2026SeoulAdAward/index.php",
    "winners": 1000
+  }
+ },
+ "https://seoulspc.or.kr": {
+  "deadline": "2026-12-28",
+  "first": "2026-12-19",
+  "item": {
+   "announce": "2026-12-29",
+   "checked": true,
+   "condition": "서울시민 또는 노인 관련 기관 종사자, 유튜브 채널 구독",
+   "deadline": "2026-12-28",
+   "entry": "sns",
+   "how": "유튜브 구독·좋아요 후 영상 시청, 구글폼 퀴즈 제출",
+   "kind": "공공기관",
+   "org": "서울시자살예방센터",
+   "prize": "다이소 5천원 기프티콘 300명",
+   "start": "2026-12-14",
+   "title": "노년 자살예방 영상 「내 일상의 따뜻한 연결」 온라인 캠페인",
+   "url": "https://seoulspc.or.kr",
+   "winners": 300
   }
  },
  "https://share.beautifulstore.org/event/161": {
@@ -2961,6 +3251,25 @@
   },
   "soon_sent": "2026-12-15"
  },
+ "https://webzine.smc.seoul.kr/2026/12/event.html": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "웹진 독자 이벤트(낱말퀴즈) 참여",
+   "kind": "공공기관",
+   "org": "서울특별시의회",
+   "prize": null,
+   "start": null,
+   "title": "월간 <서울의회> vol.290 독자 이벤트",
+   "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+   "winners": null
+  }
+ },
  "https://welfare.dobong.go.kr/dobongBokji/pgm/progrmReqst/view.do": {
   "deadline": "2026-12-20",
   "first": "2026-12-16",
@@ -3175,7 +3484,8 @@
    "title": "[회원대상 이벤트] 문화취향 및 관심정보 등록 이벤트",
    "url": "https://www.culture.go.kr/portal/bbs/B0000101/view.do?menuNo=200031&nttId=2510",
    "winners": 350
-  }
+  },
+  "soon_sent": "2026-12-19"
  },
  "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do": {
   "deadline": "2026-12-06",
@@ -5985,7 +6295,8 @@
    "title": "2026년 ICT 통계포털(ITSTAT) 이용자 만족도 조사",
    "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
    "winners": 120
-  }
+  },
+  "soon_sent": "2026-12-19"
  },
  "https://www.jeju.go.kr/jejueo/community/event.htm": {
   "deadline": "2026-12-08",
@@ -6950,6 +7261,25 @@
   },
   "soon_sent": "2026-12-15"
  },
+ "https://www.smdnewsroom.co.kr/spc-event-2026-1210": {
+  "deadline": "2026-12-31",
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": true,
+   "condition": null,
+   "deadline": "2026-12-31",
+   "entry": "form",
+   "how": "낱말 퍼즐 4문항을 풀고 이름·연락처 입력",
+   "kind": "기업",
+   "org": "SPC 상미당 뉴스룸",
+   "prize": "해피콘 1만원 10명, 해피콘 2만원 5명, 해피 폭탄 패키지 3명",
+   "start": "2026-12-10",
+   "title": "가로세로 낱말 퍼즐 이벤트",
+   "url": "https://www.smdnewsroom.co.kr/spc-event-2026-1210/",
+   "winners": 18
+  }
+ },
  "https://www.spotvnews.co.kr/news/articleView.html": {
   "deadline": "2026-12-18",
   "first": "2026-12-12",
@@ -7028,6 +7358,25 @@
   },
   "soon_sent": "2026-12-18"
  },
+ "https://www.togetherschool.go.kr/playGround/playNotice/detailView": {
+  "deadline": null,
+  "first": "2026-12-19",
+  "item": {
+   "announce": null,
+   "checked": false,
+   "condition": null,
+   "deadline": null,
+   "entry": "form",
+   "how": "공지 링크의 설문 응답",
+   "kind": "공공기관",
+   "org": "교육부·EBS",
+   "prize": null,
+   "start": null,
+   "title": "함께학교 이용자 만족도 조사",
+   "url": "https://www.togetherschool.go.kr/playGround/playNotice/detailView?pstId=97315",
+   "winners": null
+  }
+ },
  "https://www.v1365.or.kr/news/events/read/201": {
   "deadline": "2026-12-11",
   "first": "2026-12-06",
@@ -7047,6 +7396,25 @@
    "winners": 10
   },
   "soon_sent": "2026-12-08"
+ },
+ "https://www.visitbusan.net/index.do": {
+  "deadline": "2027-01-04",
+  "first": "2026-12-19",
+  "item": {
+   "announce": "2027-01-07",
+   "checked": true,
+   "condition": "배송 주소 입력",
+   "deadline": "2027-01-04",
+   "entry": "form",
+   "how": "가고 싶은 장소와 이유 한 줄을 네이버폼으로 제출",
+   "kind": "공공기관",
+   "org": "부산관광공사(비짓부산)",
+   "prize": "부산 온기 꾸러미 150명",
+   "start": "2026-12-02",
+   "title": "[EVENT] 올 겨울, 나에게 필요한 부산처방은?",
+   "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
+   "winners": 150
+  }
  },
  "https://www.wbridge.or.kr/platform/gnrl/notice/selectNoticeView.do": {
   "deadline": "2026-11-30",
