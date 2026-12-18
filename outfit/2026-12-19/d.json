@@ -1,0 +1,142 @@
+{
+ "date": "12월 19일 (토)",
+ "tmin": "-5",
+ "tmax": "1",
+ "sky": "☁️ 흐림",
+ "sub": "일교차 6°",
+ "rain_title": "☀️ 오늘 비·눈 소식 없음",
+ "rain": [
+  [
+   "오늘",
+   "비·눈 소식 없음"
+  ]
+ ],
+ "level": "없음",
+ "hourly": [
+  {
+   "h": 6,
+   "t": -4,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 9,
+   "t": -5,
+   "icon": "☀️",
+   "rain": false
+  },
+  {
+   "h": 12,
+   "t": -1,
+   "icon": "🌤",
+   "rain": false
+  },
+  {
+   "h": 15,
+   "t": 1,
+   "icon": "⛅",
+   "rain": false
+  },
+  {
+   "h": 18,
+   "t": -1,
+   "icon": "☀️",
+   "rain": false
+  },
+  {
+   "h": 21,
+   "t": -3,
+   "icon": "⛅",
+   "rain": false
+  }
+ ],
+ "guide": "<b>아침 -5°, 낮 1°.</b> 하루 종일 기온 차가 크지 않아요.",
+ "footer": "날씨: Open-Meteo (기본 모델) · 서울 강동구 · 오늘 예보",
+ "looks": [
+  {
+   "title": "후드 + 숏패딩",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "후드 스웻셔츠 · 그레이",
+     "color": "#A9A9A6",
+     "role": "top"
+    },
+    {
+     "name": "숏 패딩 · 네이비",
+     "color": "#2B3247",
+     "role": "outer"
+    },
+    {
+     "name": "기모 이지팬츠 · 블랙",
+     "color": "#242424",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 화이트",
+     "color": "#ECEBE6",
+     "role": "shoes"
+    }
+   ],
+   "tip": "후드는 패딩 밖으로 꺼내 캐주얼하게.",
+   "pin": "navy short puffer jacket grey hoodie black relaxed pants men winter outfit smart casual"
+  },
+  {
+   "title": "크림 다운 파카 + 네이비 기모 슬랙스",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "터틀넥 니트 · 카멜",
+     "color": "#A88456",
+     "role": "top"
+    },
+    {
+     "name": "다운 파카 · 크림",
+     "color": "#E8E1D0",
+     "role": "outer",
+     "type": "coat"
+    },
+    {
+     "name": "기모 슬랙스 · 네이비",
+     "color": "#2B3247",
+     "role": "bottom"
+    },
+    {
+     "name": "첼시 부츠 · 블랙",
+     "color": "#242424",
+     "role": "shoes"
+    }
+   ],
+   "tip": "후드는 바람 불 때만 쓰기. 목이 접히는 부분이 한 번만 겹치게.",
+   "pin": "cream down parka camel turtleneck navy trousers men winter outfit clean"
+  },
+  {
+   "title": "오트밀 더플코트 + 네이비 울 슬랙스",
+   "kind": "tee",
+   "items": [
+    {
+     "name": "크루넥 니트 · 밝은 블루",
+     "color": "#4F8FD8",
+     "role": "top"
+    },
+    {
+     "name": "더플코트 · 오트밀",
+     "color": "#D9CDB8",
+     "role": "outer"
+    },
+    {
+     "name": "울 슬랙스 · 네이비",
+     "color": "#2B3247",
+     "role": "bottom"
+    },
+    {
+     "name": "스니커즈 · 그레이",
+     "color": "#A9A9A6",
+     "role": "shoes"
+    }
+   ],
+   "tip": "토글은 위 하나만 풀기. 니트 밑단은 접지 않고 그대로. 포인트 색은 밝은 블루 하나 — 나머지는 차분하게.",
+   "pin": "oatmeal duffle coat bright blue crewneck sweater navy trousers men winter outfit minimal"
+  }
+ ]
+}
